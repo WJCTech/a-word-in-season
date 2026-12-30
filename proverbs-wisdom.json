@@ -1,0 +1,127 @@
+{
+  "id": "proverbs-wisdom",
+  "name": "Proverbs and wisdom",
+  "description": "From Proverbs and Ecclesiastes.",
+  "symbols": true,
+  "updated": "2026-12-29.4",
+  "entries": [
+    {
+      "id": "pro-kjv-003-5",
+      "text": "Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths.",
+      "passage": "Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths. Be not wise in thine own eyes: fear the LORD, and depart from evil. It shall be health to thy navel, and marrow to thy bones.",
+      "source": "Proverbs 3:5-6 (King James Version)",
+      "passageSource": "Proverbs 3:5-8 (King James Version)",
+      "themes": [
+        "trust",
+        "guidance"
+      ],
+      "needs": [
+        "anxious",
+        "need courage"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "pro-kjv-003-24",
+      "text": "When thou liest down, thou shalt not be afraid: yea, thou shalt lie down, and thy sleep shall be sweet.",
+      "passage": "My son, let not them depart from thine eyes: keep sound wisdom and discretion: So shall they be life unto thy soul, and grace to thy neck. Then shalt thou walk in thy way safely, and thy foot shall not stumble. When thou liest down, thou shalt not be afraid: yea, thou shalt lie down, and thy sleep shall be sweet. Be not afraid of sudden fear, neither of the desolation of the wicked, when it cometh. For the LORD shall be thy confidence, and shall keep thy foot from being taken.",
+      "source": "Proverbs 3:24 (King James Version)",
+      "passageSource": "Proverbs 3:21-26 (King James Version)",
+      "themes": [
+        "sleep",
+        "peace"
+      ],
+      "needs": [
+        "can't sleep",
+        "afraid"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "pro-kjv-012-25",
+      "text": "Heaviness in the heart of man maketh it stoop: but a good word maketh it glad.",
+      "source": "Proverbs 12:25 (King James Version)",
+      "themes": [
+        "kind words",
+        "encouragement"
+      ],
+      "needs": [
+        "anxious",
+        "lonely"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "pro-kjv-015-23",
+      "text": "A man hath joy by the answer of his mouth: and a word spoken in due season, how good is it!",
+      "source": "Proverbs 15:23 (King James Version)",
+      "themes": [
+        "kind words",
+        "joy"
+      ],
+      "needs": [
+        "grateful"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "pro-kjv-016-24",
+      "text": "Pleasant words are as an honeycomb, sweet to the soul, and health to the bones.",
+      "passage": "The heart of the wise teacheth his mouth, and addeth learning to his lips. Pleasant words are as an honeycomb, sweet to the soul, and health to the bones.",
+      "source": "Proverbs 16:24 (King James Version)",
+      "passageSource": "Proverbs 16:23-24 (King James Version)",
+      "themes": [
+        "kind words",
+        "health"
+      ],
+      "needs": [
+        "in pain",
+        "grateful"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "pro-kjv-016-32",
+      "text": "He that is slow to anger is better than the mighty; and he that ruleth his spirit than he that taketh a city.",
+      "source": "Proverbs 16:32 (King James Version)",
+      "themes": [
+        "self-control",
+        "strength"
+      ],
+      "needs": [
+        "need patience"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "pro-kjv-017-22",
+      "text": "A merry heart doeth good like a medicine: but a broken spirit drieth the bones.",
+      "source": "Proverbs 17:22 (King James Version)",
+      "themes": [
+        "joy",
+        "health"
+      ],
+      "needs": [
+        "weary",
+        "in pain"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "ecc-kjv-004-9",
+      "text": "Two are better than one; because they have a good reward for their labour. For if they fall, the one will lift up his fellow: but woe to him that is alone when he falleth; for he hath not another to help him up.",
+      "passage": "Two are better than one; because they have a good reward for their labour. For if they fall, the one will lift up his fellow: but woe to him that is alone when he falleth; for he hath not another to help him up. Again, if two lie together, then they have heat: but how can one be warm alone? And if one prevail against him, two shall withstand him; and a threefold cord is not quickly broken.",
+      "source": "Ecclesiastes 4:9-10 (King James Version)",
+      "passageSource": "Ecclesiastes 4:9-12 (King James Version)",
+      "themes": [
+        "friendship",
+        "help"
+      ],
+      "needs": [
+        "lonely",
+        "weary"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    }
+  ]
+}

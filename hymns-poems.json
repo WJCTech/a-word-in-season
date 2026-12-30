@@ -1,0 +1,131 @@
+{
+  "id": "hymns-poems",
+  "name": "Hymns and poems",
+  "description": "Older verses, sung and said.",
+  "updated": "2026-12-29.2",
+  "entries": [
+    {
+      "id": "hp-dickinson-hope",
+      "text": "Hope is the thing with feathers\nThat perches in the soul,\nAnd sings the tune without the words,\nAnd never stops at all,\n\nAnd sweetest in the gale is heard;\nAnd sore must be the storm\nThat could abash the little bird\nThat kept so many warm.\n\nI 've heard it in the chillest land,\nAnd on the strangest sea;\nYet, never, in extremity,\nIt asked a crumb of me.",
+      "source": "Emily Dickinson, \"Hope,\" Poems, Second Series",
+      "themes": [
+        "hope",
+        "endurance"
+      ],
+      "needs": [
+        "grieving",
+        "weary"
+      ],
+      "checked": "gutenberg.org/ebooks/12242"
+    },
+    {
+      "id": "hp-dickinson-one-heart",
+      "text": "If I can stop one heart from breaking,\nI shall not live in vain;\nIf I can ease one life the aching,\nOr cool one pain,\nOr help one fainting robin\nUnto his nest again,\nI shall not live in vain.",
+      "source": "Emily Dickinson, \"If I can stop one heart from breaking,\" Poems, First Series",
+      "themes": [
+        "kindness",
+        "purpose"
+      ],
+      "needs": [
+        "lonely",
+        "weary"
+      ],
+      "checked": "gutenberg.org/ebooks/12242"
+    },
+    {
+      "id": "hp-rossetti-up-hill",
+      "text": "Does the road wind up-hill all the way?\nYes, to the very end.\nWill the day's journey take the whole long day?\nFrom morn to night, my friend.\n\nBut is there for the night a resting-place?\nA roof for when the slow dark hours begin.\nMay not the darkness hide it from my face?\nYou cannot miss that inn.\n\nShall I meet other wayfarers at night?\nThose who have gone before.\nThen must I knock, or call when just in sight?\nThey will not keep you standing at that door.\n\nShall I find comfort, travel-sore and weak?\nOf labour you shall find the sum.\nWill there be beds for me and all who seek?\nYea, beds for all who come.",
+      "source": "Christina Rossetti, \"Up-Hill\"",
+      "themes": [
+        "rest",
+        "journey",
+        "heaven"
+      ],
+      "needs": [
+        "weary",
+        "grieving"
+      ],
+      "checked": "gutenberg.org/ebooks/16950"
+    },
+    {
+      "id": "hp-whittier-goodness",
+      "text": "And so beside the Silent Sea\nI wait the muffled oar;\nNo harm from Him can come to me\nOn ocean or on shore.\n\nI know not where His islands lift\nTheir fronded palms in air;\nI only know I cannot drift\nBeyond His love and care.",
+      "passage": "I long for household voices gone,\nFor vanished smiles I long,\nBut God hath led my dear ones on,\nAnd He can do no wrong.\n\nI know not what the future hath\nOf marvel or surprise,\nAssured alone that life and death\nHis mercy underlies.\n\nAnd if my heart and flesh are weak\nTo bear an untried pain,\nThe bruised reed He will not break,\nBut strengthen and sustain.\n\nNo offering of my own I have,\nNor works my faith to prove;\nI can but give the gifts He gave,\nAnd plead His love for love.\n\nAnd so beside the Silent Sea\nI wait the muffled oar;\nNo harm from Him can come to me\nOn ocean or on shore.\n\nI know not where His islands lift\nTheir fronded palms in air;\nI only know I cannot drift\nBeyond His love and care.",
+      "source": "John Greenleaf Whittier, from \"The Eternal Goodness\"",
+      "themes": [
+        "trust",
+        "love of God"
+      ],
+      "needs": [
+        "afraid",
+        "grieving"
+      ],
+      "checked": "gutenberg.org/ebooks/9600"
+    },
+    {
+      "id": "hp-cowper-mysterious",
+      "text": "Ye fearful saints, fresh courage take,\nThe clouds ye so much dread\nAre big with mercy, and shall break\nIn blessings on your head.\n\nJudge not the Lord by feeble sense,\nBut trust him for his grace:\nBehind a frowning providence\nHe hides a smiling face.\n\nHis purposes will ripen fast,\nUnfolding every hour;\nThe bud may have a bitter taste,\nBut sweet will be the flower.",
+      "passage": "God moves in a mysterious way\nHis wonders to perform;\nHe plants his footsteps in the sea,\nAnd rides upon the storm.\n\nDeep in unfathomable mines\nOf never-failing skill,\nHe treasures up his bright designs,\nAnd works his sovereign will.\n\nYe fearful saints, fresh courage take,\nThe clouds ye so much dread\nAre big with mercy, and shall break\nIn blessings on your head.\n\nJudge not the Lord by feeble sense,\nBut trust him for his grace:\nBehind a frowning providence\nHe hides a smiling face.\n\nHis purposes will ripen fast,\nUnfolding every hour;\nThe bud may have a bitter taste,\nBut sweet will be the flower.\n\nBlind unbelief is sure to err,\nAnd scan his work in vain:\nGod is his own interpreter,\nAnd he will make it plain.",
+      "source": "William Cowper, from \"Light Shining Out of Darkness,\" Olney Hymns",
+      "passageSource": "William Cowper, \"Light Shining Out of Darkness,\" Olney Hymns",
+      "themes": [
+        "trust",
+        "providence",
+        "mercy"
+      ],
+      "needs": [
+        "need courage",
+        "need patience"
+      ],
+      "checked": "gutenberg.org/ebooks/47790"
+    },
+    {
+      "id": "hp-clough-struggle",
+      "text": "Say not the struggle nought availeth,\nThe labour and the wounds are vain,\nThe enemy faints not, nor faileth,\nAnd as things have been they remain.\n\nIf hopes were dupes, fears may be liars;\nIt may be, in yon smoke concealed,\nYour comrades chase e’en now the fliers,\nAnd, but for you, possess the field.\n\nFor while the tired waves, vainly breaking,\nSeem here no painful inch to gain,\nFar back, through creeks and inlets making,\nComes silent, flooding in, the main,\n\nAnd not by eastern windows only,\nWhen daylight comes, comes in the light,\nIn front, the sun climbs slow, how slowly,\nBut westward, look, the land is bright.",
+      "source": "Arthur Hugh Clough, \"Say not the struggle nought availeth\"",
+      "themes": [
+        "perseverance",
+        "hope",
+        "light"
+      ],
+      "needs": [
+        "need courage",
+        "need patience"
+      ],
+      "checked": "gutenberg.org/ebooks/66689"
+    },
+    {
+      "id": "hp-longfellow-rainy",
+      "text": "Be still, sad heart! and cease repining;\nBehind the clouds is the sun still shining;\nThy fate is the common fate of all,\nInto each life some rain must fall,\nSome days must be dark and dreary.",
+      "passage": "The day is cold, and dark, and dreary\nIt rains, and the wind is never weary;\nThe vine still clings to the mouldering wall,\nBut at every gust the dead leaves fall,\nAnd the day is dark and dreary.\n\nMy life is cold, and dark, and dreary;\nIt rains, and the wind is never weary;\nMy thoughts still cling to the mouldering Past,\nBut the hopes of youth fall thick in the blast,\nAnd the days are dark and dreary.\n\nBe still, sad heart! and cease repining;\nBehind the clouds is the sun still shining;\nThy fate is the common fate of all,\nInto each life some rain must fall,\nSome days must be dark and dreary.",
+      "source": "Henry Wadsworth Longfellow, from \"The Rainy Day\"",
+      "passageSource": "Henry Wadsworth Longfellow, \"The Rainy Day\"",
+      "themes": [
+        "sorrow",
+        "hope"
+      ],
+      "needs": [
+        "grieving",
+        "in pain"
+      ],
+      "checked": "gutenberg.org/ebooks/1365"
+    },
+    {
+      "id": "hp-brownlie-stars",
+      "text": "When on our life the curtain falls,\nAnd fast descends a threatening night,\nThen, lest dismay the soul appals,\nThe stars shine bright.\n\nO great the wisdom, great the power,--\nGod draws the curtains of the night,\nAnd, in the dark and lonesome hour,\nThe stars shine bright.",
+      "passage": "When night her sable curtain spreads,\nAnd darkness falls on sea and land,\nIn silent beauty, o'er our heads,\nThe stars shine grand.\n\nThe orb of day his race hath run,\nBut see what glory comes to view,\nAs, full of radiance, one by one,\nThe stars shine true.\n\nNow bright their silver light appears,\nAnd reverent eyes behold the sight;\nHope lights the darkness of our fears--\nThe stars shine bright.\n\nWhen on our life the curtain falls,\nAnd fast descends a threatening night,\nThen, lest dismay the soul appals,\nThe stars shine bright.\n\nO great the wisdom, great the power,--\nGod draws the curtains of the night,\nAnd, in the dark and lonesome hour,\nThe stars shine bright.\n\nThe glory and the truth of God,\nHis lovingkindness and His care,--\nSuch is the light He sheds abroad,\nHis stars shine rare.",
+      "source": "John Brownlie, from \"When night her sable curtain spreads,\" Hymns from the East (1907)",
+      "passageSource": "John Brownlie, \"When night her sable curtain spreads,\" Hymns from the East (1907)",
+      "themes": [
+        "night",
+        "light",
+        "providence"
+      ],
+      "needs": [
+        "can't sleep",
+        "lonely"
+      ],
+      "checked": "gutenberg.org/ebooks/28479"
+    }
+  ]
+}

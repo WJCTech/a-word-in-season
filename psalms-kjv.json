@@ -1,0 +1,173 @@
+{
+  "id": "psalms-kjv",
+  "name": "Psalms",
+  "description": "From the Book of Psalms, King James Version.",
+  "symbols": true,
+  "updated": "2026-12-29.4",
+  "entries": [
+    {
+      "id": "ps-kjv-004-8",
+      "text": "I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.",
+      "passage": "There be many that say, Who will shew us any good? LORD, lift thou up the light of thy countenance upon us. Thou hast put gladness in my heart, more than in the time that their corn and their wine increased. I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.",
+      "source": "Psalm 4:8 (King James Version)",
+      "passageSource": "Psalm 4:6-8 (King James Version)",
+      "themes": [
+        "sleep",
+        "peace",
+        "safety"
+      ],
+      "needs": [
+        "can't sleep",
+        "anxious"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "ps-kjv-023-1",
+      "text": "The LORD is my shepherd; I shall not want. He maketh me to lie down in green pastures: he leadeth me beside the still waters. He restoreth my soul: he leadeth me in the paths of righteousness for his name’s sake. Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",
+      "passage": "The LORD is my shepherd; I shall not want. He maketh me to lie down in green pastures: he leadeth me beside the still waters. He restoreth my soul: he leadeth me in the paths of righteousness for his name’s sake. Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me. Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over. Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever.",
+      "source": "Psalm 23:1-4 (King James Version)",
+      "passageSource": "Psalm 23:1-6 (King James Version)",
+      "themes": [
+        "trust",
+        "provision",
+        "comfort"
+      ],
+      "needs": [
+        "anxious",
+        "afraid",
+        "grieving"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "ps-kjv-027-1",
+      "text": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
+      "passage": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid? When the wicked, even mine enemies and my foes, came upon me to eat up my flesh, they stumbled and fell. Though an host should encamp against me, my heart shall not fear: though war should rise against me, in this will I be confident. One thing have I desired of the LORD, that will I seek after; that I may dwell in the house of the LORD all the days of my life, to behold the beauty of the LORD, and to enquire in his temple. For in the time of trouble he shall hide me in his pavilion: in the secret of his tabernacle shall he hide me; he shall set me up upon a rock.",
+      "source": "Psalm 27:1 (King James Version)",
+      "passageSource": "Psalm 27:1-5 (King James Version)",
+      "themes": [
+        "light",
+        "courage"
+      ],
+      "needs": [
+        "afraid",
+        "need courage"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "ps-kjv-027-14",
+      "text": "Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD.",
+      "passage": "I had fainted, unless I had believed to see the goodness of the LORD in the land of the living. Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD.",
+      "source": "Psalm 27:14 (King James Version)",
+      "passageSource": "Psalm 27:13-14 (King James Version)",
+      "themes": [
+        "waiting",
+        "strength"
+      ],
+      "needs": [
+        "need patience",
+        "need courage"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "ps-kjv-030-5",
+      "text": "For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.",
+      "passage": "I will extol thee, O LORD; for thou hast lifted me up, and hast not made my foes to rejoice over me. O LORD my God, I cried unto thee, and thou hast healed me. O LORD, thou hast brought up my soul from the grave: thou hast kept me alive, that I should not go down to the pit. Sing unto the LORD, O ye saints of his, and give thanks at the remembrance of his holiness. For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.",
+      "source": "Psalm 30:5 (King James Version)",
+      "passageSource": "Psalm 30:1-5 (King James Version)",
+      "themes": [
+        "joy",
+        "morning",
+        "hope"
+      ],
+      "needs": [
+        "grieving",
+        "in pain"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "ps-kjv-034-18",
+      "text": "The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.",
+      "passage": "The righteous cry, and the LORD heareth, and delivereth them out of all their troubles. The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit. Many are the afflictions of the righteous: but the LORD delivereth him out of them all.",
+      "source": "Psalm 34:18 (King James Version)",
+      "passageSource": "Psalm 34:17-19 (King James Version)",
+      "themes": [
+        "nearness of God",
+        "comfort"
+      ],
+      "needs": [
+        "grieving",
+        "lonely"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "ps-kjv-046-1",
+      "text": "God is our refuge and strength, a very present help in trouble.",
+      "passage": "God is our refuge and strength, a very present help in trouble. Therefore will not we fear, though the earth be removed, and though the mountains be carried into the midst of the sea; Though the waters thereof roar and be troubled, though the mountains shake with the swelling thereof. Selah. There is a river, the streams whereof shall make glad the city of God, the holy place of the tabernacles of the most High. God is in the midst of her; she shall not be moved: God shall help her, and that right early.",
+      "source": "Psalm 46:1 (King James Version)",
+      "passageSource": "Psalm 46:1-5 (King James Version)",
+      "themes": [
+        "refuge",
+        "strength"
+      ],
+      "needs": [
+        "afraid",
+        "weary"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "ps-kjv-118-24",
+      "text": "This is the day which the LORD hath made; we will rejoice and be glad in it.",
+      "passage": "I will praise thee: for thou hast heard me, and art become my salvation. The stone which the builders refused is become the head stone of the corner. This is the LORD’s doing; it is marvellous in our eyes. This is the day which the LORD hath made; we will rejoice and be glad in it.",
+      "source": "Psalm 118:24 (King James Version)",
+      "passageSource": "Psalm 118:21-24 (King James Version)",
+      "themes": [
+        "joy",
+        "thanksgiving"
+      ],
+      "needs": [
+        "grateful"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "ps-kjv-121-1",
+      "text": "I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the LORD, which made heaven and earth. He will not suffer thy foot to be moved: he that keepeth thee will not slumber. Behold, he that keepeth Israel shall neither slumber nor sleep.",
+      "passage": "I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the LORD, which made heaven and earth. He will not suffer thy foot to be moved: he that keepeth thee will not slumber. Behold, he that keepeth Israel shall neither slumber nor sleep. The LORD is thy keeper: the LORD is thy shade upon thy right hand. The sun shall not smite thee by day, nor the moon by night. The LORD shall preserve thee from all evil: he shall preserve thy soul. The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore.",
+      "source": "Psalm 121:1-4 (King James Version)",
+      "passageSource": "Psalm 121:1-8 (King James Version)",
+      "themes": [
+        "help",
+        "protection",
+        "night"
+      ],
+      "needs": [
+        "can't sleep",
+        "afraid"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    },
+    {
+      "id": "ps-kjv-139-9",
+      "text": "If I take the wings of the morning, and dwell in the uttermost parts of the sea; Even there shall thy hand lead me, and thy right hand shall hold me.",
+      "passage": "Whither shall I go from thy spirit? or whither shall I flee from thy presence? If I ascend up into heaven, thou art there: if I make my bed in hell, behold, thou art there. If I take the wings of the morning, and dwell in the uttermost parts of the sea; Even there shall thy hand lead me, and thy right hand shall hold me. If I say, Surely the darkness shall cover me; even the night shall be light about me. Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.",
+      "source": "Psalm 139:9-10 (King James Version)",
+      "passageSource": "Psalm 139:7-12 (King James Version)",
+      "themes": [
+        "nearness of God",
+        "guidance"
+      ],
+      "needs": [
+        "lonely",
+        "afraid"
+      ],
+      "checked": "Two separate King James text files (scrollmapper/bible_databases and aruljohn/Bible-kjv)"
+    }
+  ]
+}

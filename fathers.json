@@ -1,0 +1,811 @@
+{
+  "id": "fathers",
+  "name": "The Fathers",
+  "description": "Early teachers of the Church, in older translations.",
+  "length": "full",
+  "symbols": true,
+  "updated": "2026-12-29.4",
+  "entries": [
+    {
+      "id": "fa-clement-1-20",
+      "text": "The seasons of spring, summer, autumn, and winter, peacefully give place to one another.",
+      "passage": "The heavens, revolving under His government, are subject to Him in peace. Day and night run the course appointed by Him, in no wise hindering each other. The sun and moon, with the companies of the stars, roll on in harmony according to His command, within their prescribed limits, and without any deviation. The fruitful earth, according to His will, brings forth food in abundance, at the proper seasons, for man and beast and all the living beings upon it, never hesitating, nor changing any of the ordinances which He has fixed. The unsearchable places of abysses, and the indescribable arrangements of the lower world, are restrained by the same laws. The vast unmeasurable sea, gathered together by His working into various basins, never passes beyond the bounds placed around it, but does as He has commanded. For He said, \"Thus far shalt thou come, and thy waves shall be broken within thee.\" The ocean, impassable to man, and the worlds beyond it, are regulated by the same enactments of the Lord. The seasons of spring, summer, autumn, and winter, peacefully give place to one another. The winds in their several quarters fulfill, at the proper time, their service without hindrance. The ever-flowing fountains, formed both for enjoyment and health, furnish without fail their breasts for the life of men. The very smallest of living beings meet together in peace and concord. All these the great Creator and Lord of all has appointed to exist in peace and harmony; while He does good to all, but most abundantly to us who have fled for refuge to His compassions through Jesus Christ our Lord, to whom be glory and majesty for ever and ever. Amen.",
+      "source": "St. Clement of Rome, First Epistle to the Corinthians, ch. 20 (Ante-Nicene Fathers, vol. 1)",
+      "themes": [
+        "Clement of Rome",
+        "creation",
+        "nature",
+        "seasons",
+        "peace",
+        "harmony",
+        "order",
+        "world"
+      ],
+      "needs": [
+        "anxious",
+        "grateful"
+      ],
+      "checked": "ccel.org/ccel/schaff/anf01; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-clement-1-24",
+      "text": "Day and night declare to us a resurrection. The night sinks to sleep, and the day arises; the day [again] departs, and the night comes on.",
+      "passage": "Let us consider, beloved, how the Lord continually proves to us that there shall be a future resurrection, of which He has rendered the Lord Jesus Christ the first-fruits by raising Him from the dead. Let us contemplate, beloved, the resurrection which is at all times taking place. Day and night declare to us a resurrection. The night sinks to sleep, and the day arises; the day [again] departs, and the night comes on. Let us behold the fruits [of the earth], how the sowing of grain takes place. The sower goes forth, and casts it into the ground; and the seed being thus scattered, though dry and naked when it fell upon the earth, is gradually dissolved. Then out of its dissolution the mighty power of the providence of the Lord raises it up again, and from one seed many arise and bring forth fruit.",
+      "source": "St. Clement of Rome, First Epistle to the Corinthians, ch. 24 (Ante-Nicene Fathers, vol. 1)",
+      "themes": [
+        "Clement of Rome",
+        "resurrection",
+        "morning",
+        "hope",
+        "death",
+        "seed",
+        "nature"
+      ],
+      "needs": [
+        "grieving",
+        "can't sleep"
+      ],
+      "checked": "ccel.org/ccel/schaff/anf01; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-clement-1-49",
+      "text": "Love unites us to God. Love covers a multitude of sins. Love beareth all things, is long-suffering in all things.",
+      "passage": "Let him who has love in Christ keep the commandments of Christ. Who can describe the [blessed] bond of the love of God? What man is able to tell the excellence of its beauty, as it ought to be told? The height to which love exalts is unspeakable. Love unites us to God. Love covers a multitude of sins. Love beareth all things, is long-suffering in all things. There is nothing base, nothing arrogant in love. Love admits of no schisms: love gives rise to no seditions: love does all things in harmony. By love have all the elect of God been made perfect; without love nothing is well-pleasing to God. In love has the Lord taken us to Himself. On account of the Love he bore us, Jesus Christ our Lord gave His blood for us by the will of God; His flesh for our flesh, and His soul for our souls.",
+      "source": "St. Clement of Rome, First Epistle to the Corinthians, ch. 49 (Ante-Nicene Fathers, vol. 1)",
+      "themes": [
+        "Clement of Rome",
+        "love",
+        "charity",
+        "forgiveness",
+        "patience",
+        "unity"
+      ],
+      "needs": [
+        "need patience",
+        "lonely"
+      ],
+      "checked": "ccel.org/ccel/schaff/anf01; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-ignatius-ephesians-15",
+      "text": "He who possesses the word of Jesus, is truly able to hear even His very silence, that he may be perfect, and may both act as he speaks, and be recognised by his silence.",
+      "passage": "It is better for a man to be silent and be [a Christian], than to talk and not to be one. It is good to teach, if he who speaks also acts. There is then one Teacher, who spake and it was done; while even those things which He did in silence are worthy of the Father. He who possesses the word of Jesus, is truly able to hear even His very silence, that he may be perfect, and may both act as he speaks, and be recognised by his silence. There is nothing which is hid from God, but our very secrets are near to Him. Let us therefore do all things as those who have Him dwelling in us, that we may be His temples, and He may be in us as our God, which indeed He is, and will manifest Himself before our faces. Wherefore we justly love Him.",
+      "source": "St. Ignatius of Antioch, Epistle to the Ephesians, ch. 15 (Ante-Nicene Fathers, vol. 1)",
+      "themes": [
+        "Ignatius of Antioch",
+        "silence",
+        "quiet",
+        "presence of God",
+        "example"
+      ],
+      "needs": [
+        "lonely",
+        "anxious"
+      ],
+      "checked": "ccel.org/ccel/schaff/anf01; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-ignatius-polycarp-1",
+      "text": "Bear with all, even as the Lord does with thee. Support all in love, as also thou doest.",
+      "passage": "Having obtained good proof that thy mind is fixed in God as upon an immoveable rock, I loudly glorify [His name] that I have been thought worthy [to behold] thy blameless face, which may I ever enjoy in God! I entreat thee, by the grace with which thou art clothed, to press forward in thy course, and to exhort all that they may be saved. Maintain thy position with all care, both in the flesh and spirit. Have a regard to preserve unity, than which nothing is better. Bear with all, even as the Lord does with thee. Support all in love, as also thou doest. Give thyself to prayer without ceasing. Implore additional understanding to what thou already hast. Be watchful, possessing a sleepless spirit. Speak to every man separately, as God enables thee. Bear the infirmities of all, as being a perfect athlete [in the Christian life]: where the labour is great, the gain is all the more.",
+      "source": "St. Ignatius of Antioch, Epistle to Polycarp, ch. 1 (Ante-Nicene Fathers, vol. 1)",
+      "themes": [
+        "Ignatius of Antioch",
+        "patience",
+        "kindness",
+        "prayer",
+        "caring for others",
+        "caregiver"
+      ],
+      "needs": [
+        "need patience",
+        "weary"
+      ],
+      "checked": "ccel.org/ccel/schaff/anf01; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-ignatius-polycarp-3",
+      "text": "Stand firm, as does an anvil which is beaten. It is the part of a noble athlete to be wounded, and yet to conquer.",
+      "passage": "Let not those who seem worthy of credit, but teach strange doctrines, fill thee with apprehension. Stand firm, as does an anvil which is beaten. It is the part of a noble athlete to be wounded, and yet to conquer. And especially, we ought to bear all things for the sake of God, that He also may bear with us. Be ever becoming more zealous than what thou art. Weigh carefully the times. Look for Him who is above all time, eternal and invisible, yet who became visible for our sakes; impalpable and impassible, yet who became passible on our account; and who in every kind of way suffered for our sakes.",
+      "source": "St. Ignatius of Antioch, Epistle to Polycarp, ch. 3 (Ante-Nicene Fathers, vol. 1)",
+      "themes": [
+        "Ignatius of Antioch",
+        "endurance",
+        "strength",
+        "perseverance",
+        "courage"
+      ],
+      "needs": [
+        "need courage",
+        "in pain"
+      ],
+      "checked": "ccel.org/ccel/schaff/anf01; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-polycarp-philippians-8",
+      "text": "Let us then be imitators of His patience; and if we suffer for His name's sake, let us glorify Him.",
+      "passage": "Let us then continually persevere in our hope, and the earnest of our righteousness, which is Jesus Christ, \"who bore our sins in His own body on the tree,\" \"who did no sin, neither was guile found in His mouth,\" but endured all things for us, that we might live in Him. Let us then be imitators of His patience; and if we suffer for His name's sake, let us glorify Him. For He has set us this example in Himself, and we have believed that such is the case.",
+      "source": "St. Polycarp of Smyrna, Epistle to the Philippians, ch. 8 (Ante-Nicene Fathers, vol. 1)",
+      "themes": [
+        "Polycarp",
+        "hope",
+        "patience",
+        "suffering",
+        "perseverance"
+      ],
+      "needs": [
+        "need patience",
+        "in pain"
+      ],
+      "checked": "ccel.org/ccel/schaff/anf01; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-cyprian-mortality-26",
+      "text": "There a great number of our dear ones is awaiting us, and a dense crowd of parents, brothers, children, is longing for us, already assured of their own safety, and still solicitous for our salvation.",
+      "passage": "We regard paradise as our country—we already begin to consider the patriarchs as our parents: why do we not hasten and run, that we may behold our country, that we may greet our parents? There a great number of our dear ones is awaiting us, and a dense crowd of parents, brothers, children, is longing for us, already assured of their own safety, and still solicitous for our salvation. To attain to their presence and their embrace, what a gladness both for them and for us in common! What a pleasure is there in the heavenly kingdom, without fear of death; and how lofty and perpetual a happiness with eternity of living!",
+      "source": "St. Cyprian of Carthage, On the Mortality, section 26 (Ante-Nicene Fathers, vol. 5)",
+      "themes": [
+        "Cyprian",
+        "heaven",
+        "paradise",
+        "death",
+        "loss",
+        "reunion",
+        "family",
+        "home",
+        "bereavement"
+      ],
+      "needs": [
+        "grieving",
+        "lonely"
+      ],
+      "checked": "ccel.org/ccel/schaff/anf05; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-cyprian-prayer-8",
+      "text": "Our prayer is public and common; and when we pray, we pray not for one, but for the whole people, because we the whole people are one.",
+      "passage": "Before all things, the Teacher of peace and the Master of unity would not have prayer to be made singly and individually, as for one who prays to pray for himself alone. For we say not \"My Father, which art in heaven,\" nor \"Give me this day my daily bread;\" nor does each one ask that only his own debt should be forgiven him; nor does he request for himself alone that he may not be led into temptation, and delivered from evil. Our prayer is public and common; and when we pray, we pray not for one, but for the whole people, because we the whole people are one. The God of peace and the Teacher of concord, who taught unity, willed that one should thus pray for all, even as He Himself bore us all in one.",
+      "source": "St. Cyprian of Carthage, On the Lord's Prayer, section 8 (Ante-Nicene Fathers, vol. 5)",
+      "themes": [
+        "Cyprian",
+        "prayer",
+        "Our Father",
+        "unity",
+        "church",
+        "together"
+      ],
+      "needs": [
+        "lonely"
+      ],
+      "checked": "ccel.org/ccel/schaff/anf05; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-cyprian-patience-20",
+      "text": "It makes men humble in prosperity, brave in adversity, gentle towards wrongs and contempts.",
+      "passage": "It is patience which both commends and keeps us to God. It is patience, too, which assuages anger, which bridles the tongue, governs the mind, guards peace, rules discipline, breaks the force of lust, represses the violence of pride, extinguishes the fire of enmity, checks the power of the rich, soothes the want of the poor, protects a blessed integrity in virgins, a careful purity in widows, in those who are united and married a single affection. It makes men humble in prosperity, brave in adversity, gentle towards wrongs and contempts. It teaches us quickly to pardon those who wrong us; and if you yourself do wrong, to entreat long and earnestly. It resists temptations, suffers persecutions, perfects passions and martyrdoms. It is patience which firmly fortifies the foundations of our faith. It is this which lifts up on high the increase of our hope. It is this which directs our doing, that we may hold fast the way of Christ while we walk by His patience. It is this that makes us to persevere as sons of God, while we imitate our Father's patience.",
+      "source": "St. Cyprian of Carthage, On the Advantage of Patience, section 20 (Ante-Nicene Fathers, vol. 5)",
+      "themes": [
+        "Cyprian",
+        "patience",
+        "anger",
+        "temper",
+        "forgiveness",
+        "hope",
+        "peace"
+      ],
+      "needs": [
+        "need patience"
+      ],
+      "checked": "ccel.org/ccel/schaff/anf05; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-athanasius-antony-20",
+      "text": "That they may get knowledge, the Greeks live abroad and cross the sea, but we have no need to depart from home for the sake of the kingdom of heaven, nor to cross the sea for the sake of virtue.",
+      "passage": "But fear not to hear of virtue, nor be astonished at the name. For it is not far from us, nor is it without ourselves, but it is within us, and is easy if only we are willing. That they may get knowledge, the Greeks live abroad and cross the sea, but we have no need to depart from home for the sake of the kingdom of heaven, nor to cross the sea for the sake of virtue. For the Lord aforetime hath said, \"The kingdom of heaven is within you.\" Wherefore virtue hath need at our hands of willingness alone, since it is in us and is formed from us.",
+      "source": "St. Athanasius, Life of Antony, section 20, words of St. Antony the Great (Nicene and Post-Nicene Fathers, second series, vol. 4)",
+      "themes": [
+        "Athanasius",
+        "Anthony the Great",
+        "virtue",
+        "goodness",
+        "beginning",
+        "inner life",
+        "kingdom of heaven"
+      ],
+      "needs": [
+        "need courage"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf204; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-athanasius-letter-13",
+      "text": "Though affliction may come, it will have an end, though insult and persecution, yet are they nothing to the hope which is set [before us].",
+      "passage": "Therefore, my beloved brethren, we should not look at these temporal things, but fix our attention on those which are eternal. Though affliction may come, it will have an end, though insult and persecution, yet are they nothing to the hope which is set [before us]. For all present matters are trifling compared with those which are future; the sufferings of this present time not being worthy to be compared with the hope that is to come. For what can be compared with the kingdom? or what is there in comparison with life eternal? Or what is all we could give here, to that which we shall inherit yonder? For we are ‘heirs of God, and joint-heirs with Christ.’ Therefore it is not right, my beloved, to consider afflictions and persecutions, but the hopes which are laid up for us because of persecutions.",
+      "source": "St. Athanasius, Festal Letter 13, section 4 (Nicene and Post-Nicene Fathers, second series, vol. 4)",
+      "themes": [
+        "Athanasius",
+        "hope",
+        "trouble",
+        "suffering",
+        "eternity",
+        "heaven",
+        "hard times"
+      ],
+      "needs": [
+        "in pain",
+        "need courage"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf204; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-athanasius-letter-6",
+      "text": "For He raised up the falling, healed the sick, satisfied those who were hungry, and filled the poor, and, what is more wonderful, raised us all from the dead; having abolished death, He has brought us from affliction and sighing to the rest and gladness of this feast, a joy which reacheth even to heaven.",
+      "passage": "For He raised up the falling, healed the sick, satisfied those who were hungry, and filled the poor, and, what is more wonderful, raised us all from the dead; having abolished death, He has brought us from affliction and sighing to the rest and gladness of this feast, a joy which reacheth even to heaven. For not we alone are affected by this, but because of it, even the heavens rejoice with us, and the whole church of the firstborn, written in heaven, is made glad together, as the prophet proclaims, saying, ‘Rejoice, ye heavens, for the Lord hath had mercy upon Israel. Shout, ye foundations of the earth. Cry out with joy, ye mountains, ye high places, and all the trees which are in them, for the Lord hath redeemed Jacob, and Israel hath been glorified.’ And again; ‘Rejoice, and be glad, ye heavens; let the hills melt into gladness, for the Lord hath had mercy on His people, and comforted the oppressed of the people.’",
+      "source": "St. Athanasius, Festal Letter 6, section 9 (Nicene and Post-Nicene Fathers, second series, vol. 4)",
+      "themes": [
+        "Athanasius",
+        "Pascha",
+        "Easter",
+        "joy",
+        "resurrection",
+        "healing"
+      ],
+      "needs": [
+        "grateful",
+        "grieving"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf204; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-ephraim-nativity-10",
+      "text": "Lo! I am oppressed and despised, and yet cheerful: mine ears are filled with reproof and scorn; and it is a small thing to me to bear, for ten thousand troubles can a single comfort of Thine chase away.",
+      "source": "St. Ephraim the Syrian, Hymns on the Nativity, Hymn 10, in the voice of the Mother of God (Nicene and Post-Nicene Fathers, second series, vol. 13)",
+      "themes": [
+        "Ephraim the Syrian",
+        "Ephrem",
+        "Ephraem",
+        "Mary",
+        "Theotokos",
+        "comfort",
+        "cheerful",
+        "trouble"
+      ],
+      "needs": [
+        "weary",
+        "in pain"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf213; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-basil-hexaemeron-8",
+      "text": "If He is so bountiful to the swallow, what will He not do for those who call upon Him with all their heart?",
+      "passage": "This sight ought to warn you not to take to evil ways on account of poverty; and, even if you are reduced to the last extremity, not to lose all hope; not to abandon yourself to inaction and idleness, but to have recourse to God. If He is so bountiful to the swallow, what will He not do for those who call upon Him with all their heart?",
+      "source": "St. Basil the Great, Hexaemeron, Homily 8 (Nicene and Post-Nicene Fathers, second series, vol. 8)",
+      "themes": [
+        "Basil the Great",
+        "poverty",
+        "money",
+        "worry",
+        "work",
+        "hope",
+        "swallow",
+        "birds",
+        "provision"
+      ],
+      "needs": [
+        "anxious",
+        "need courage"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf208; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-basil-hexaemeron-2",
+      "text": "May the Father of the true light, Who has adorned day with celestial light, Who has made the fire to shine which illuminates us during the night, Who reserves for us in the peace of a future age a spiritual and everlasting light, enlighten your hearts in the knowledge of truth, keep you from stumbling, and grant that “you may walk honestly as in the day.”",
+      "passage": "May the Father of the true light, Who has adorned day with celestial light, Who has made the fire to shine which illuminates us during the night, Who reserves for us in the peace of a future age a spiritual and everlasting light, enlighten your hearts in the knowledge of truth, keep you from stumbling, and grant that “you may walk honestly as in the day.” Thus shall you shine as the sun in the midst of the glory of the saints, and I shall glory in you in the day of Christ, to Whom belong all glory and power for ever and ever. Amen.",
+      "source": "St. Basil the Great, Hexaemeron, Homily 2, the closing words (Nicene and Post-Nicene Fathers, second series, vol. 8)",
+      "themes": [
+        "Basil the Great",
+        "evening",
+        "light",
+        "night",
+        "blessing",
+        "prayer"
+      ],
+      "needs": [
+        "can't sleep"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf208; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-basil-letter-5",
+      "text": "Be perfectly assured of this, that though the reasons for what is ordained by God are beyond us, yet always what is arranged for us by Him Who is wise and Who loves us is to be accepted, be it ever so grievous to endure.",
+      "passage": "Play the man, then, I implore you; the blow is a heavy one, but stand firm; do not fall under the weight of your grief; do not lose heart. Be perfectly assured of this, that though the reasons for what is ordained by God are beyond us, yet always what is arranged for us by Him Who is wise and Who loves us is to be accepted, be it ever so grievous to endure. He Himself knows how He is appointing what is best for each and why the terms of life that He fixes for us are unequal. There exists some reason incomprehensible to man why some are sooner carried far away from us, and some are left a longer while behind to bear the burdens of this painful life.",
+      "source": "St. Basil the Great, Letter 5, to Nectarius, on the death of his son, section 2 (Nicene and Post-Nicene Fathers, second series, vol. 8)",
+      "themes": [
+        "Basil the Great",
+        "loss",
+        "bereavement",
+        "death",
+        "sorrow",
+        "trust",
+        "providence",
+        "why"
+      ],
+      "needs": [
+        "grieving",
+        "in pain"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf208; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-basil-spirit-23",
+      "text": "Through His aid hearts are lifted up, the weak are held by the hand, and they who are advancing are brought to perfection.",
+      "passage": "Through His aid hearts are lifted up, the weak are held by the hand, and they who are advancing are brought to perfection. Shining upon those that are cleansed from every spot, He makes them spiritual by fellowship with Himself. Just as when a sunbeam falls on bright and transparent bodies, they themselves become brilliant too, and shed forth a fresh brightness from themselves, so souls wherein the Spirit dwells, illuminated by the Spirit, themselves become spiritual, and send forth their grace to others.",
+      "source": "St. Basil the Great, On the Holy Spirit, ch. 9, section 23 (Nicene and Post-Nicene Fathers, second series, vol. 8)",
+      "themes": [
+        "Basil the Great",
+        "Holy Spirit",
+        "light",
+        "grace",
+        "weakness",
+        "help"
+      ],
+      "needs": [
+        "weary",
+        "lonely"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf208; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-basil-psalm-1",
+      "text": "A psalm is souls' calm, herald of peace, hushing the swell and agitation of thoughts.",
+      "passage": "A psalm is souls' calm, herald of peace, hushing the swell and agitation of thoughts. It soothes the passions of the soul; it brings her license under law. A psalm is welder of friendship, atonement of adversaries, reconciliation of haters. Who can regard a man as his enemy, when they have lifted up one voice to God together? So Psalmody gives us the best of all boons, love. Psalmody has bethought her of concerted singing as a mighty bond of union, and links the people together in a symphony of one song. A psalm puts fiends to flight, and brings the aid of angels to our side; it is armour in the terrors of the night; in the toils of the day it is refreshment; to infants it is a protection, to men in life's prime a pride, to elders a consolation, to women an adornment. It turns wastes into homes. It brings wisdom into marts and meetings. To beginners it is an alphabet, to all who are advancing an improvement, to the perfect a confirmation. It is the voice of the church. It gladdens feasts. It produces godly sorrow. It brings a tear even from a heart of stone. A psalm is angels' work, the heavenly conversation, the spiritual sacrifice.",
+      "source": "St. Basil the Great, Homily on Psalm 1, as quoted in the introduction to Nicene and Post-Nicene Fathers, second series, vol. 8",
+      "themes": [
+        "Basil the Great",
+        "psalms",
+        "singing",
+        "music",
+        "peace",
+        "calm",
+        "night"
+      ],
+      "needs": [
+        "anxious",
+        "can't sleep"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf208"
+    },
+    {
+      "id": "fa-cyril-lecture-2-19",
+      "text": "The Lord is loving unto man, and swift to pardon, but slow to punish. Let no man therefore despair of his own salvation.",
+      "passage": "The Lord is loving unto man, and swift to pardon, but slow to punish. Let no man therefore despair of his own salvation. Peter, the chiefest and foremost of the Apostles, denied the Lord thrice before a little maid: but he repented himself, and wept bitterly. Now weeping shews the repentance of the heart: and therefore he not only received forgiveness for his denial, but also held his Apostolic dignity unforfeited.",
+      "source": "St. Cyril of Jerusalem, Catechetical Lecture 2, section 19 (Nicene and Post-Nicene Fathers, second series, vol. 7)",
+      "themes": [
+        "Cyril of Jerusalem",
+        "repentance",
+        "forgiveness",
+        "mercy",
+        "guilt",
+        "regret",
+        "shame",
+        "Peter"
+      ],
+      "needs": [
+        "need courage"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf207; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-cyril-lecture-18-9",
+      "text": "Cannot God then, who has made us out of imperfect materials, raise us up when we have fallen into decay?",
+      "passage": "A hundred or two hundred years ago, we all, speakers and hearers, where were we? Know we not the groundwork of the substance of our bodies? Knowest thou not how from weak and shapeless and simple elements we are engendered, and out of what is simple and weak a living man is formed? and how that weak element being made flesh is changed into strong sinews, and bright eyes, and sensitive nose, and hearing ears, and speaking tongue, and beating heart, and busy hands, and swift feet, and into members of all kinds? and how that once weak element becomes a shipwright, and a builder, and an architect, and a craftsman of various arts, and a soldier, and a ruler, and a lawgiver, and a king? Cannot God then, who has made us out of imperfect materials, raise us up when we have fallen into decay?",
+      "source": "St. Cyril of Jerusalem, Catechetical Lecture 18, section 9 (Nicene and Post-Nicene Fathers, second series, vol. 7)",
+      "themes": [
+        "Cyril of Jerusalem",
+        "resurrection",
+        "death",
+        "body",
+        "creation",
+        "hope"
+      ],
+      "needs": [
+        "grieving"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf207; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-gregory-naz-1-4",
+      "text": "Yesterday I was crucified with Him; to-day I am glorified with Him; yesterday I died with Him; to-day I am quickened with Him; yesterday I was buried with Him; to-day I rise with Him.",
+      "passage": "Yesterday I was crucified with Him; to-day I am glorified with Him; yesterday I died with Him; to-day I am quickened with Him; yesterday I was buried with Him; to-day I rise with Him. But let us offer to Him Who suffered and rose again for us—you will think perhaps that I am going to say gold, or silver, or woven work or transparent and costly stones, the mere passing material of earth, that remains here below, and is for the most part always possessed by bad men, slaves of the world and of the Prince of the world. Let us offer ourselves, the possession most precious to God, and most fitting; let us give back to the Image what is made after the Image. Let us recognize our Dignity; let us honour our Archetype; let us know the power of the Mystery, and for what Christ died.",
+      "source": "St. Gregory the Theologian (Nazianzen), Oration 1, section 4 (Nicene and Post-Nicene Fathers, second series, vol. 7)",
+      "themes": [
+        "Gregory the Theologian",
+        "Gregory of Nazianzus",
+        "Nazianzen",
+        "Pascha",
+        "Easter",
+        "resurrection",
+        "joy",
+        "renewal"
+      ],
+      "needs": [
+        "grateful",
+        "need courage"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf207; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-gregory-naz-7-21",
+      "text": "I believe the words of the wise, that every fair and God-beloved soul, when, set free from the bonds of the body, it departs hence, at once enjoys a sense and perception of the blessings which await it, inasmuch as that which darkened it has been purged away, or laid aside—I know not how else to term it—and feels a wondrous pleasure and exultation, and goes rejoicing to meet its Lord, having escaped as it were from the grievous poison of life here, and shaken off the fetters which bound it and held down the wings of the mind, and so enters on the enjoyment of the bliss laid up for it, of which it has even now some conception.",
+      "source": "St. Gregory the Theologian (Nazianzen), Oration 7, On his brother St. Caesarius, section 21 (Nicene and Post-Nicene Fathers, second series, vol. 7)",
+      "themes": [
+        "Gregory the Theologian",
+        "Gregory of Nazianzus",
+        "Nazianzen",
+        "death",
+        "heaven",
+        "soul",
+        "loss",
+        "bereavement",
+        "funeral"
+      ],
+      "needs": [
+        "grieving"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf207; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-gregory-naz-27-5",
+      "text": "For we ought to think of God even more often than we draw our breath; and if the expression is permissible, we ought to do nothing else.",
+      "source": "St. Gregory the Theologian (Nazianzen), Oration 27, section 5 (Nicene and Post-Nicene Fathers, second series, vol. 7)",
+      "themes": [
+        "Gregory the Theologian",
+        "Gregory of Nazianzus",
+        "Nazianzen",
+        "prayer",
+        "remembrance of God",
+        "breath",
+        "breathing"
+      ],
+      "needs": [
+        "lonely",
+        "grateful"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf207"
+    },
+    {
+      "id": "fa-gregory-nyssa-infants",
+      "text": "Nay, look only at an ear of corn, at the germinating of some plant, at a ripe bunch of grapes, at the beauty of early autumn, whether in fruit or flower, at the grass springing unbidden, at the mountain reaching up with its summit to the height of the ether, at the springs on its slopes bursting from those swelling breasts, and running in rivers through the glens, at the sea receiving those streams from every direction and yet remaining within its limits, with waves edged by the stretches of beach and never stepping beyond those fixed boundaries of continent: look at these and such-like sights, and how can the eye of reason fail to find in them all that our education for Realities requires?",
+      "source": "St. Gregory of Nyssa, On Infants' Early Deaths (Nicene and Post-Nicene Fathers, second series, vol. 5)",
+      "themes": [
+        "Gregory of Nyssa",
+        "nature",
+        "creation",
+        "beauty",
+        "sea",
+        "mountains",
+        "autumn",
+        "harvest"
+      ],
+      "needs": [
+        "grateful"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf205; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-ambrose-satyrus-1-6",
+      "text": "For I have not lost but changed my intercourse with thee; before we were inseparable in the body, now we are undivided in affection; for thou remainest with me, and ever wilt remain.",
+      "passage": "For why should I weep for thee, my most loving brother, who wast thus torn from me that thou mightest be the brother of all? For I have not lost but changed my intercourse with thee; before we were inseparable in the body, now we are undivided in affection; for thou remainest with me, and ever wilt remain.",
+      "source": "St. Ambrose of Milan, On the Decease of His Brother Satyrus, Book 1, section 6 (Nicene and Post-Nicene Fathers, second series, vol. 10)",
+      "themes": [
+        "Ambrose",
+        "brother",
+        "sister",
+        "loss",
+        "death",
+        "bereavement",
+        "love",
+        "family"
+      ],
+      "needs": [
+        "grieving",
+        "lonely"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf210; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-ambrose-duties-3-19",
+      "text": "We are born in such a way that limb combines with limb, and one works with another, and all assist each other in mutual service.",
+      "passage": "This is a true law of nature, which binds us to show all kindly feeling, so that we should all of us in turn help one another, as parts of one body, and should never think of depriving another of anything, seeing it is against the law of nature even to abstain from giving help. We are born in such a way that limb combines with limb, and one works with another, and all assist each other in mutual service. But if one fails in its duty, the rest are hindered.",
+      "source": "St. Ambrose of Milan, On the Duties of the Clergy, Book 3, ch. 3, section 19 (Nicene and Post-Nicene Fathers, second series, vol. 10)",
+      "themes": [
+        "Ambrose",
+        "helping others",
+        "kindness",
+        "community",
+        "service",
+        "family"
+      ],
+      "needs": [
+        "lonely"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf210; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-chrysostom-matthew-11",
+      "text": "And though thou fall once, twice, many times in thy training, despair not, but stand again, and wrestle; and do not give up until thou hast bound on thee the glorious crown of triumph over the devil, and hast for the time to come stored up the riches of virtue in an inviolable treasure-house.",
+      "passage": "And though thou fall once, twice, many times in thy training, despair not, but stand again, and wrestle; and do not give up until thou hast bound on thee the glorious crown of triumph over the devil, and hast for the time to come stored up the riches of virtue in an inviolable treasure-house. For if thou shouldest establish thyself in the habits of this noble self-restraint, then, not even when remiss, wilt thou be able to transgress any of the commandments, habit imitating the solidity of nature.",
+      "source": "St. John Chrysostom, Homily 11 on the Gospel of Matthew (Nicene and Post-Nicene Fathers, first series, vol. 10)",
+      "themes": [
+        "John Chrysostom",
+        "perseverance",
+        "beginning again",
+        "failure",
+        "fall",
+        "try again"
+      ],
+      "needs": [
+        "need courage",
+        "weary"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf110; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-chrysostom-lowliness",
+      "text": "For nothing—nothing is more powerful than prayer when fervent and genuine.",
+      "passage": "For nothing—nothing is more powerful than prayer when fervent and genuine. This both disperses present dangers, and rescues from the penalties which take place at that hour. That therefore we may both complete our passage through the present life with ease, and depart thither with confidence, with much zeal and eagerness let us perform this perpetually.",
+      "source": "St. John Chrysostom, Homily Concerning Lowliness of Mind (Nicene and Post-Nicene Fathers, first series, vol. 9)",
+      "themes": [
+        "John Chrysostom",
+        "prayer",
+        "strength",
+        "asking"
+      ],
+      "needs": [
+        "anxious",
+        "need courage"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf109; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-chrysostom-theodore-hope",
+      "text": "For this assuredly it is which, like some strong cord suspended from the heavens, supports our souls, gradually drawing towards that world on high those who cling firmly to it, and lifting them above the tempest of the evils of this life.",
+      "passage": "For the reason why the devil plunges us into thoughts of despair is that he may cut off the hope which is towards God, the safe anchor, the foundation of our life, the guide of the way which leads to heaven, the salvation of perishing souls. \"For by hope\" it is said, \"we are saved.\" For this assuredly it is which, like some strong cord suspended from the heavens, supports our souls, gradually drawing towards that world on high those who cling firmly to it, and lifting them above the tempest of the evils of this life.",
+      "source": "St. John Chrysostom, An Exhortation to Theodore After His Fall, Letter 1, section 2 (Nicene and Post-Nicene Fathers, first series, vol. 9)",
+      "themes": [
+        "John Chrysostom",
+        "hope",
+        "despair",
+        "depression",
+        "anchor",
+        "storm",
+        "discouragement"
+      ],
+      "needs": [
+        "weary",
+        "need courage"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf109; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-chrysostom-widow",
+      "text": "For this death is not death, but only a kind of emigration and translation from the worse to the better, from earth to heaven, from men to angels, and archangels, and Him who is the Lord of angels and archangels.",
+      "source": "St. John Chrysostom, Letter to a Young Widow, section 3 (Nicene and Post-Nicene Fathers, first series, vol. 9)",
+      "themes": [
+        "John Chrysostom",
+        "death",
+        "loss",
+        "husband",
+        "widow",
+        "widower",
+        "heaven",
+        "bereavement"
+      ],
+      "needs": [
+        "grieving"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf109; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-chrysostom-statues-17",
+      "text": "Let us give thanks then, not only that God hath calmed the tempest, but that He suffered it to take place; not only that He rescued us from shipwreck, but that He allowed us to fall into such distress; and such an extreme peril to hang over us.",
+      "passage": "Let us give thanks then, not only that God hath calmed the tempest, but that He suffered it to take place; not only that He rescued us from shipwreck, but that He allowed us to fall into such distress; and such an extreme peril to hang over us. Thus also Paul bids us \"in every thing give thanks.\" But when he says, \"In every thing give thanks,\" he means not only in our deliverance from evils, but also at the time when we suffer those evils.",
+      "source": "St. John Chrysostom, Homilies on the Statues, Homily 17, section 1 (Nicene and Post-Nicene Fathers, first series, vol. 9)",
+      "themes": [
+        "John Chrysostom",
+        "thanksgiving",
+        "thanks",
+        "gratitude",
+        "storm",
+        "trouble",
+        "hard times"
+      ],
+      "needs": [
+        "grateful",
+        "in pain"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf109; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-chrysostom-romans-15",
+      "text": "For should even tribulation, or poverty, or imprisonment, or famines, or deaths, or anything else whatsoever come upon us, God is able to change all these things into the opposite.",
+      "passage": "Now when he speaks of \"all things,\" he mentions even the things that seem painful. For should even tribulation, or poverty, or imprisonment, or famines, or deaths, or anything else whatsoever come upon us, God is able to change all these things into the opposite. For this is quite an instance of His unspeakable power, His making things seemingly painful to be lightsome to us, and turning them into that which is helpful to us. And so he does not say, that \"them that love God,\" no grievance approacheth, but, that it \"works together for good,\" that is to say, that He useth the grievous things themselves to make the persons so plotted against approved.",
+      "source": "St. John Chrysostom, Homily 15 on the Epistle to the Romans (Nicene and Post-Nicene Fathers, first series, vol. 11)",
+      "themes": [
+        "John Chrysostom",
+        "trouble",
+        "providence",
+        "illness",
+        "poverty",
+        "trust",
+        "hard times",
+        "all things work together for good"
+      ],
+      "needs": [
+        "in pain",
+        "anxious"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf111; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-chrysostom-john-62",
+      "text": "So do thou; weep, but gently, but with decency, but with the fear of God.",
+      "passage": "I know that our nature asks and seeks for its friends and daily companions; it cannot but be grieved. As also Christ showed, for He wept over Lazarus. So do thou; weep, but gently, but with decency, but with the fear of God. If so thou weepest, thou dost so not as disbelieving the Resurrection, but as not enduring the separation. Since even over those who are leaving us, and departing to foreign lands, we weep, yet we do this not as despairing. And so do thou weep, as if thou wert sending one on his way to another land.",
+      "source": "St. John Chrysostom, Homily 62 on the Gospel of John, sections 4-5 (Nicene and Post-Nicene Fathers, first series, vol. 14)",
+      "themes": [
+        "John Chrysostom",
+        "tears",
+        "weeping",
+        "mourning",
+        "sorrow",
+        "loss",
+        "bereavement",
+        "crying"
+      ],
+      "needs": [
+        "grieving"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf114; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-chrysostom-acts-26",
+      "text": "Rise thou up also, and behold the quire of the stars, the deep silence, the profound repose: contemplate with awe the order of thy Master's household.",
+      "passage": "Rise thou up also, and behold the quire of the stars, the deep silence, the profound repose: contemplate with awe the order of thy Master's household. Then is thy soul purer: it is lighter, and subtler, and soaring disengaged: the darkness itself, the profound silence, are sufficient to lead thee to compunction.",
+      "source": "St. John Chrysostom, Homily 26 on the Acts of the Apostles (Nicene and Post-Nicene Fathers, first series, vol. 11)",
+      "themes": [
+        "John Chrysostom",
+        "night",
+        "stars",
+        "silence",
+        "sleepless",
+        "insomnia",
+        "awake",
+        "prayer"
+      ],
+      "needs": [
+        "can't sleep",
+        "lonely"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf111; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-augustine-conf-1-1",
+      "text": "Thou awakest us to delight in Thy praise; for Thou madest us for Thyself, and our heart is restless, until it repose in Thee.",
+      "passage": "Great art Thou, O Lord, and greatly to be praised; great is Thy power, and Thy wisdom infinite. And Thee would man praise; man, but a particle of Thy creation; man, that bears about him his mortality, the witness of his sin, the witness that Thou resistest the proud: yet would man praise Thee; he, but a particle of Thy creation. Thou awakest us to delight in Thy praise; for Thou madest us for Thyself, and our heart is restless, until it repose in Thee.",
+      "source": "St. Augustine, Confessions, Book 1 (translated by E. B. Pusey)",
+      "themes": [
+        "Augustine",
+        "rest",
+        "restless",
+        "longing for God",
+        "praise",
+        "searching"
+      ],
+      "needs": [
+        "weary",
+        "lonely"
+      ],
+      "checked": "gutenberg.org/ebooks/3296"
+    },
+    {
+      "id": "fa-augustine-conf-10",
+      "text": "Thou wert with me, but I was not with Thee.",
+      "passage": "Too late loved I Thee, O Thou Beauty of ancient days, yet ever new! too late I loved Thee! And behold, Thou wert within, and I abroad, and there I searched for Thee; deformed I, plunging amid those fair forms which Thou hadst made. Thou wert with me, but I was not with Thee. Things held me far from Thee, which, unless they were in Thee, were not at all. Thou calledst, and shoutedst, and burstest my deafness. Thou flashedst, shonest, and scatteredst my blindness. Thou breathedst odours, and I drew in breath and panted for Thee. I tasted, and hunger and thirst. Thou touchedst me, and I burned for Thy peace.",
+      "source": "St. Augustine, Confessions, Book 10 (translated by E. B. Pusey)",
+      "themes": [
+        "Augustine",
+        "longing for God",
+        "beauty",
+        "too late",
+        "regret",
+        "searching",
+        "love of God"
+      ],
+      "needs": [
+        "lonely"
+      ],
+      "checked": "gutenberg.org/ebooks/3296"
+    },
+    {
+      "id": "fa-cassian-conference-10",
+      "text": "For one who is constantly calling on his protector, is certain that He is always at hand.",
+      "passage": "And so for keeping up continual recollection of God this pious formula is to be ever set before you. \"O God, make speed to save me: O Lord, make haste to help me,\" for this verse has not unreasonably been picked out from the whole of Scripture for this purpose. For it embraces all the feelings which can be implanted in human nature, and can be fitly and satisfactorily adapted to every condition, and all assaults. Since it contains an invocation of God against every danger, it contains humble and pious confession, it contains the watchfulness of anxiety and continual fear, it contains the thought of one's own weakness, confidence in the answer, and the assurance of a present and ever ready help. For one who is constantly calling on his protector, is certain that He is always at hand. It contains the glow of love and charity, it contains a view of the plots, and a dread of the enemies, from which one, who sees himself day and night hemmed in by them, confesses that he cannot be set free without the aid of his defender. This verse is an impregnable wall for all who are labouring under the attacks of demons, as well as impenetrable coat of mail and a strong shield. It does not suffer those who are in a state of moroseness and anxiety of mind, or depressed by sadness or all kinds of thoughts to despair of saving remedies, as it shows that He, who is invoked, is ever looking on at our struggles and is not far from His suppliants. It warns us whose lot is spiritual success and delight of heart that we ought not to be at all elated or puffed up by our happy condition, which it assures us cannot last without God as our protector, while it implores Him not only always but even speedily to help us. This verse, I say, will be found helpful and useful to every one of us in whatever condition we may be.",
+      "source": "St. John Cassian, Conferences, Conference 10, ch. 10, words of Abbot Isaac (Nicene and Post-Nicene Fathers, second series, vol. 11)",
+      "themes": [
+        "John Cassian",
+        "prayer",
+        "short prayer",
+        "anxiety",
+        "sadness",
+        "depression",
+        "help",
+        "O God make speed to save me"
+      ],
+      "needs": [
+        "anxious",
+        "afraid",
+        "weary"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf211; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-leo-sermon-21",
+      "text": "For there is no proper place for sadness, when we keep the birthday of the Life, which destroys the fear of mortality and brings to us the joy of promised eternity.",
+      "passage": "Our Saviour, dearly-beloved, was born today: let us be glad. For there is no proper place for sadness, when we keep the birthday of the Life, which destroys the fear of mortality and brings to us the joy of promised eternity. No one is kept from sharing in this happiness. There is for all one common measure of joy, because as our Lord the destroyer of sin and death finds none free from charge, so is He come to free us all. Let the saint exult in that he draws near to victory. Let the sinner be glad in that he is invited to pardon. Let the gentile take courage in that he is called to life.",
+      "source": "St. Leo the Great, Sermon 21, On the Feast of the Nativity (Nicene and Post-Nicene Fathers, second series, vol. 12)",
+      "themes": [
+        "Leo the Great",
+        "Nativity",
+        "Christmas",
+        "joy",
+        "birth of Christ",
+        "gladness"
+      ],
+      "needs": [
+        "grateful",
+        "afraid"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf212; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-gregory-great-barbara",
+      "text": "But, since in no state of despair ought there to be distrust in the mercy of our Redeemer, raise your spirits for the comforting of your father, place your hope in the hand of Almighty God, and by His protection we trust that He will guard you from all adversity, and cheer your tribulation, and grant you to be favourably disposed of according to your father's desires.",
+      "source": "St. Gregory the Great (the Dialogist), Epistles, Book 11, to Barbara and Antonina, on the sickness of their father (Nicene and Post-Nicene Fathers, second series, vol. 13)",
+      "themes": [
+        "Gregory the Great",
+        "Gregory the Dialogist",
+        "illness",
+        "sickness",
+        "father",
+        "parent",
+        "hope",
+        "despair",
+        "family"
+      ],
+      "needs": [
+        "anxious",
+        "grieving"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf213; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    },
+    {
+      "id": "fa-damascene-cross",
+      "text": "This is the shield and weapon against, and trophy over, the devil. This is the seal that the destroyer may not touch you, as saith the Scripture. This is the resurrection of those lying in death, the support of the standing, the staff of the weak, the rod of the flock, the safe conduct of the earnest, the perfection of those that press forwards, the salvation of soul and body, the aversion of all things evil, the patron of all things good, the taking away of sin, the plant of resurrection, the tree of eternal life.",
+      "source": "St. John of Damascus, Exposition of the Orthodox Faith, Book 4, ch. 11 (Nicene and Post-Nicene Fathers, second series, vol. 9)",
+      "themes": [
+        "John of Damascus",
+        "John Damascene",
+        "cross",
+        "protection",
+        "strength",
+        "weakness"
+      ],
+      "needs": [
+        "afraid",
+        "weary"
+      ],
+      "checked": "ccel.org/ccel/schaff/npnf209; copied from the same text in HistoricalChristianFaith/Writings-Database"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "updated": "2026-12-29.6",
+  "shelves": [
+    {
+      "id": "psalms-kjv",
+      "name": "Psalms",
+      "description": "From the Book of Psalms, King James Version.",
+      "file": "psalms-kjv.json",
+      "on": true,
+      "updated": "2026-12-29.4"
+    },
+    {
+      "id": "psalms-brenton",
+      "name": "Psalms (Septuagint)",
+      "description": "The whole Psalter in Brenton’s translation of the Greek Old Testament, 1851, with Psalm 151.",
+      "file": "psalms-brenton.json",
+      "on": true,
+      "updated": "2026-12-29.4"
+    },
+    {
+      "id": "scripture-kjv",
+      "name": "Scripture",
+      "description": "Short passages from the King James Bible.",
+      "file": "scripture-kjv.json",
+      "on": true,
+      "updated": "2026-12-29.4"
+    },
+    {
+      "id": "proverbs-wisdom",
+      "name": "Proverbs and wisdom",
+      "description": "From Proverbs and Ecclesiastes.",
+      "file": "proverbs-wisdom.json",
+      "on": true,
+      "updated": "2026-12-29.4"
+    },
+    {
+      "id": "hymns-poems",
+      "name": "Hymns and poems",
+      "description": "Older verses, sung and said.",
+      "file": "hymns-poems.json",
+      "on": true,
+      "updated": "2026-12-29.2"
+    },
+    {
+      "id": "fathers",
+      "name": "The Fathers",
+      "description": "Early teachers of the Church, in older translations.",
+      "file": "fathers.json",
+      "on": true,
+      "updated": "2026-12-29.4"
+    },
+    {
+      "id": "bible-kjv",
+      "name": "The Bible",
+      "description": "King James Version. The New Testament is here; the Old Testament is still to be added.",
+      "file": "bible-kjv.json",
+      "on": true,
+      "updated": "2026-12-29.1"
+    }
+  ]
+}
