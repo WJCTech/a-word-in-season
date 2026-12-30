@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30.3",
+  "updated": "2026-12-30.4",
   "shelves": [
     {
       "id": "psalms-kjv",
@@ -47,7 +47,7 @@
       "description": "Early teachers of the Church, in older translations.",
       "file": "fathers.json",
       "on": true,
-      "updated": "2026-12-29.4"
+      "updated": "2026-12-30.4"
     },
     {
       "id": "bible-kjv",

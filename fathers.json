@@ -4,7 +4,14 @@
   "description": "Early teachers of the Church, in older translations.",
   "length": "full",
   "symbols": true,
-  "updated": "2026-12-29.4",
+  "updated": "2026-12-30.4",
+  "whole": [
+    {
+      "shelf": "athanasius-incarnation",
+      "book": "INC",
+      "label": "St. Athanasius, On the Incarnation"
+    }
+  ],
   "entries": [
     {
       "id": "fa-clement-1-20",

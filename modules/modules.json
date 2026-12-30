@@ -1,0 +1,15 @@
+{
+  "modules": [
+    {
+      "id": "athanasius-incarnation",
+      "file": "athanasius-incarnation.json",
+      "module": "work",
+      "name": "On the Incarnation",
+      "by": "St. Athanasius",
+      "about": "Why God the Word became man, by St. Athanasius of Alexandria. A whole work of the fourth century, in 57 short chapters.",
+      "version": "2026-12-30.1",
+      "size": 156369
+    }
+  ],
+  "kind": "a-word-in-season modules"
+}
