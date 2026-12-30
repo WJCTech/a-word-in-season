@@ -1,0 +1,1242 @@
+{
+ "module": "dictionary",
+ "id": "glossary",
+ "name": "Plain words",
+ "by": "Written by AI",
+ "label": "Written by AI.",
+ "checked": "",
+ "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it. Not yet checked by a person.",
+ "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book.",
+ "version": "2026-12-30.4",
+ "works": {
+  "chrysostom": {
+   "cite": "St. John Chrysostom, Homilies on the Gospel of Saint Matthew (Nicene and Post-Nicene Fathers, first series, vol. 10, 1888)",
+   "copy": "https://ccel.org/ccel/schaff/npnf110"
+  },
+  "catena": {
+   "cite": "Catena Aurea on St. Mark, gathered by Thomas Aquinas (Oxford translation, 1842)",
+   "copy": "https://ccel.org/ccel/aquinas/catena2",
+   "note": "The Catena gives each Father in a shortened form, so these are his words as given there, not always his exact words."
+  },
+  "kjv": {
+   "cite": "King James Bible, as in this app"
+  },
+  "josephus": {
+   "cite": "Flavius Josephus, translated by William Whiston (1737)",
+   "copy": "https://ccel.org/ccel/josephus/complete",
+   "note": "Words in square brackets were added by the translator."
+  }
+ },
+ "entries": [
+  {
+   "id": "gospel",
+   "term": "Gospel",
+   "text": [
+    "Good news. The word names first the message itself, that in Jesus Christ the kingdom of God has come near (Mark 1:14-15), and then each of the four books that tell it: Matthew, Mark, Luke and John.",
+    {
+     "quote": {
+      "who": "Pseudo-Jerome",
+      "name": "Pseudo-Jerome",
+      "pseudo": true,
+      "via": "catena",
+      "work": "Catena Aurea",
+      "place": "on Mark 1:1",
+      "source": "catena",
+      "at": "MRK 1:1",
+      "words": "The Greek word ‘Evangelium’ means good tidings"
+     }
+    }
+   ],
+   "refs": [
+    "MRK 1:1",
+    "MRK 1:14-15"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "forerunner",
+   "term": "Forerunner",
+   "also": [
+    "the Forerunner",
+    "John the Baptist"
+   ],
+   "orthodox": true,
+   "text": [
+    "A name the Fathers give to St. John the Baptist. A forerunner is one who goes ahead to announce who is coming. It answers to the prophecy with which Mark begins: “Behold, I send my messenger before thy face, which shall prepare thy way before thee.”"
+   ],
+   "refs": [
+    "MRK 1:2",
+    "MRK 1:7"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 1:16-20",
+    "source": "catena",
+    "at": "MRK 1:16-20",
+    "words": "As the Evangelist John relates, Peter and Andrew were disciples of the Forerunner"
+   }
+  },
+  {
+   "id": "baptism",
+   "term": "Baptism",
+   "text": [
+    "A washing in water. John’s was “the baptism of repentance”: people came to him confessing their sins and were baptized in the Jordan. John himself said that one was coming who would baptize “with the Holy Ghost.” Christian baptism is the baptism the Lord commanded, “in the name of the Father, and of the Son, and of the Holy Ghost,” by which a person is joined to Christ and enters the Church."
+   ],
+   "refs": [
+    "MRK 1:4-5",
+    "MRK 1:8",
+    "MAT 28:19"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 1:4-8",
+    "source": "catena",
+    "at": "MRK 1:4-8",
+    "words": "The baptism of John had not remission of sins, but only brought men to penitence."
+   }
+  },
+  {
+   "id": "repentance",
+   "term": "Repentance",
+   "also": [
+    "repent",
+    "penitence"
+   ],
+   "text": [
+    "Turning back to God: owning one’s sins, and changing one’s mind and one’s life. It is the first word of John’s preaching and of the Lord’s: “repent ye, and believe the gospel.” Chrysostom notes why John called for it: not to bring punishment, but to open the way to forgiveness."
+   ],
+   "refs": [
+    "MRK 1:4",
+    "MRK 1:15"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Matthew",
+    "place": "Homily 10",
+    "borrowed": "on the preaching of John in Matthew 3",
+    "source": "chrysostom",
+    "at": "Homily 10",
+    "words": "not that they should be punished, but that they might more easily receive the subsequent remission"
+   }
+  },
+  {
+   "id": "theophany",
+   "term": "Theophany",
+   "also": [
+    "the Baptism of Christ",
+    "Epiphany"
+   ],
+   "orthodox": true,
+   "text": [
+    "The word means the showing-forth of God. Orthodox Christians use it for the Baptism of Christ in the Jordan and for the feast that keeps it, because there the Father, the Son and the Holy Spirit were made known together."
+   ],
+   "refs": [
+    "MRK 1:9-11"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Bede",
+    "name": "Bede",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 1:9-11",
+    "source": "catena",
+    "at": "MRK 1:9-11",
+    "words": "The mystery of the Trinity also is shewn forth in the baptism; the Son is baptized, the Spirit comes down in the shape of a dove, the voice of the Father bearing witness to the Son is heard."
+   },
+   "check": "That the feast is called Theophany is the Church’s usage, stated here without a book. William to confirm."
+  },
+  {
+   "id": "trinity",
+   "term": "The Holy Trinity",
+   "also": [
+    "Trinity"
+   ],
+   "orthodox": true,
+   "text": [
+    "The one God in three Persons: the Father, the Son and the Holy Spirit. The word is not in Scripture; what it names is, as at the Baptism of Christ, where the Son is baptized, the Spirit descends, and the Father speaks, and in the command to baptize “in the name of the Father, and of the Son, and of the Holy Ghost.”"
+   ],
+   "refs": [
+    "MRK 1:10-11",
+    "MAT 28:19"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Bede",
+    "name": "Bede",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 1:9-11",
+    "source": "catena",
+    "at": "MRK 1:9-11",
+    "words": "The mystery of the Trinity also is shewn forth in the baptism; the Son is baptized, the Spirit comes down in the shape of a dove, the voice of the Father bearing witness to the Son is heard."
+   }
+  },
+  {
+   "id": "septuagint",
+   "term": "Septuagint",
+   "also": [
+    "LXX",
+    "the Greek Old Testament"
+   ],
+   "orthodox": true,
+   "text": [
+    "The old Greek translation of the Old Testament, often written LXX. It is the Old Testament the Orthodox Church reads. The writers of the New Testament often quote the Old Testament in its wording, as Mark does in 1:3. In this app the Septuagint Psalms are given in Sir Lancelot Brenton’s English translation."
+   ],
+   "refs": [
+    "MRK 1:3",
+    "ISA 40:3"
+   ],
+   "anchored": false,
+   "check": "That the Orthodox Church reads the Septuagint is the Church’s usage, stated here without a book. William to confirm."
+  },
+  {
+   "id": "fathers",
+   "term": "The Fathers",
+   "also": [
+    "Father",
+    "Church Fathers"
+   ],
+   "orthodox": true,
+   "text": [
+    "The holy teachers of the Church, most of them bishops and monks of its early centuries, whose writings the Church has kept and reads still: St. John Chrysostom is one. In these helps a Father’s own words are always shown apart from the words written by AI, with the name of the book they come from."
+   ],
+   "anchored": false
+  },
+  {
+   "id": "catena-aurea",
+   "term": "Catena Aurea",
+   "also": [
+    "the Catena",
+    "Golden Chain"
+   ],
+   "text": [
+    "Latin for golden chain. A commentary on the four Gospels made of short passages from the Fathers, linked together verse by verse. It was gathered by Thomas Aquinas, a teacher of the Latin West, and is used here only for the Fathers’ words that it gathers. Because it often shortens a passage, these helps say “as given in the Catena Aurea” and do not claim a Father’s exact words."
+   ],
+   "anchored": false
+  },
+  {
+   "id": "pseudo",
+   "term": "Pseudo-",
+   "also": [
+    "Pseudo-Jerome",
+    "Pseudo-Chrysostom",
+    "Pseudo-Augustine"
+   ],
+   "text": [
+    "Set before a name, it marks a writing that was handed down under that Father’s name but is not his. The Oxford translators of the Catena Aurea marked several so. Such passages may still be worth reading, and these helps show them, but always with the Pseudo-, and never as the Father himself."
+   ],
+   "anchored": false
+  },
+  {
+   "id": "synagogue",
+   "term": "Synagogue",
+   "text": [
+    "The house in each town where the Jews met, above all on the sabbath, for prayer and the reading of the Law and the Prophets. The Lord taught in the synagogues of Galilee, and in Nazareth stood up to read from the book of the prophet Isaiah (Luke 4:16-17)."
+   ],
+   "refs": [
+    "MRK 1:21",
+    "MRK 1:39",
+    "LUK 4:16-17",
+    "ACT 15:21"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "scribes",
+   "term": "Scribes",
+   "text": [
+    "The trained teachers of the Law of Moses. The Lord said of them that they “sit in Moses’ seat.” The people of Capernaum set his teaching against theirs: he taught “as one that had authority, and not as the scribes.”"
+   ],
+   "refs": [
+    "MRK 1:22",
+    "MAT 23:2"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "sabbath",
+   "term": "Sabbath",
+   "text": [
+    "The seventh day of the week, kept by Israel as a day of rest by the commandment of God (Exodus 20:8-11). The day ended at sunset, which is why the people of Capernaum waited until evening to carry their sick to Jesus."
+   ],
+   "refs": [
+    "EXO 20:8-11",
+    "MRK 1:21",
+    "MRK 1:32"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 1:32-34",
+    "source": "catena",
+    "at": "MRK 1:32-34",
+    "words": "Because the multitude thought that it was not lawful to heal on the sabbath day, they waited for the evening, to bring those who were to be healed to Jesus."
+   }
+  },
+  {
+   "id": "unclean-spirit",
+   "term": "Unclean spirit",
+   "also": [
+    "devil",
+    "demon"
+   ],
+   "text": [
+    "An evil spirit, a demon. Mark uses both names in his first chapter: “a man with an unclean spirit” (Mark 1:23), and “devils” (Mark 1:34). A writer quoted in the Catena Aurea under the name of Chrysostom explains the word unclean:",
+    {
+     "quote": {
+      "who": "Pseudo-Chrysostom",
+      "name": "Pseudo-Chrysostom",
+      "pseudo": true,
+      "via": "catena",
+      "work": "Catena Aurea",
+      "place": "on Mark 1:23-28",
+      "source": "catena",
+      "at": "MRK 1:23-28",
+      "words": "And he is called unclean on account of his impiousness and far removal from God, and because he employs himself in all unclean and wicked works."
+     }
+    }
+   ],
+   "refs": [
+    "MRK 1:23",
+    "MRK 1:34"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "leprosy",
+   "term": "Leprosy",
+   "also": [
+    "leper"
+   ],
+   "text": [
+    "A disease of the skin which, under the Law of Moses, made a person unclean. The leper had to live apart, outside the camp, and to cry “Unclean, unclean” (Leviticus 13:45-46). One who recovered was to be shown to the priest (Leviticus 14:2). That is the law behind the Lord’s command to the man he cleansed, and it is what makes his touching the man so striking."
+   ],
+   "refs": [
+    "LEV 13:45-46",
+    "LEV 14:2",
+    "MRK 1:40-44"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Matthew",
+    "place": "Homily 25",
+    "borrowed": "on the same event in Matthew 8:1-4",
+    "source": "chrysostom",
+    "at": "Homily 25",
+    "words": "For His hand became not unclean from the leprosy, but the leprous body was rendered clean by His holy hand."
+   }
+  },
+  {
+   "id": "forgiveness",
+   "term": "Forgiveness of sins",
+   "also": [
+    "forgive",
+    "remission of sins"
+   ],
+   "text": [
+    "God’s putting away of our sins, so that they no longer stand between him and us. The Lord forgave sins on earth and showed that he had the power to do it (Mark 2:5-11). After his resurrection he gave his apostles the word, “Whose soever sins ye remit, they are remitted unto them” (John 20:23). He also taught that we must forgive if we would be forgiven (Mark 11:25-26)."
+   ],
+   "refs": [
+    "MRK 2:5-11",
+    "JHN 20:23",
+    "MRK 11:25-26"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Bede",
+    "name": "Bede",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 2:1-12",
+    "source": "catena",
+    "at": "MRK 2:1-12",
+    "words": "With the same power and majesty, by which I look upon your thoughts, I can forgive the sins of men."
+   }
+  },
+  {
+   "id": "publicans",
+   "term": "Publicans",
+   "also": [
+    "publican",
+    "tax-gatherers"
+   ],
+   "text": [
+    "Men who collected taxes and tolls. They were disliked, and were spoken of together with sinners (Mark 2:16). When publicans came to be baptized, John the Baptist told them to take no more than was appointed (Luke 3:12-13). Matthew was one before the Lord called him (Matthew 10:3)."
+   ],
+   "refs": [
+    "MRK 2:16",
+    "LUK 3:12-13",
+    "MAT 10:3"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "pharisees",
+   "term": "Pharisees",
+   "also": [
+    "Pharisee"
+   ],
+   "text": [
+    "A party among the Jews, known for keeping the Law of Moses with great care, and with it many customs handed down from their elders (Mark 7:3). Josephus says that they were thought the most skilful in explaining the law. The Lord did not blame them for keeping the law. He blamed those among them who kept its small things and left out “judgment, mercy, and faith” (Matthew 23:23). Some of them came to believe in him: Nicodemus was one (John 3:1), and Paul another (Philippians 3:5).",
+    {
+     "quote": {
+      "who": "Josephus",
+      "work": "The Jewish War",
+      "place": "2.8.14",
+      "source": "josephus",
+      "at": "Jewish War 2.8.14",
+      "words": "the Pharisees are those who are esteemed most skillful in the exact explication of their laws"
+     }
+    }
+   ],
+   "refs": [
+    "MRK 7:3",
+    "MAT 23:23",
+    "JHN 3:1",
+    "PHP 3:5"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "son-of-man",
+   "term": "Son of man",
+   "text": [
+    "The name that the Lord used most often for himself. It says that he is truly man. It also recalls the prophet Daniel, who saw “one like the Son of man” come with the clouds of heaven and receive a kingdom that will not pass away (Daniel 7:13-14). So the name holds together his lowliness and his glory."
+   ],
+   "refs": [
+    "MRK 2:10",
+    "MRK 14:62",
+    "DAN 7:13-14"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 13:21-27",
+    "source": "catena",
+    "at": "MRK 13:21-27",
+    "words": "But they shall see the Lord as the Son of Man, that is, in the body"
+   },
+   "check": "That this is the name he used most often for himself is well known from the Gospels but is not counted here. William to accept or strike."
+  },
+  {
+   "id": "fasting",
+   "term": "Fasting",
+   "also": [
+    "fast",
+    "fasts"
+   ],
+   "orthodox": true,
+   "text": [
+    "Going without food, or without certain foods, for the sake of God. It goes together with prayer and with giving to those in need (Matthew 6:1-18). The Lord fasted forty days (Matthew 4:2), and said that his disciples would fast when the bridegroom was taken from them (Mark 2:20). The Orthodox Church keeps set fasts, the greatest of them before Pascha."
+   ],
+   "refs": [
+    "MAT 6:1-18",
+    "MAT 4:2",
+    "MRK 2:20"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 9:14-29",
+    "source": "catena",
+    "at": "MRK 9:14-29",
+    "words": "for a real prayer is offered up, when fasting is joined with prayer"
+   }
+  },
+  {
+   "id": "apostle",
+   "term": "Apostle",
+   "also": [
+    "apostles",
+    "the twelve"
+   ],
+   "text": [
+    "One who is sent. The Lord chose twelve “that they should be with him, and that he might send them forth to preach” (Mark 3:14). After Judas was lost, Matthias was chosen in his place (Acts 1:26). Paul too is called an apostle, sent by the risen Lord (1 Corinthians 15:8-9). In the Orthodox Church the reading from the Epistles or the Acts at the Liturgy is also called the Apostle."
+   ],
+   "refs": [
+    "MRK 3:14",
+    "ACT 1:26",
+    "1CO 15:8-9"
+   ],
+   "anchored": false,
+   "check": "That the reading at the Liturgy is called the Apostle is Orthodox usage, not quoted from a source here. William to accept or strike."
+  },
+  {
+   "id": "mother-of-god",
+   "term": "Mother of God",
+   "also": [
+    "Theotokos",
+    "the Virgin Mary"
+   ],
+   "orthodox": true,
+   "text": [
+    "The Church’s name for the Virgin Mary. In Greek it is Theotokos, she who gave birth to God. It is said for the sake of her Son: the one whom she bore is God the Word made flesh (John 1:14). Elisabeth, filled with the Holy Ghost, had already called her “the mother of my Lord” (Luke 1:41-43)."
+   ],
+   "refs": [
+    "JHN 1:14",
+    "LUK 1:41-43"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 3:31-35",
+    "source": "catena",
+    "at": "MRK 3:31-35",
+    "words": "not only because she bore Christ, but on account of her possessing every other virtue."
+   }
+  },
+  {
+   "id": "brethren",
+   "term": "Brethren of the Lord",
+   "also": [
+    "the Lord’s brothers",
+    "brothers of Jesus"
+   ],
+   "orthodox": true,
+   "text": [
+    "The Gospels speak of brethren of the Lord and name four: James, Joses, Juda and Simon (Mark 6:3). In Scripture the word can mean near kinsmen as well as sons of one mother: Abram calls Lot, his brother’s son, his brother (Genesis 13:8; Genesis 14:12-14). The Church confesses that Mary remained ever a virgin, and does not take these men to be her children. The first of them, James, became bishop in Jerusalem and died a martyr."
+   ],
+   "refs": [
+    "MRK 6:3",
+    "GEN 13:8",
+    "GEN 14:12-14"
+   ],
+   "anchored": false,
+   "check": "The Church’s teaching on the brethren, and James as bishop, are stated here without a quotation (Eusebius, Church History 2.1 and 2.23, tells of James). William to accept or strike."
+  },
+  {
+   "id": "parable",
+   "term": "Parable",
+   "also": [
+    "parables"
+   ],
+   "text": [
+    "A likeness or a short story, taken from common life, that carries a teaching about the things of God. A parable shows the truth to one who wants to learn, and leaves the careless hearer with only a story (Mark 4:10-13)."
+   ],
+   "refs": [
+    "MRK 4:10-13"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Pseudo-Jerome",
+    "name": "Pseudo-Jerome",
+    "pseudo": true,
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 4:1-20",
+    "source": "catena",
+    "at": "MRK 4:1-20",
+    "words": "For parable is the Greek for a similitude"
+   }
+  },
+  {
+   "id": "kingdom",
+   "term": "Kingdom of God",
+   "also": [
+    "kingdom of heaven"
+   ],
+   "text": [
+    "Not a country, but the reign of God: life in which he is truly King. The Lord said that it was at hand, because he himself had come (Mark 1:15). It is here already where God is obeyed, and it will come in fulness at the end. We ask for it whenever we say, “Thy kingdom come” (Matthew 6:10)."
+   ],
+   "refs": [
+    "MRK 1:15",
+    "MAT 6:10"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Origen",
+    "name": "Origen",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 1:14-15",
+    "source": "catena",
+    "at": "MRK 1:14-15",
+    "words": "For by the kingdom of God is to be understood that in which God reigns"
+   }
+  },
+  {
+   "id": "mystery",
+   "term": "Mystery",
+   "also": [
+    "mysteries",
+    "sacrament"
+   ],
+   "orthodox": true,
+   "text": [
+    "In Scripture, something of God that was hidden and is now shown to those who can receive it: “Unto you it is given to know the mystery of the kingdom of God” (Mark 4:11). Orthodox Christians also use the word for what others call the sacraments, such as Baptism and the Eucharist, in which God gives his grace through things that can be seen and touched."
+   ],
+   "refs": [
+    "MRK 4:11"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "decapolis",
+   "term": "Decapolis",
+   "text": [
+    "A region mostly to the east of the Jordan and the sea of Galilee. The name is Greek for ten cities. The man out of whom the legion was cast was the first to tell of the Lord there (Mark 5:20).",
+    {
+     "quote": {
+      "who": "St. Bede",
+      "name": "Bede",
+      "via": "catena",
+      "work": "Catena Aurea",
+      "place": "on Mark 7:31-37",
+      "source": "catena",
+      "at": "MRK 7:31-37",
+      "words": "Decapolis is a region of ten cities, across the Jordan, to the east, over against Galilee"
+     }
+    }
+   ],
+   "refs": [
+    "MRK 5:20"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "falling-asleep",
+   "term": "Falling asleep",
+   "also": [
+    "asleep in the Lord",
+    "sleep of death",
+    "dormition"
+   ],
+   "orthodox": true,
+   "text": [
+    "The Church’s way of speaking of the death of a Christian. It comes from the Lord, who said of a dead child, “the damsel is not dead, but sleepeth” (Mark 5:39), and of Lazarus, “Our friend Lazarus sleepeth” (John 11:11). A sleeper wakes. So the word says that death is real, and that it is not the end (1 Thessalonians 4:13-14)."
+   ],
+   "refs": [
+    "MRK 5:39",
+    "JHN 11:11",
+    "1TH 4:13-14"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "unction",
+   "term": "Anointing with oil",
+   "also": [
+    "Holy Unction",
+    "anointing of the sick"
+   ],
+   "orthodox": true,
+   "text": [
+    "The apostles “anointed with oil many that were sick, and healed them” (Mark 6:13). James tells the sick to call for the elders of the church, to be prayed over and anointed in the name of the Lord (James 5:14-15). The Church does this still, for the healing of soul and body, and calls it Holy Unction."
+   ],
+   "refs": [
+    "MRK 6:13",
+    "JAS 5:14-15"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Bede",
+    "name": "Bede",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 6:6-13",
+    "source": "catena",
+    "at": "MRK 6:6-13",
+    "words": "persons possessed or afflicted with any disease whatever, should be anointed with oil consecrated by priestly blessing."
+   }
+  },
+  {
+   "id": "penny",
+   "term": "Penny",
+   "also": [
+    "pence",
+    "denarius"
+   ],
+   "text": [
+    "In the King James Bible, a silver Roman coin, the denarius. In one of the Lord’s parables it is what a man is paid for a day’s work in a vineyard (Matthew 20:2). So two hundred pennyworth of bread (Mark 6:37) would be the pay of more than half a year.",
+    {
+     "quote": {
+      "who": "St. Bede",
+      "name": "Bede",
+      "via": "catena",
+      "work": "Catena Aurea",
+      "place": "on Mark 12:13-17",
+      "source": "catena",
+      "at": "MRK 12:13-17",
+      "words": "A denarius was a piece of money, accounted equal to ten smaller coins, and bearing the image of Caesar"
+     }
+    }
+   ],
+   "refs": [
+    "MAT 20:2",
+    "MRK 6:37"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "passover",
+   "term": "Passover",
+   "also": [
+    "the feast of unleavened bread",
+    "Pascha"
+   ],
+   "orthodox": true,
+   "text": [
+    "The feast on which Israel remembers how God brought them out of Egypt. A lamb was killed, and its blood on the doors saved the people from death (Exodus 12:21-27). The Lord suffered at this feast, and Paul says, “Christ our passover is sacrificed for us” (1 Corinthians 5:7). Orthodox Christians call the feast of the Resurrection by the same name, Pascha."
+   ],
+   "refs": [
+    "EXO 12:21-27",
+    "1CO 5:7"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 14:1-2",
+    "source": "catena",
+    "at": "MRK 14:1-2",
+    "words": "He wished to be crucified on the Passover, because He was the true Passover."
+   }
+  },
+  {
+   "id": "eucharist",
+   "term": "Eucharist",
+   "also": [
+    "Holy Communion",
+    "the holy Gifts"
+   ],
+   "orthodox": true,
+   "text": [
+    "The word is Greek for thanksgiving. It is the Church’s name for the offering at the Divine Liturgy, in which bread and wine become the Body and Blood of Christ, and the faithful receive them. It began at the Lord’s last supper with his disciples, when he gave thanks, and said, “this is my body,” and “This is my blood of the new testament” (Mark 14:22-24)."
+   ],
+   "refs": [
+    "MRK 14:22-24"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 14:22-25",
+    "source": "catena",
+    "at": "MRK 14:22-25",
+    "words": "But the bread is not a mere figure of the Body of Christ, but is changed into the very Body of Christ."
+   }
+  },
+  {
+   "id": "tradition",
+   "term": "Tradition",
+   "also": [
+    "Holy Tradition",
+    "traditions"
+   ],
+   "orthodox": true,
+   "text": [
+    "What is handed on from one generation to the next. The word is used in two ways in Scripture. The Lord rebuked those who set “the tradition of men” above the commandment of God (Mark 7:8). Paul told Christians to “hold the traditions which ye have been taught, whether by word, or our epistle” (2 Thessalonians 2:15). It is this second kind that the Church means by Holy Tradition: the faith of the apostles, kept and handed on whole."
+   ],
+   "refs": [
+    "MRK 7:8",
+    "2TH 2:15"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "corban",
+   "term": "Corban",
+   "text": [
+    "A Hebrew word which Mark explains: “that is to say, a gift” (Mark 7:11). It was said over something to set it apart for God. The Lord rebuked those who used it to keep back from their father and mother the help that they owed them (Mark 7:9-13)."
+   ],
+   "refs": [
+    "MRK 7:11",
+    "MRK 7:9-13"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "sadducees",
+   "term": "Sadducees",
+   "also": [
+    "Sadducee"
+   ],
+   "text": [
+    "A party among the Jews in the time of the Lord. They did not believe that the dead will rise (Mark 12:18), nor in angels or spirits (Acts 23:8). The high priest and those with him are joined with them in the Acts of the Apostles (Acts 5:17).",
+    {
+     "quote": {
+      "who": "Josephus",
+      "work": "Antiquities of the Jews",
+      "place": "18.1.4",
+      "source": "josephus",
+      "at": "Antiquities 18.1.4",
+      "words": "this doctrine is received but by a few, yet by those still of the greatest dignity."
+     }
+    }
+   ],
+   "refs": [
+    "MRK 12:18",
+    "ACT 23:8",
+    "ACT 5:17"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "resurrection",
+   "term": "Resurrection",
+   "also": [
+    "rising from the dead",
+    "the resurrection of the dead"
+   ],
+   "text": [
+    "Rising from death to life. Christ rose on the third day in the same body that had been crucified, no more to die (Romans 6:9). It is not the same as the raising of Lazarus, who was called back to this life. Because Christ is risen, all the dead will rise at the last day, body as well as soul (John 5:28-29; 1 Corinthians 15:20-23)."
+   ],
+   "refs": [
+    "ROM 6:9",
+    "JHN 5:28-29",
+    "1CO 15:20-23"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 16:1-8",
+    "source": "catena",
+    "at": "MRK 16:1-8",
+    "words": "For he does not blush at the Cross, for in it is the salvation of men, and the beginning of the Blessed."
+   }
+  },
+  {
+   "id": "messiah",
+   "term": "Christ",
+   "also": [
+    "Messiah",
+    "the Anointed"
+   ],
+   "text": [
+    "Not a second name, but a title. Christ is Greek and Messiah is Hebrew, and both mean the Anointed (John 1:41). In Israel kings and priests were anointed with oil (1 Samuel 16:13; Exodus 30:30). The people waited for the one whom God would anoint to save them. Peter was the first of the twelve in this Gospel to say to Jesus, “Thou art the Christ” (Mark 8:29)."
+   ],
+   "refs": [
+    "JHN 1:41",
+    "1SA 16:13",
+    "EXO 30:30",
+    "MRK 8:29"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 8:27-33",
+    "source": "catena",
+    "at": "MRK 8:27-33",
+    "words": "He confesses indeed that He is the Christ announced by the Prophets"
+   }
+  },
+  {
+   "id": "cross",
+   "term": "Cross",
+   "also": [
+    "the Cross",
+    "crucifixion"
+   ],
+   "text": [
+    "The wood on which the Lord was put to death. It was a death of shame. Because he freely accepted it for us, it has become the sign of our salvation, and Christians make its sign upon themselves. To take up one’s cross is to follow him, accepting for his sake what is hard (Mark 8:34)."
+   ],
+   "refs": [
+    "MRK 8:34"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Bede",
+    "name": "Bede",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 8:34-38",
+    "source": "catena",
+    "at": "MRK 8:34-38",
+    "words": "And the cross is taken up by us, when either our body is pained by abstinence, or our soul afflicted by fellow-feeling for our neighbour."
+   }
+  },
+  {
+   "id": "transfiguration",
+   "term": "Transfiguration",
+   "also": [
+    "the Transfiguration of the Lord"
+   ],
+   "orthodox": true,
+   "text": [
+    "The showing of the Lord’s glory to Peter, James and John on a mountain, before his Passion. “His raiment became shining,” Moses and Elijah spoke with him, and the voice of the Father was heard from the cloud (Mark 9:2-8). The Church keeps it as one of her great feasts."
+   ],
+   "refs": [
+    "MRK 9:2-8"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 9:1-8",
+    "source": "catena",
+    "at": "MRK 9:1-8",
+    "words": "there was added unto Him a certain ineffable brightness."
+   }
+  },
+  {
+   "id": "gehenna",
+   "term": "Hell",
+   "also": [
+    "Gehenna",
+    "Hades"
+   ],
+   "text": [
+    "The King James Bible uses this one English word for two Greek ones. Gehenna is the fire of judgment, of which the Lord warns in Mark 9:43-48. Hades is the place of the dead, into which Christ went down and which could not hold him (Acts 2:27, 31). Whoever reads the word should ask which of the two is meant."
+   ],
+   "refs": [
+    "MRK 9:43-48",
+    "ACT 2:27",
+    "ACT 2:31"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Bede",
+    "name": "Bede",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 9:43-50",
+    "source": "catena",
+    "at": "MRK 9:43-50",
+    "words": "that we might be able to avoid this torment"
+   },
+   "check": "That two Greek words stand behind the one English word is standard, but no source held here is quoted for it. William to accept or strike."
+  },
+  {
+   "id": "jesus-prayer",
+   "term": "Jesus Prayer",
+   "also": [
+    "prayer of the heart"
+   ],
+   "orthodox": true,
+   "text": [
+    "A short prayer said many times over by Orthodox Christians: Lord Jesus Christ, Son of God, have mercy on me, a sinner. It is close to the cry of the blind man, “Jesus, thou Son of David, have mercy on me” (Mark 10:47), and to the prayer of the publican, “God be merciful to me a sinner” (Luke 18:13)."
+   ],
+   "refs": [
+    "MRK 10:47",
+    "LUK 18:13"
+   ],
+   "anchored": false,
+   "check": "The wording of the Jesus Prayer is given in its common form, with no source quoted. William to correct if he uses another."
+  },
+  {
+   "id": "son-of-david",
+   "term": "Son of David",
+   "text": [
+    "A name for the Christ. God had promised David that one of his line would reign for ever (2 Samuel 7:12-16). The blind man of Jericho calls Jesus by this name (Mark 10:47). The Lord shows in the Temple that the Christ is more than David’s son, because David calls him Lord (Mark 12:35-37)."
+   ],
+   "refs": [
+    "2SA 7:12-16",
+    "MRK 10:47",
+    "MRK 12:35-37"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 12:35-37",
+    "source": "catena",
+    "at": "MRK 12:35-37",
+    "words": "He corrects a false opinion of the Jews, who said that Christ was the Son of David, not his Lord."
+   }
+  },
+  {
+   "id": "marriage",
+   "term": "Marriage",
+   "also": [
+    "Holy Matrimony",
+    "crowning"
+   ],
+   "orthodox": true,
+   "text": [
+    "The joining of a man and a woman into one flesh, which God made at the beginning (Genesis 2:24) and the Lord confirmed: “What therefore God hath joined together, let not man put asunder” (Mark 10:9). Paul calls it “a great mystery” and sets beside it the love of Christ for the Church (Ephesians 5:31-32). The Orthodox Church blesses it as one of her holy mysteries, with crowns."
+   ],
+   "refs": [
+    "GEN 2:24",
+    "MRK 10:9",
+    "EPH 5:31-32"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Bede",
+    "name": "Bede",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 10:1-12",
+    "source": "catena",
+    "at": "MRK 10:1-12",
+    "words": "so that they might be bound by the tie of one wife."
+   }
+  },
+  {
+   "id": "hosanna",
+   "term": "Hosanna",
+   "text": [
+    "A Hebrew cry from the Psalms: “Save now, I beseech thee, O LORD” (Psalm 118:25). The people shouted it when the Lord rode into Jerusalem (Mark 11:9-10), and the Church sings it at every Divine Liturgy."
+   ],
+   "refs": [
+    "PSA 118:25",
+    "MRK 11:9-10"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Bede",
+    "name": "Bede",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 11:1-10",
+    "source": "catena",
+    "at": "MRK 11:1-10",
+    "words": "For “save”, or “preserve”, is in their language, “hosy”"
+   }
+  },
+  {
+   "id": "temple",
+   "term": "Temple",
+   "also": [
+    "the Temple in Jerusalem"
+   ],
+   "text": [
+    "The house of God in Jerusalem, the one place where Israel offered sacrifice. Solomon built the first (1 Kings 6:1). It was destroyed, and another was built after the exile (Ezra 6:14-15). Herod rebuilt that one with great splendour, and it is the one the Lord knew. He called it “my Father’s house” (John 2:16) and foretold its fall (Mark 13:2). It was thrown down by the Romans.",
+    {
+     "quote": {
+      "who": "Josephus",
+      "work": "Antiquities of the Jews",
+      "place": "15.11.3",
+      "source": "josephus",
+      "at": "Antiquities 15.11.3",
+      "words": "So Herod took away the old foundations, and laid others, and erected the temple upon them"
+     }
+    }
+   ],
+   "refs": [
+    "1KI 6:1",
+    "EZR 6:14-15",
+    "JHN 2:16",
+    "MRK 13:2"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "second-coming",
+   "term": "Second Coming",
+   "also": [
+    "Second Advent",
+    "the last day"
+   ],
+   "text": [
+    "The return of Christ in glory at the end of this world, to raise the dead and to judge. He foretold it (Mark 13:26-27) and said that no one knows the day (Mark 13:32). The angels said to the apostles that he “shall so come in like manner as ye have seen him go into heaven” (Acts 1:11). The Church confesses it in the Creed."
+   ],
+   "refs": [
+    "MRK 13:26-27",
+    "MRK 13:32",
+    "ACT 1:11"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 13:28-31",
+    "source": "catena",
+    "at": "MRK 13:28-31",
+    "words": "the coming of Christ, who will be to the just as summer after winter, but to sinners, winter after summer."
+   }
+  },
+  {
+   "id": "antichrist",
+   "term": "Antichrist",
+   "also": [
+    "the man of sin"
+   ],
+   "text": [
+    "One who sets himself against Christ and in his place. John writes that “antichrist shall come,” and that there are many already (1 John 2:18). Paul speaks of a “man of sin” who will be revealed before the end, and whom the Lord will destroy (2 Thessalonians 2:3-8). The Lord warned his disciples of false Christs who would come with signs (Mark 13:21-23). He told them so that they should take heed, and not so that they should be afraid."
+   ],
+   "refs": [
+    "1JN 2:18",
+    "2TH 2:3-8",
+    "MRK 13:21-23"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 13:21-27",
+    "source": "catena",
+    "at": "MRK 13:21-27",
+    "words": "He now speaks of the coming of Antichrist"
+   }
+  },
+  {
+   "id": "mystical-supper",
+   "term": "Mystical Supper",
+   "also": [
+    "Last Supper",
+    "the Lord’s Supper"
+   ],
+   "orthodox": true,
+   "text": [
+    "The Orthodox name for the supper that the Lord ate with his disciples on the night when he was betrayed, and at which he gave them his Body and his Blood (Mark 14:17-25). It is called mystical because it is the first celebration of the holy mystery of the Eucharist. Orthodox Christians keep it above all on Holy Thursday."
+   ],
+   "refs": [
+    "MRK 14:17-25"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Bede",
+    "name": "Bede",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 14:12-16",
+    "source": "catena",
+    "at": "MRK 14:12-16",
+    "words": "He committed to His disciples the Mysteries of His Body and Blood, which they were to celebrate"
+   }
+  },
+  {
+   "id": "sanhedrin",
+   "term": "Council (Sanhedrin)",
+   "also": [
+    "Sanhedrin",
+    "council",
+    "chief priests",
+    "high priest"
+   ],
+   "text": [
+    "The chief court of the Jews in Jerusalem: chief priests, elders and scribes (Mark 14:53-55; Mark 15:1). The high priest stood at its head. Joseph of Arimathaea was a member, and had not agreed to what was done to the Lord (Luke 23:50-51).",
+    {
+     "quote": {
+      "who": "Josephus",
+      "work": "Antiquities of the Jews",
+      "place": "20.9.1",
+      "source": "josephus",
+      "at": "Antiquities 20.9.1",
+      "words": "so he assembled the sanhedrim of judges"
+     }
+    }
+   ],
+   "refs": [
+    "MRK 14:53-55",
+    "MRK 15:1",
+    "LUK 23:50-51"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "golgotha",
+   "term": "Golgotha",
+   "also": [
+    "Calvary",
+    "the place of a skull"
+   ],
+   "text": [
+    "The place outside Jerusalem where the Lord was crucified. Mark translates the name: “The place of a skull” (Mark 15:22). Calvary is the same name, taken from the Latin. It was “nigh to the city” (John 19:20), and the tomb was in a garden there (John 19:41)."
+   ],
+   "refs": [
+    "MRK 15:22",
+    "JHN 19:20",
+    "JHN 19:41"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Bede",
+    "name": "Bede",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 15:20-28",
+    "source": "catena",
+    "at": "MRK 15:20-28",
+    "words": "But the Lord was crucified there, that where once was the field of the condemned, there the standards of martyrdom might be lifted up."
+   }
+  },
+  {
+   "id": "myrrh-bearers",
+   "term": "Myrrh-bearing women",
+   "also": [
+    "myrrh-bearers",
+    "Myrrhbearers"
+   ],
+   "orthodox": true,
+   "text": [
+    "The women who came to the tomb with spices to anoint the Lord’s body, and were the first to hear that he was risen (Mark 16:1-6). Mark names Mary Magdalene, Mary the mother of James, and Salome. They had followed him in Galilee, and stood by at the cross (Mark 15:40-41). The Church honours them on a Sunday soon after Pascha, together with Joseph of Arimathaea and Nicodemus."
+   ],
+   "refs": [
+    "MRK 16:1-6",
+    "MRK 15:40-41"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 15:38-41",
+    "source": "catena",
+    "at": "MRK 15:38-41",
+    "words": "the disciples fly, and the women remain."
+   },
+   "check": "The Sunday of the Myrrh-bearers is Orthodox usage, with no source quoted. William to accept or strike."
+  },
+  {
+   "id": "ascension",
+   "term": "Ascension",
+   "also": [
+    "the Ascension of the Lord"
+   ],
+   "text": [
+    "The going up of the risen Lord into heaven, forty days after his resurrection (Acts 1:3, 9). Mark says that he “was received up into heaven, and sat on the right hand of God” (Mark 16:19). He did not leave us. He took our human nature with him, and promised, “I am with you alway” (Matthew 28:20)."
+   ],
+   "refs": [
+    "ACT 1:3",
+    "ACT 1:9",
+    "MRK 16:19",
+    "MAT 28:20"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Bede",
+    "name": "Bede",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 13:32-37",
+    "source": "catena",
+    "at": "MRK 13:32-37",
+    "words": "ascending as a conqueror to His Father after the Resurrection, left His Church, as to His bodily presence, but has never deprived her of the safeguard of His Divine presence."
+   }
+  }
+ ]
+}
