@@ -1,9 +1,14 @@
 {
   "id": "psalms-kjv",
   "name": "Psalms",
+  "whole": {
+    "shelf": "bible-kjv",
+    "book": "PSA",
+    "label": "All 150 psalms"
+  },
   "description": "From the Book of Psalms, King James Version.",
   "symbols": true,
-  "updated": "2026-12-29.4",
+  "updated": "2026-12-30.1",
   "entries": [
     {
       "id": "ps-kjv-004-8",
