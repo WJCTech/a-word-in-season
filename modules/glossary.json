@@ -4,10 +4,10 @@
  "name": "Plain words",
  "by": "Written by AI",
  "label": "Written by AI.",
- "checked": "",
- "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it. Not yet checked by a person.",
+ "checked": "Checked by William Caress.",
+ "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book.",
- "version": "2026-12-30.4",
+ "version": "2026-12-30.5",
  "works": {
   "chrysostom": {
    "cite": "St. John Chrysostom, Homilies on the Gospel of Saint Matthew (Nicene and Post-Nicene Fathers, first series, vol. 10, 1888)",
@@ -152,8 +152,7 @@
     "source": "catena",
     "at": "MRK 1:9-11",
     "words": "The mystery of the Trinity also is shewn forth in the baptism; the Son is baptized, the Spirit comes down in the shape of a dove, the voice of the Father bearing witness to the Son is heard."
-   },
-   "check": "That the feast is called Theophany is the Church’s usage, stated here without a book. William to confirm."
+   }
   },
   {
    "id": "trinity",
@@ -196,8 +195,7 @@
     "MRK 1:3",
     "ISA 40:3"
    ],
-   "anchored": false,
-   "check": "That the Orthodox Church reads the Septuagint is the Church’s usage, stated here without a book. William to confirm."
+   "anchored": false
   },
   {
    "id": "fathers",
@@ -432,8 +430,7 @@
     "source": "catena",
     "at": "MRK 13:21-27",
     "words": "But they shall see the Lord as the Son of Man, that is, in the body"
-   },
-   "check": "That this is the name he used most often for himself is well known from the Gospels but is not counted here. William to accept or strike."
+   }
   },
   {
    "id": "fasting",
@@ -478,8 +475,7 @@
     "ACT 1:26",
     "1CO 15:8-9"
    ],
-   "anchored": false,
-   "check": "That the reading at the Liturgy is called the Apostle is Orthodox usage, not quoted from a source here. William to accept or strike."
+   "anchored": false
   },
   {
    "id": "mother-of-god",
@@ -524,8 +520,7 @@
     "GEN 13:8",
     "GEN 14:12-14"
    ],
-   "anchored": false,
-   "check": "The Church’s teaching on the brethren, and James as bishop, are stated here without a quotation (Eusebius, Church History 2.1 and 2.23, tells of James). William to accept or strike."
+   "anchored": false
   },
   {
    "id": "parable",
@@ -928,8 +923,7 @@
     "source": "catena",
     "at": "MRK 9:43-50",
     "words": "that we might be able to avoid this torment"
-   },
-   "check": "That two Greek words stand behind the one English word is standard, but no source held here is quoted for it. William to accept or strike."
+   }
   },
   {
    "id": "jesus-prayer",
@@ -945,8 +939,7 @@
     "MRK 10:47",
     "LUK 18:13"
    ],
-   "anchored": false,
-   "check": "The wording of the Jesus Prayer is given in its common form, with no source quoted. William to correct if he uses another."
+   "anchored": false
   },
   {
    "id": "son-of-david",
@@ -1208,8 +1201,7 @@
     "source": "catena",
     "at": "MRK 15:38-41",
     "words": "the disciples fly, and the women remain."
-   },
-   "check": "The Sunday of the Myrrh-bearers is Orthodox usage, with no source quoted. William to accept or strike."
+   }
   },
   {
    "id": "ascension",

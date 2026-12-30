@@ -5,10 +5,10 @@
  "for": "MRK",
  "by": "Written by AI",
  "label": "Written by AI.",
- "checked": "",
- "about": "Helps for reading the Gospel of Mark at four levels, from a first reading to deeper study: an introduction and all sixteen chapters. Written by AI, not by the Fathers; where a help rests on a Father, his own words are shown with it. Not yet checked by a person.",
+ "checked": "Checked by William Caress.",
+ "about": "Helps for reading the Gospel of Mark at four levels, from a first reading to deeper study: an introduction and all sixteen chapters. Written by AI, not by the Fathers; where a help rests on a Father, his own words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
- "version": "2026-12-30.4",
+ "version": "2026-12-30.5",
  "levels": [
   {
    "n": 1,
@@ -875,7 +875,6 @@
     "edersheim-sketches",
     "jvl-capernaum"
    ],
-   "check": "The account of the digs rests on one web article, not on a book held in this project. William to accept, replace or strike.",
    "search": [
     "Capernaum synagogue excavation",
     "Capernaum white synagogue date basalt foundation",
@@ -1864,7 +1863,6 @@
    "sources": [
     "josephus"
    ],
-   "check": "The remark that Josephus often counts high is the AI’s caution, not from a source held here. William to accept or strike.",
    "search": [
     "Idumaea in the time of Christ map",
     "Josephus Galilee villages population",
@@ -2935,7 +2933,6 @@
    "sources": [
     "smith"
    ],
-   "check": "That the name means ten cities, and that most of them lay beyond Jordan, is general knowledge added by the AI and only partly borne out by the words of Smith held here. William to accept or strike.",
    "terms": [
     "decapolis"
    ],
@@ -2983,7 +2980,6 @@
    "sources": [
     "eusebius"
    ],
-   "check": "About three hundred years after Christ for Eusebius is from general knowledge. William to accept or strike.",
    "search": [
     "Eusebius Church History 7.18 statue Caesarea Philippi",
     "woman with the issue of blood early Christian art",
@@ -4570,7 +4566,6 @@
    "sources": [
     "josephus"
    ],
-   "check": "That Panium was named for the pagan god Pan is the common account, and the words of Josephus quoted here do not say so. William to accept or strike.",
    "terms": [
     "messiah"
    ],
@@ -5164,7 +5159,6 @@
    "sources": [
     "edersheim-life-and-times"
    ],
-   "check": "The tradition of mount Tabor is stated from general knowledge, with no source held in this project. William to supply one, accept or strike.",
    "terms": [
     "transfiguration"
    ],
@@ -5224,7 +5218,6 @@
     "MRK 9:47"
    ],
    "anchored": false,
-   "check": "That the Greek word here is Gehenna, and that it comes from the valley of Hinnom, is standard but has no source held in this project. William to accept or supply one.",
    "terms": [
     "gehenna"
    ],
@@ -6270,7 +6263,6 @@
    "sources": [
     "josephus"
    ],
-   "check": "That the market was held in the outer court is the common view, stated here with an if. No source held here is quoted for it.",
    "terms": [
     "temple"
    ],
@@ -6955,7 +6947,6 @@
    "sources": [
     "josephus"
    ],
-   "check": "That Josephus is speaking here of the Shema is the common reading, but he does not name it. William to accept or strike.",
    "search": [
     "Shema Deuteronomy 6 daily prayer Second Temple",
     "first commandment love of God and neighbour Fathers"
@@ -8031,8 +8022,7 @@
    "search": [
     "Saint Maximus the Confessor two wills Gethsemane",
     "Sixth Ecumenical Council two wills"
-   ],
-   "check": "That the Sixth Ecumenical Council defended two wills in Christ is well known, but no source held here is quoted for it. William to accept or strike."
+   ]
   },
   {
    "id": "MRK.14.L3.themes",
@@ -8157,7 +8147,6 @@
    "sources": [
     "josephus"
    ],
-   "check": "Josephus’s numbers for the crowd are called too large to be believed. This is a common judgment, and not quoted from a source here. William to accept or strike.",
    "terms": [
     "passover"
    ],
@@ -8193,7 +8182,6 @@
     "JHN 18:1-2"
    ],
    "anchored": false,
-   "check": "That Bede wrote some seven hundred years later, and that the name means an oil press, are common knowledge, not quoted from a source held here. William to accept or strike.",
    "search": [
     "Gethsemane garden olive trees Jerusalem",
     "Gethsemane meaning oil press"
@@ -8239,7 +8227,6 @@
     "eusebius",
     "josephus"
    ],
-   "check": "The date (some thirty years later) rests on the death of the governor Festus and is not quoted here. William to accept or strike.",
    "terms": [
     "sanhedrin"
    ],
@@ -8503,8 +8490,7 @@
    },
    "terms": [
     "sabbath"
-   ],
-   "check": "That the hours were counted from sunrise, and that the Church keeps the Hours in this way, are common knowledge, with no source quoted. William to accept or strike."
+   ]
   },
   {
    "id": "MRK.15.L2.questions",
@@ -9365,8 +9351,7 @@
    "search": [
     "ending of Mark 16:9-20 manuscripts",
     "third Eothinon Gospel Mark 16"
-   ],
-   "check": "That some old copies stop at verse 8, and that the Church reads these verses among the resurrection Gospels at Matins, are common knowledge, with no source held in this project. William to supply one, accept or strike."
+   ]
   },
   {
    "id": "MRK.16.L3.righthand",
@@ -9621,7 +9606,6 @@
    "sources": [
     "josephus"
    ],
-   "check": "What scholars think of this passage is stated from general knowledge, with no source held in this project. William to supply one, accept or strike.",
    "terms": [
     "resurrection"
    ],
