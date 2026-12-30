@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30.1",
+  "updated": "2026-12-30.3",
   "shelves": [
     {
       "id": "psalms-kjv",
@@ -7,7 +7,7 @@
       "description": "From the Book of Psalms, King James Version.",
       "file": "psalms-kjv.json",
       "on": true,
-      "updated": "2026-12-30.1"
+      "updated": "2026-12-30.3"
     },
     {
       "id": "psalms-brenton",
@@ -15,7 +15,7 @@
       "description": "The whole Psalter in Brenton’s translation of the Greek Old Testament, 1851, with Psalm 151.",
       "file": "psalms-brenton.json",
       "on": true,
-      "updated": "2026-12-29.4"
+      "updated": "2026-12-30.3"
     },
     {
       "id": "scripture-kjv",
@@ -23,15 +23,15 @@
       "description": "Short passages from the King James Bible.",
       "file": "scripture-kjv.json",
       "on": true,
-      "updated": "2026-12-29.4"
+      "updated": "2026-12-30.3"
     },
     {
       "id": "proverbs-wisdom",
       "name": "Proverbs and wisdom",
-      "description": "From Proverbs and Ecclesiastes.",
+      "description": "From Proverbs, Ecclesiastes and Job, and from the Wisdom of Solomon and Sirach, King James Version.",
       "file": "proverbs-wisdom.json",
       "on": true,
-      "updated": "2026-12-29.4"
+      "updated": "2026-12-30.3"
     },
     {
       "id": "hymns-poems",
