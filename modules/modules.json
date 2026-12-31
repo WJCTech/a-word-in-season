@@ -31,6 +31,16 @@
       "size": 899727
     },
     {
+      "id": "chrysostom-olympias",
+      "file": "chrysostom-olympias.json",
+      "module": "work",
+      "name": "Letters to Olympias",
+      "by": "St. John Chrysostom",
+      "about": "Five letters from St. John Chrysostom, in exile, to the deaconess Olympias, to lift her out of her sorrow. Seventeen of his letters to her are known; these are the five in this translation.",
+      "version": "2026-12-31.1",
+      "size": 75435
+    },
+    {
       "id": "matthew-helps",
       "file": "matthew-helps.json",
       "module": "helps",
