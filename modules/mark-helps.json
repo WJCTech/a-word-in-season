@@ -8,7 +8,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Helps for reading the Gospel of Mark at four levels, from a first reading to deeper study: an introduction and all sixteen chapters. Written by AI, not by the Fathers; where a help rests on a Father, his own words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
- "version": "2026-12-30.9",
+ "version": "2026-12-30.11",
  "levels": [
   {
    "n": 1,
@@ -110,6 +110,9 @@
    "search": [
     "Papias on Mark and Peter",
     "Eusebius Church History 3.39"
+   ],
+   "ask": [
+    "Who was Mark, and how was he linked with Peter? Begin with Acts 12:12 and 1 Peter 5:13, look at Mark 1:1, and tell me what the earliest Christian writers say."
    ]
   },
   {
@@ -140,6 +143,12 @@
    },
    "terms": [
     "baptism"
+   ],
+   "video": [
+    "Jordan River from its springs to the Dead Sea"
+   ],
+   "ask": [
+    "In Mark 1:9-11 the voice says that Jesus is the beloved Son. What does that have to do with my own baptism?"
    ]
   },
   {
@@ -296,6 +305,9 @@
    },
    "terms": [
     "forerunner"
+   ],
+   "search": [
+    "what the four Gospels tell of Simon Peter and Andrew"
    ]
   },
   {
@@ -376,6 +388,9 @@
    },
    "terms": [
     "scribes"
+   ],
+   "ask": [
+    "In Mark 1:16-20 four fishermen follow at once. What did each of them leave, and what were they promised?"
    ]
   },
   {
@@ -560,6 +575,15 @@
     "theophany",
     "trinity",
     "fathers"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 12 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200112.htm"
+    }
+   ],
+   "ask": [
+    "How do the ancient Fathers of the Church see the Father, the Son and the Holy Spirit made known in Mark 1:9-11, and which hymns of Theophany in the Orthodox Church speak of it?"
    ]
   },
   {
@@ -789,7 +813,14 @@
     {
      "label": "Smith, Historical Geography of the Holy Land (archive.org)",
      "url": "https://archive.org/details/historicalgeogra1897smit"
+    },
+    {
+     "label": "Photographs of the Jordan River (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Jordan_River"
     }
+   ],
+   "video": [
+    "Judean desert wild animals ibex"
    ]
   },
   {
@@ -843,6 +874,15 @@
     "Sea of Galilee first century fishing boat Ginosar",
     "fishing in the Sea of Galilee in the time of Christ",
     "Magdala fish salting"
+   ],
+   "video": [
+    "fishermen of the Sea of Galilee nets at night"
+   ],
+   "links": [
+    {
+     "label": "Photographs of the Sea of Galilee (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Sea_of_Galilee"
+    }
    ]
   },
   {
@@ -883,6 +923,18 @@
    ],
    "terms": [
     "synagogue"
+   ],
+   "video": [
+    "Capernaum white synagogue and basalt houses"
+   ],
+   "ask": [
+    "What has been dug at Capernaum under and around the white synagogue, how are the layers dated, and what can be said about the synagogue of Mark 1:21-28?"
+   ],
+   "links": [
+    {
+     "label": "Photographs of Capernaum (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Capernaum"
+    }
    ]
   },
   {
@@ -947,6 +999,12 @@
    },
    "terms": [
     "forgiveness"
+   ],
+   "video": [
+    "how a mud and reed roof is made"
+   ],
+   "ask": [
+    "In Mark 2:1-12 four friends carry a man who cannot come by himself. Who might I carry to Christ in prayer, and how would I begin?"
    ]
   },
   {
@@ -1085,6 +1143,9 @@
    "terms": [
     "pharisees",
     "scribes"
+   ],
+   "search": [
+    "David and the shewbread 1 Samuel 21"
    ]
   },
   {
@@ -1131,6 +1192,9 @@
    },
    "terms": [
     "fasting"
+   ],
+   "ask": [
+    "In Mark 2:13-17, why were people upset that Jesus ate with publicans, and what does he mean by calling himself a physician?"
    ]
   },
   {
@@ -1173,6 +1237,15 @@
    "terms": [
     "son-of-man",
     "forgiveness"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 29 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200129.htm"
+    }
+   ],
+   "ask": [
+    "How do St. John Chrysostom, St. Bede and the other ancient Fathers explain why Jesus forgives before he heals in Mark 2:1-12, and when does the Orthodox Church read this Gospel in Great Lent?"
    ]
   },
   {
@@ -1296,6 +1369,12 @@
    },
    "terms": [
     "son-of-man"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 29 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200129.htm"
+    }
    ]
   },
   {
@@ -1339,6 +1418,12 @@
    "search": [
     "first century house Capernaum roof",
     "Galilee village house courtyard stairs roof"
+   ],
+   "video": [
+    "first century house in Galilee reconstruction"
+   ],
+   "ask": [
+    "What do digs at Capernaum and other villages tell us about how roofs were built in first century Galilee, and how does that fit Mark 2:4 and Luke 5:19?"
    ]
   },
   {
@@ -1386,6 +1471,15 @@
    "search": [
     "publicans tax collectors in Galilee Herod Antipas",
     "Via Maris Capernaum trade road"
+   ],
+   "video": [
+    "Via Maris ancient trade road Galilee"
+   ],
+   "links": [
+    {
+     "label": "Photographs of the town where Levi sat at the customs (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Capernaum"
+    }
    ]
   },
   {
@@ -1481,6 +1575,12 @@
    },
    "terms": [
     "mother-of-god"
+   ],
+   "video": [
+    "crowded boats and shore Sea of Galilee"
+   ],
+   "ask": [
+    "In Mark 3:31-35 Jesus says who belongs to his family. What would doing the will of God look like in my home this week?"
    ]
   },
   {
@@ -1617,6 +1717,9 @@
    "terms": [
     "apostle",
     "brethren"
+   ],
+   "search": [
+    "names of the twelve apostles in Matthew Mark Luke and Acts"
    ]
   },
   {
@@ -1662,7 +1765,10 @@
     "source": "catena",
     "at": "MRK 3:13-19",
     "words": "Luke, however, says that He went up to pray, for after the shewing forth of miracles He prays, teaching us that we should give thanks, when we obtain any thing good, and refer it to Divine grace."
-   }
+   },
+   "ask": [
+    "In Mark 3:1-6, what is Jesus asking the people in the synagogue to see, and why do they stay silent?"
+   ]
   },
   {
    "id": "MRK.3.L3.father",
@@ -1703,6 +1809,15 @@
    },
    "terms": [
     "unclean-spirit"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 41 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200141.htm"
+    }
+   ],
+   "ask": [
+    "How do the ancient Fathers of the Church explain the strong man and his house in Mark 3:23-27? Who is bound, and when was he bound?"
    ]
   },
   {
@@ -1744,6 +1859,9 @@
    },
    "terms": [
     "repentance"
+   ],
+   "ask": [
+    "What is the sin that is not forgiven in Mark 3:28-30? How do the ancient Fathers of the Church explain it, and what does the Orthodox Church say to someone who is afraid of having done it?"
    ]
   },
   {
@@ -1867,6 +1985,15 @@
     "Idumaea in the time of Christ map",
     "Josephus Galilee villages population",
     "Tyre and Sidon first century"
+   ],
+   "video": [
+    "Tyre and Sidon ancient harbours"
+   ],
+   "links": [
+    {
+     "label": "Photographs of Tyre (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Tyre,_Lebanon"
+    }
    ]
   },
   {
@@ -1904,6 +2031,12 @@
     "Simon the Zealot apostle",
     "Judas the Galilean Josephus fourth philosophy",
     "meaning of Cananaean in Mark 3:18"
+   ],
+   "video": [
+    "Gamla ruins Galilee"
+   ],
+   "ask": [
+    "What did Josephus write about Judas the Galilean and those who came after him, when is a party called Zealots first spoken of, and what can that tell us about Simon in Mark 3:18?"
    ]
   },
   {
@@ -2006,7 +2139,13 @@
     "source": "catena",
     "at": "MRK 4:35-41",
     "words": "Amongst storms of this sort, let us diligently strive to awake Him; He will soon restrain the tempest, pour down peace upon us, give us the harbour of salvation."
-   }
+   },
+   "video": [
+    "wind storm on the Sea of Galilee from shore"
+   ],
+   "ask": [
+    "In Mark 4:35-41 the disciples ask Jesus whether he cares. How can I pray honestly when it seems that God is asleep?"
+   ]
   },
   {
    "id": "MRK.4.L1.question",
@@ -2132,6 +2271,9 @@
    },
    "terms": [
     "parable"
+   ],
+   "video": [
+    "sowing and harvest seasons in the Holy Land"
    ]
   },
   {
@@ -2178,6 +2320,9 @@
    },
    "terms": [
     "parable"
+   ],
+   "ask": [
+    "In Mark 4:26-29, what does the farmer do and what grows without him? How is that different from the parable of the sower?"
    ]
   },
   {
@@ -2277,6 +2422,15 @@
    },
    "terms": [
     "parable"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 44 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200144.htm"
+    }
+   ],
+   "ask": [
+    "How do the ancient Fathers of the Church explain the thirtyfold, the sixtyfold and the hundredfold in Mark 4:1-20? Do they all read it in the same way?"
    ]
   },
   {
@@ -2401,6 +2555,15 @@
    "search": [
     "Sea of Galilee sudden storms wind",
     "Galilee boat first century Ginosar museum"
+   ],
+   "video": [
+    "why the Sea of Galilee has sudden storms"
+   ],
+   "links": [
+    {
+     "label": "Photographs of the lake and its hills (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Sea_of_Galilee"
+    }
    ]
   },
   {
@@ -2445,6 +2608,9 @@
     "plain of Gennesaret first century farming",
     "sowing and ploughing in ancient Galilee",
     "Josephus Jewish War 3.3.2 Galilee"
+   ],
+   "video": [
+    "threshing and winnowing grain by hand"
    ]
   },
   {
@@ -2493,6 +2659,12 @@
    "search": [
     "mustard plant Israel black mustard height",
     "tree sheltering birds Ezekiel 17 Daniel 4 kingdom"
+   ],
+   "video": [
+    "black mustard growing wild in Galilee"
+   ],
+   "ask": [
+    "Which plant is most likely meant by the mustard in Mark 4:30-32? What do botanists say, and what do old Jewish writings say about it?"
    ]
   },
   {
@@ -2553,6 +2725,12 @@
    },
    "terms": [
     "pseudo"
+   ],
+   "video": [
+    "eastern shore of the Sea of Galilee Kursi"
+   ],
+   "ask": [
+    "In Mark 5:24-34 the woman came in fear and from behind. What does the way Jesus treats her say to someone who is ashamed to pray?"
    ]
   },
   {
@@ -2691,6 +2869,9 @@
    },
    "terms": [
     "synagogue"
+   ],
+   "search": [
+    "ruler of the synagogue what he did in the time of Christ"
    ]
   },
   {
@@ -2735,7 +2916,10 @@
     "source": "catena",
     "at": "MRK 5:1-20",
     "words": "He said not, ‘Proclaim all things which I have done to you,’ but, all that the Lord hath done; do thou also, when thou hast done any good thing, take it not to thyself, but refer it to God."
-   }
+   },
+   "ask": [
+    "In Mark 5:1-20, how does the man change from the beginning of the story to the end, and why might his neighbours be afraid?"
+   ]
   },
   {
    "id": "MRK.5.L3.father",
@@ -2780,6 +2964,15 @@
    "search": [
     "Chrysostom on mourning Homily 31 on Matthew",
     "why Christians call death a sleep"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 31 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200131.htm"
+    }
+   ],
+   "ask": [
+    "How do the ancient Fathers of the Church explain why Jesus calls death a sleep in Mark 5:35-43, and how does the Orthodox funeral service speak of the departed?"
    ]
   },
   {
@@ -2809,7 +3002,13 @@
     "source": "chrysostom",
     "at": "Homily 31",
     "words": "Therefore to correct this weakness beforehand, He brings forward the simple woman."
-   }
+   },
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 31 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200131.htm"
+    }
+   ]
   },
   {
    "id": "MRK.5.L3.themes",
@@ -2940,6 +3139,12 @@
     "Decapolis cities map",
     "Gerasa Gadara Hippos ruins",
     "Kursi monastery swine miracle"
+   ],
+   "video": [
+    "Jerash Gerasa ruins walk"
+   ],
+   "ask": [
+    "Do the old copies of Mark 5:1 agree about the name of the place? Which names are found, where was each town, and which place fits the story best?"
    ]
   },
   {
@@ -2984,6 +3189,15 @@
     "Eusebius Church History 7.18 statue Caesarea Philippi",
     "woman with the issue of blood early Christian art",
     "Saint Veronica Berenice woman healed"
+   ],
+   "video": [
+    "Banias Paneas history"
+   ],
+   "links": [
+    {
+     "label": "Photographs of Banias, the old Caesarea Philippi (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Banias"
+    }
    ]
   },
   {
@@ -3040,7 +3254,13 @@
     "source": "catena",
     "at": "MRK 6:35-44",
     "words": "He also looks up to heaven, that He may teach us to seek our food from God"
-   }
+   },
+   "video": [
+    "baking barley bread the old way"
+   ],
+   "ask": [
+    "In Mark 6:34-44 Jesus asks how many loaves they have. What small thing do I have that I could put in his hands?"
+   ]
   },
   {
    "id": "MRK.6.L1.question",
@@ -3193,6 +3413,9 @@
    "terms": [
     "brethren",
     "forerunner"
+   ],
+   "search": [
+    "family tree of Herod the Great"
    ]
   },
   {
@@ -3272,7 +3495,10 @@
     "source": "catena",
     "at": "MRK 6:45-52",
     "words": "wherefore He did not immediately come to their aid, but allowed them to remain in danger all night, that He might teach them to wait patiently, and not to hope at once for help"
-   }
+   },
+   "ask": [
+    "In Mark 6:14-29, follow Herod step by step. Where could he have turned back, and what held him?"
+   ]
   },
   {
    "id": "MRK.6.L3.father",
@@ -3326,6 +3552,15 @@
    ],
    "search": [
     "Chrysostom Homily 50 on Matthew honour the body of Christ"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 50 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200150.htm"
+    }
+   ],
+   "ask": [
+    "How do St. John Chrysostom and the other ancient Fathers join honouring the Body of Christ at the altar with care for the poor, beginning from Mark 6:53-56 and its parallel in Matthew 14:34-36?"
    ]
   },
   {
@@ -3488,6 +3723,9 @@
     "Josephus Antiquities 18.5.4 Herodias Salome",
     "Herod Antipas tetrarch of Galilee",
     "Beheading of John the Baptist feast August 29"
+   ],
+   "ask": [
+    "How do Josephus, Antiquities 18.5.1-4, and Mark 6:17-29 differ about the death of John the Baptist and the marriage of Herodias, and how do historians explain it?"
    ]
   },
   {
@@ -3533,6 +3771,15 @@
    "search": [
     "Machaerus fortress excavation",
     "Machaerus palace courtyard Herod"
+   ],
+   "video": [
+    "Machaerus hilltop fortress Jordan from the air"
+   ],
+   "links": [
+    {
+     "label": "Photographs of Machaerus (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Machaerus"
+    }
    ]
   },
   {
@@ -3577,6 +3824,15 @@
     "Bethsaida excavation et-Tell el-Araj",
     "Tabgha church of the multiplication mosaic loaves fishes",
     "plain of Bethsaida Galilee spring"
+   ],
+   "video": [
+    "Bethsaida plain in spring green"
+   ],
+   "links": [
+    {
+     "label": "Photographs of one of the places thought to be Bethsaida (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Bethsaida"
+    }
    ]
   },
   {
@@ -3632,7 +3888,13 @@
     "source": "chrysostom",
     "at": "Homily 52",
     "words": "But do thou, I pray thee, together with her faith see also her humility."
-   }
+   },
+   "video": [
+    "coast of Tyre in Lebanon today"
+   ],
+   "ask": [
+    "In Mark 7:24-30 the mother trusts that even a crumb is enough. What can I learn from the way she asks?"
+   ]
   },
   {
    "id": "MRK.7.L1.question",
@@ -3763,6 +4025,9 @@
    },
    "terms": [
     "decapolis"
+   ],
+   "search": [
+    "Phoenicians Tyre and Sidon who they were"
    ]
   },
   {
@@ -3812,6 +4077,9 @@
    "terms": [
     "corban",
     "tradition"
+   ],
+   "ask": [
+    "In Mark 7:14-23, where does Jesus say that evil comes from, and what does that mean for how a person changes?"
    ]
   },
   {
@@ -3899,6 +4167,15 @@
    "terms": [
     "tradition",
     "corban"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 51 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200151.htm"
+    }
+   ],
+   "ask": [
+    "Which traditions did the ancient Fathers of the Church say were handed down from the apostles, and how do they tell them from the tradition blamed in Mark 7:1-13?"
    ]
   },
   {
@@ -4031,6 +4308,12 @@
     "Pharisees oral tradition Josephus Antiquities 13.10.6",
     "stone vessels ritual purity first century Judea",
     "ritual hand washing tradition of the elders"
+   ],
+   "video": [
+    "stone jars for purification found in Israel"
+   ],
+   "ask": [
+    "Have diggers found vessels or pools used for ritual washing in first century Galilee and Judea? What do they show, and how does that bear on Mark 7:1-5?"
    ]
   },
   {
@@ -4082,6 +4365,15 @@
     "Tyre and Sidon in the time of Christ",
     "Syrophoenician woman region of Tyre",
     "Decapolis league of cities"
+   ],
+   "video": [
+    "ancient Sidon and Tyre"
+   ],
+   "links": [
+    {
+     "label": "Photographs of Tyre (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Tyre,_Lebanon"
+    }
    ]
   },
   {
@@ -4108,6 +4400,9 @@
     "Aramaic words of Jesus in Mark",
     "Ephphatha Aramaic be opened",
     "Ephphatha in ancient baptism rites"
+   ],
+   "video": [
+    "Aramaic spoken today"
    ]
   },
   {
@@ -4168,6 +4463,12 @@
    "terms": [
     "messiah",
     "cross"
+   ],
+   "video": [
+    "Banias springs and Mount Hermon"
+   ],
+   "ask": [
+    "In Mark 8:34-38 Jesus says to take up the cross. What might that mean on an ordinary day, and what does it not mean?"
    ]
   },
   {
@@ -4314,6 +4615,9 @@
    },
    "terms": [
     "messiah"
+   ],
+   "search": [
+    "why people thought Jesus was Elijah Malachi 4:5"
    ]
   },
   {
@@ -4361,6 +4665,9 @@
    },
    "terms": [
     "cross"
+   ],
+   "ask": [
+    "In Mark 8:14-21, what do the disciples worry about, and what does Jesus want them to remember?"
    ]
   },
   {
@@ -4404,6 +4711,12 @@
    "terms": [
     "cross",
     "pseudo"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 54 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200154.htm"
+    }
    ]
   },
   {
@@ -4431,7 +4744,10 @@
     "source": "catena",
     "at": "MRK 8:22-26",
     "words": "that he had not perfect faith; for healing is bestowed in proportion to faith."
-   }
+   },
+   "ask": [
+    "Why was the blind man healed in two steps in Mark 8:22-26? How do the ancient Fathers of the Church explain it?"
+   ]
   },
   {
    "id": "MRK.8.L3.themes",
@@ -4573,6 +4889,15 @@
     "Caesarea Philippi Banias cave of Pan",
     "temple of Augustus Herod Paneas",
     "springs of the Jordan Banias"
+   ],
+   "video": [
+    "temples at Banias explained"
+   ],
+   "links": [
+    {
+     "label": "Photographs of Banias, the old Caesarea Philippi (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Banias"
+    }
    ]
   },
   {
@@ -4652,6 +4977,18 @@
    "search": [
     "Bethsaida Julias Josephus Philip the tetrarch",
     "Bethsaida excavations el-Araj et-Tell"
+   ],
+   "video": [
+    "Bethsaida dig el-Araj church"
+   ],
+   "ask": [
+    "What is the evidence for each place that has been put forward as Bethsaida, and how does each fit Mark 8:22-26 and what Josephus says of Philip?"
+   ],
+   "links": [
+    {
+     "label": "Photographs of one of the places thought to be Bethsaida (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Bethsaida"
+    }
    ]
   },
   {
@@ -4708,7 +5045,13 @@
     "source": "catena",
     "at": "MRK 9:14-29",
     "words": "faith is manifold, that one sort of faith is elementary, another perfect"
-   }
+   },
+   "video": [
+    "Mount Tabor view over Galilee"
+   ],
+   "ask": [
+    "The father in Mark 9:14-29 believes and also asks for help with his unbelief. How can faith and doubt be in one heart, and what can I do with my own?"
+   ]
   },
   {
    "id": "MRK.9.L1.question",
@@ -4853,6 +5196,9 @@
    },
    "terms": [
     "transfiguration"
+   ],
+   "search": [
+    "Elijah on Mount Horeb 1 Kings 19"
    ]
   },
   {
@@ -4931,7 +5277,10 @@
     "source": "catena",
     "at": "MRK 9:30-37",
     "words": "For His wish is not that we should usurp for ourselves chief places, but that we should attain to lofty heights by lowliness."
-   }
+   },
+   "ask": [
+    "In Mark 9:33-37, what were the twelve arguing about, and what does Jesus teach them by taking a child in his arms?"
+   ]
   },
   {
    "id": "MRK.9.L3.father",
@@ -4977,6 +5326,15 @@
     "icon of the Transfiguration explained",
     "uncreated light Transfiguration Orthodox",
     "Chrysostom Homily 56 on Matthew"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 56 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200156.htm"
+    }
+   ],
+   "ask": [
+    "What do the ancient Fathers of the Church say that Peter, James and John saw in Mark 9:2-8, and what do the Orthodox hymns for the Transfiguration say about why it was shown before the Passion?"
    ]
   },
   {
@@ -5165,6 +5523,19 @@
    "search": [
     "Mount Tabor or Mount Hermon Transfiguration",
     "Mount Tabor church of the Transfiguration history"
+   ],
+   "video": [
+    "Mount Hermon snow and slopes"
+   ],
+   "links": [
+    {
+     "label": "Photographs of Mount Tabor (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Mount_Tabor"
+    },
+    {
+     "label": "Photographs of Mount Hermon (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Mount_Hermon"
+    }
    ]
   },
   {
@@ -5197,6 +5568,9 @@
    "search": [
     "first century millstone donkey mill Capernaum",
     "basalt millstones Galilee"
+   ],
+   "video": [
+    "donkey mill how it worked Roman"
    ]
   },
   {
@@ -5224,6 +5598,12 @@
    "search": [
     "Gehenna valley of Hinnom Jerusalem history",
     "2 Kings 23:10 Topheth"
+   ],
+   "video": [
+    "Hinnom Valley Jerusalem walk"
+   ],
+   "ask": [
+    "How did the name of the valley of Hinnom come to be used for the place of punishment by the time of Mark 9:43-48? Is it true that the valley was a burning rubbish heap, and how old is that claim?"
    ]
   },
   {
@@ -5283,6 +5663,12 @@
    },
    "terms": [
     "jesus-prayer"
+   ],
+   "video": [
+    "Jericho oasis and palms"
+   ],
+   "ask": [
+    "In Mark 10:46-52 Jesus asks the blind man what he wants. If he asked me the same question today, how could I find an honest answer?"
    ]
   },
   {
@@ -5424,6 +5810,9 @@
    },
    "terms": [
     "son-of-david"
+   ],
+   "search": [
+    "Bartimaeus son of Timaeus Jericho"
    ]
   },
   {
@@ -5472,6 +5861,9 @@
    },
    "terms": [
     "kingdom"
+   ],
+   "ask": [
+    "Compare the rich man in Mark 10:17-22 with Bartimaeus in Mark 10:46-52. What does each one have, what does each one ask for, and what does each one do at the end?"
    ]
   },
   {
@@ -5573,6 +5965,15 @@
    },
    "terms": [
     "son-of-man"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 65 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200165.htm"
+    }
+   ],
+   "ask": [
+    "How do the ancient Fathers of the Church explain what Jesus says about the cup and the baptism in Mark 10:35-45, and why is he not less than the Father when he says that the places are not his to give?"
    ]
   },
   {
@@ -5697,6 +6098,9 @@
     "divorce in first century Judaism",
     "Josephus Antiquities 15.7.10 Salome Costobarus",
     "Hillel and Shammai on divorce"
+   ],
+   "ask": [
+    "What was a bill of divorcement in the first century, have any been found, and could a Jewish wife send one? How does that help with Mark 10:2-12?"
    ]
   },
   {
@@ -5743,6 +6147,16 @@
     "Jericho to Jerusalem Roman road Wadi Qelt",
     "Herodian Jericho palace excavation",
     "Elisha spring Jericho"
+   ],
+   "video": [
+    "Wadi Qelt monastery of Saint George Jericho road",
+    "Herod winter palace Jericho dig"
+   ],
+   "links": [
+    {
+     "label": "Photographs of Wadi Qelt, between Jericho and Jerusalem (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Wadi_Qelt"
+    }
    ]
   },
   {
@@ -5837,6 +6251,12 @@
    "terms": [
     "hosanna",
     "eucharist"
+   ],
+   "video": [
+    "Palm Sunday walk from Bethphage to Jerusalem"
+   ],
+   "ask": [
+    "In Mark 11:1-11 the people lay their garments in the road. What would it mean to welcome Christ as king in my own life?"
    ]
   },
   {
@@ -5957,6 +6377,9 @@
    "terms": [
     "passover",
     "temple"
+   ],
+   "search": [
+    "Holy Week day by day in the Gospel of Mark"
    ]
   },
   {
@@ -6004,6 +6427,9 @@
    },
    "terms": [
     "temple"
+   ],
+   "ask": [
+    "In Mark 11:27-33, why does Jesus answer the question about his authority with another question, and what does their answer show?"
    ]
   },
   {
@@ -6180,6 +6606,15 @@
    "terms": [
     "temple",
     "parable"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 67 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200167.htm"
+    }
+   ],
+   "ask": [
+    "How do the ancient Fathers of the Church explain why Jesus made the fig tree wither in Mark 11:12-25, and what does the Orthodox Church remember about it on Holy Monday?"
    ]
   },
   {
@@ -6270,6 +6705,12 @@
     "Temple warning inscription Greek foreigners",
     "court of the Gentiles Herod’s Temple",
     "moneychangers in the Temple Tyrian shekel"
+   ],
+   "video": [
+    "Temple Mount in the time of Herod model tour"
+   ],
+   "ask": [
+    "Have any of the warning stones from the Temple been found? What is written on them, and what does that add to Mark 11:15-17?"
    ]
   },
   {
@@ -6302,6 +6743,9 @@
    "search": [
     "fig tree Palestine fruit before leaves spring",
     "early figs taqsh breba"
+   ],
+   "video": [
+    "fig tree first figs of spring"
    ]
   },
   {
@@ -6335,6 +6779,12 @@
     "Palm Sunday road mount of Olives",
     "Bethany al-Eizariya tomb of Lazarus",
     "Bethphage"
+   ],
+   "links": [
+    {
+     "label": "Photographs of the Mount of Olives (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Mount_of_Olives"
+    }
    ]
   },
   {
@@ -6394,6 +6844,12 @@
    },
    "terms": [
     "temple"
+   ],
+   "video": [
+    "widow’s mite ancient bronze coin"
+   ],
+   "ask": [
+    "In Mark 12:41-44 the widow gives all her living. What does God see when I give, and what can I give that is not money?"
    ]
   },
   {
@@ -6538,6 +6994,9 @@
    "terms": [
     "sadducees",
     "scribes"
+   ],
+   "search": [
+    "Pharisees Sadducees scribes and Herodians"
    ]
   },
   {
@@ -6584,7 +7043,10 @@
     "source": "catena",
     "at": "MRK 12:28-34",
     "words": "he who loves God ought to love all men."
-   }
+   },
+   "ask": [
+    "In Mark 12:28-34, what does the scribe understand, and what might still be missing when Jesus says that he is not far from the kingdom?"
+   ]
   },
   {
    "id": "MRK.12.L3.vineyard",
@@ -6738,6 +7200,15 @@
    ],
    "terms": [
     "septuagint"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 71 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200171.htm"
+    }
+   ],
+   "ask": [
+    "How do the ancient Fathers of the Church explain loving God with all the heart, soul, mind and strength in Mark 12:28-34, and how does love of neighbour grow out of it?"
    ]
   },
   {
@@ -6870,6 +7341,9 @@
    "search": [
     "Judas the Galilean tax revolt Josephus",
     "denarius of Tiberius tribute penny"
+   ],
+   "video": [
+    "denarius of Tiberius up close"
    ]
   },
   {
@@ -6917,6 +7391,9 @@
    "search": [
     "Sadducees beliefs Josephus Antiquities 18.1.4",
     "levirate marriage Deuteronomy 25"
+   ],
+   "ask": [
+    "What do Josephus, Antiquities 18.1.4, Acts 23:6-8 and Mark 12:18-27 each tell us about the Sadducees? Do we have any writing of their own?"
    ]
   },
   {
@@ -6950,6 +7427,9 @@
    "search": [
     "Shema Deuteronomy 6 daily prayer Second Temple",
     "first commandment love of God and neighbour Fathers"
+   ],
+   "video": [
+    "ancient Hebrew scroll Shema"
    ]
   },
   {
@@ -7009,6 +7489,12 @@
    },
    "terms": [
     "second-coming"
+   ],
+   "video": [
+    "Jerusalem at night from the Mount of Olives"
+   ],
+   "ask": [
+    "In Mark 13:32-37 each servant has his own work. How can doing my daily work well be a way of watching for Christ?"
    ]
   },
   {
@@ -7140,6 +7626,9 @@
    "terms": [
     "temple",
     "second-coming"
+   ],
+   "search": [
+    "Jewish revolt AD 66 to 70 in order"
    ]
   },
   {
@@ -7187,6 +7676,9 @@
    },
    "terms": [
     "second-coming"
+   ],
+   "ask": [
+    "In Mark 13:1-13, what does Jesus tell the disciples to expect, and what does he tell them not to be anxious about?"
    ]
   },
   {
@@ -7303,6 +7795,15 @@
    "terms": [
     "trinity",
     "second-coming"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 77 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200177.htm"
+    }
+   ],
+   "ask": [
+    "Which ancient Fathers of the Church wrote about Mark 13:32, where the Son is said not to know the day? How does each one answer those who used it to deny that he is God?"
    ]
   },
   {
@@ -7455,6 +7956,15 @@
    "search": [
     "Herod’s Temple stones western wall great course",
     "Temple of Jerusalem model Second Temple"
+   ],
+   "video": [
+    "giant stones Western Wall tunnel"
+   ],
+   "links": [
+    {
+     "label": "Photographs of the Western Wall (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Western_Wall"
+    }
    ]
   },
   {
@@ -7501,6 +8011,12 @@
     "destruction of the Temple Josephus Jewish War",
     "Arch of Titus Temple menorah",
     "stones thrown down Robinson’s Arch Jerusalem"
+   ],
+   "video": [
+    "siege of Jerusalem Burnt House"
+   ],
+   "ask": [
+    "What have digs in Jerusalem shown about the destruction of the year 70, and where do they agree or disagree with Josephus? How does that bear on Mark 13:1-2?"
    ]
   },
   {
@@ -7533,6 +8049,12 @@
    "search": [
     "flight to Pella Eusebius Church History 3.5",
     "Pella Jordan early Christians"
+   ],
+   "links": [
+    {
+     "label": "Photographs of Pella (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Pella,_Jordan"
+    }
    ]
   },
   {
@@ -7636,7 +8158,13 @@
     "source": "catena",
     "at": "MRK 14:32-42",
     "words": "For since He had taken on Himself the whole of human nature, He took also those natural things which belong to man, amazement, heaviness, and sorrow"
-   }
+   },
+   "video": [
+    "Kidron Valley and Garden of Gethsemane"
+   ],
+   "ask": [
+    "In Mark 14:32-42 Jesus says what he fears and what he wishes, and then gives himself to the Father. How can I pray like that when I am afraid?"
+   ]
   },
   {
    "id": "MRK.14.L1.question",
@@ -7802,6 +8330,9 @@
    },
    "terms": [
     "sanhedrin"
+   ],
+   "search": [
+    "who was the young man in the linen cloth Mark 14:51"
    ]
   },
   {
@@ -7886,7 +8417,10 @@
     "source": "catena",
     "at": "MRK 14:32-42",
     "words": "If thou couldest not watch one hour with me, how wilt thou be able to despise death, thou who promisest to die with Me?"
-   }
+   },
+   "ask": [
+    "In Mark 14:27-31 and Mark 14:66-72, how did Peter fall, and what in him was not lost?"
+   ]
   },
   {
    "id": "MRK.14.L3.supper",
@@ -8022,6 +8556,15 @@
    "search": [
     "Saint Maximus the Confessor two wills Gethsemane",
     "Sixth Ecumenical Council two wills"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 83 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200183.htm"
+    }
+   ],
+   "ask": [
+    "How did St. Maximus the Confessor and the Sixth Ecumenical Council understand the prayer in Mark 14:36? Why does it matter that Christ has a human will?"
    ]
   },
   {
@@ -8153,6 +8696,9 @@
    "search": [
     "Passover Second Temple Jerusalem pilgrims Josephus",
     "upper room Cenacle Jerusalem history"
+   ],
+   "video": [
+    "Pool of Siloam and Pilgrim Road Jerusalem"
    ]
   },
   {
@@ -8185,6 +8731,15 @@
    "search": [
     "Gethsemane garden olive trees Jerusalem",
     "Gethsemane meaning oil press"
+   ],
+   "video": [
+    "ancient olive press how it worked"
+   ],
+   "links": [
+    {
+     "label": "Photographs of the Garden of Gethsemane (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Garden_of_Gethsemane"
+    }
    ]
   },
   {
@@ -8234,6 +8789,9 @@
     "Sanhedrin Second Temple Josephus",
     "Caiaphas high priest ossuary",
     "James the Just martyrdom Josephus Eusebius"
+   ],
+   "ask": [
+    "What rules for trials are found in later Jewish writings, how old are those writings, and can they fairly be used to judge what happened in Mark 14:53-65?"
    ]
   },
   {
@@ -8295,6 +8853,12 @@
    },
    "terms": [
     "cross"
+   ],
+   "video": [
+    "Via Dolorosa and Church of the Holy Sepulchre"
+   ],
+   "ask": [
+    "In Mark 15:33-39 the centurion sees how Jesus dies and believes. What did he see that the mockers did not?"
    ]
   },
   {
@@ -8455,6 +9019,9 @@
    },
    "terms": [
     "myrrh-bearers"
+   ],
+   "search": [
+    "Simon of Cyrene Alexander and Rufus"
    ]
   },
   {
@@ -8544,6 +9111,9 @@
    "terms": [
     "cross",
     "myrrh-bearers"
+   ],
+   "ask": [
+    "In Mark 15:6-15, what does each one want: the chief priests, the crowd, Barabbas and Pilate? Who goes free, and why?"
    ]
   },
   {
@@ -8619,6 +9189,15 @@
    "search": [
     "Psalm 21 Septuagint Psalm 22 Passion",
     "Royal Hours of Holy Friday"
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 88 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200188.htm"
+    }
+   ],
+   "ask": [
+    "How do the ancient Fathers of the Church read Psalm 22, which is Psalm 21 in the Septuagint, together with Mark 15:24-34, and where is this psalm heard in the Orthodox services of Holy Friday?"
    ]
   },
   {
@@ -8851,6 +9430,15 @@
     "Pontius Pilate Josephus aqueduct",
     "Pilate stone inscription Caesarea",
     "suffered under Pontius Pilate Creed"
+   ],
+   "video": [
+    "Caesarea Maritima Pilate inscription"
+   ],
+   "links": [
+    {
+     "label": "Photographs of Caesarea, where the governor had his seat (Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Caesarea_Maritima"
+    }
    ]
   },
   {
@@ -8901,6 +9489,9 @@
     "crucifixion in the ancient world Josephus",
     "Yehohanan heel bone crucifixion Jerusalem",
     "Exaltation of the Cross September 14"
+   ],
+   "ask": [
+    "What do Josephus, Roman writers and archaeology tell us about how crucifixion was done, and which common ideas about it are not well supported? How does that bear on Mark 15:15-39?"
    ]
   },
   {
@@ -8976,6 +9567,9 @@
     "Church of the Holy Sepulchre tomb history",
     "first century rolling stone tomb Jerusalem",
     "Joseph of Arimathea noble Joseph hymn"
+   ],
+   "video": [
+    "rolling stone tombs near Jerusalem"
    ]
   },
   {
@@ -9037,6 +9631,12 @@
    "terms": [
     "resurrection",
     "myrrh-bearers"
+   ],
+   "video": [
+    "sunrise over Jerusalem"
+   ],
+   "ask": [
+    "In Mark 16:1-8 the angel sends a message to Peter by name. What does that say to someone who has failed badly?"
    ]
   },
   {
@@ -9187,6 +9787,9 @@
    },
    "terms": [
     "myrrh-bearers"
+   ],
+   "search": [
+    "women at the tomb in each of the four Gospels"
    ]
   },
   {
@@ -9276,6 +9879,9 @@
    "terms": [
     "resurrection",
     "baptism"
+   ],
+   "ask": [
+    "In Mark 16:9-14, who sees the risen Lord, whom do they tell, and why are they not believed?"
    ]
   },
   {
@@ -9311,6 +9917,9 @@
    "search": [
     "Saint Gregory the Great homily Ascension Mark 16",
     "Eothinon Gospels Sunday Matins"
+   ],
+   "ask": [
+    "Why did the disciples not believe the first news of the resurrection in Mark 16:9-14? How do St. Gregory the Great and other ancient Fathers explain it?"
    ]
   },
   {
@@ -9351,6 +9960,9 @@
    "search": [
     "ending of Mark 16:9-20 manuscripts",
     "third Eothinon Gospel Mark 16"
+   ],
+   "ask": [
+    "What is the evidence for and against Mark 16:9-20 having stood in the first copies of Mark? Which early Christian writers knew these verses, and how does the Orthodox Church use them?"
    ]
   },
   {
@@ -9576,6 +10188,9 @@
     "Saint Mark Alexandria Church of Egypt",
     "Abgar of Edessa Thaddeus Eusebius",
     "where the apostles preached Eusebius 3.1"
+   ],
+   "video": [
+    "Alexandria Egypt Coptic history of Saint Mark"
    ]
   },
   {
@@ -9612,6 +10227,9 @@
    "search": [
     "Testimonium Flavianum authenticity",
     "Josephus James brother of Jesus Antiquities 20.9.1"
+   ],
+   "ask": [
+    "What do scholars today think Josephus himself wrote in Antiquities 18.3.3, what do they think was added, and why? Set it beside Mark 15:1-15 and Mark 16:6."
    ]
   },
   {
