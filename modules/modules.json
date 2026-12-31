@@ -87,8 +87,8 @@
       "name": "Plain words",
       "by": "Written by AI",
       "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
-      "version": "2026-12-31.8",
-      "size": 112538
+      "version": "2026-12-31.11",
+      "size": 123054
     },
     {
       "id": "acts-helps",
@@ -139,6 +139,16 @@
       "about": "Helps for reading St. John Chrysostom’s Letters to Olympias at four levels. Written by AI, not by the Fathers; where a help rests on his words, or on another book, those words are shown with it.",
       "version": "2026-12-31.2",
       "size": 180562
+    },
+    {
+      "id": "cyril-helps",
+      "file": "cyril-helps.json",
+      "module": "helps",
+      "name": "Study helps for the Catechetical Lectures",
+      "by": "Written by AI",
+      "about": "Helps for reading St. Cyril of Jerusalem’s Catechetical Lectures at four levels. Written by AI, not by the Fathers; where a help rests on his words, or on another book, those words are shown with it.",
+      "version": "2026-12-31.2",
+      "size": 595919
     }
   ],
   "kind": "a-word-in-season modules"

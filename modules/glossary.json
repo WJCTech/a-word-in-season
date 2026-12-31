@@ -7,7 +7,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book.",
- "version": "2026-12-31.8",
+ "version": "2026-12-31.11",
  "works": {
   "chrysostom": {
    "cite": "St. John Chrysostom, Homilies on the Gospel of Saint Matthew (Nicene and Post-Nicene Fathers, first series, vol. 10, 1888)",
@@ -71,6 +71,10 @@
   "chrysostom-olympias": {
    "cite": "St. John Chrysostom, Letters to Olympias, translated by W. R. W. Stephens (Nicene and Post-Nicene Fathers, first series, vol. 9, New York, 1889)",
    "copy": "https://ccel.org/ccel/schaff/npnf109"
+  },
+  "cyril-catechetical": {
+   "cite": "St. Cyril of Jerusalem, Catechetical Lectures, translated by R. W. Church and revised by Edwin Hamilton Gifford (Nicene and Post-Nicene Fathers, second series, vol. 7, New York, 1894)",
+   "copy": "https://ccel.org/ccel/schaff/npnf207"
   }
  },
  "entries": [
@@ -3381,6 +3385,340 @@
     "at": "OLY 4:1"
    },
    "check": "The first two sentences are common knowledge and are not from a book quoted here. The last rests on letter 4, paragraph 1."
+  },
+  {
+   "id": "catechumen",
+   "term": "Catechumen",
+   "also": [
+    "catechumens"
+   ],
+   "text": [
+    "In the early Church, a person who was being taught the faith and was not yet baptized. St. Cyril of Jerusalem plays on the name: a catechumen is one round whom the word has sounded from outside, like an echo. Those who had given in their names for baptism he no longer calls by it."
+   ],
+   "refs": [
+    "CYR 24:6",
+    "CYR 24:12"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "24:6",
+    "words": "Thou wert called a Catechumen, while the word echoed round thee from without",
+    "source": "cyril-catechetical",
+    "at": "CYR 24:6"
+   },
+   "check": "That the word belongs to the early Church is common knowledge and is not from a book quoted here."
+  },
+  {
+   "id": "catechesis",
+   "term": "Catechesis",
+   "also": [
+    "catechising",
+    "catechisings",
+    "catechetical",
+    "catechism"
+   ],
+   "text": [
+    "The teaching of the faith by word of mouth, given in order to those preparing for baptism. St. Cyril of Jerusalem compares it to a building, in which stone must follow stone. His Catechetical Lectures are such a course."
+   ],
+   "refs": [
+    "CYR 24:11",
+    "CYR 24:9"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "24:11",
+    "words": "Suppose, pray, that the Catechising is a kind of building",
+    "source": "cyril-catechetical",
+    "at": "CYR 24:11"
+   }
+  },
+  {
+   "id": "enlightened",
+   "term": "The enlightened",
+   "also": [
+    "enlightened",
+    "to be enlightened",
+    "illumination",
+    "the illuminated"
+   ],
+   "text": [
+    "St. Cyril of Jerusalem’s name for those preparing to be baptized at Pascha: he greets them as people soon to be enlightened. He calls baptism itself an enlightening: they are “to be enlightened by the Laver of regeneration”."
+   ],
+   "refs": [
+    "CYR 24:1",
+    "CYR 18:32"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "24:1",
+    "words": "O ye who are soon to be enlightened",
+    "source": "cyril-catechetical",
+    "at": "CYR 24:1"
+   }
+  },
+  {
+   "id": "forty-days",
+   "term": "The forty days",
+   "also": [
+    "Lent",
+    "Great Lent",
+    "the Fast",
+    "Quadragesima"
+   ],
+   "text": [
+    "The weeks of fasting and repentance before Pascha, called Lent in English. In Jerusalem in St. Cyril’s day those who were to be baptized were taught day by day through them, and he tells them to use the time. Looking back, he calls them “these past days of Lent”."
+   ],
+   "refs": [
+    "CYR 24:4",
+    "CYR 18:32"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "24:4",
+    "words": "thou hast forty days for repentance",
+    "source": "cyril-catechetical",
+    "at": "CYR 24:4"
+   }
+  },
+  {
+   "id": "exorcism",
+   "term": "Exorcism",
+   "also": [
+    "exorcisms",
+    "exorcised",
+    "exorcist",
+    "exorcists"
+   ],
+   "text": [
+    "A prayer said over a person in the name of God, that every evil power may leave him. In Jerusalem in St. Cyril’s day it was part of the preparation for baptism. He says that the exorcisms were gathered out of the Scriptures, and compares them to the refining of gold; his last word on them is hope."
+   ],
+   "refs": [
+    "CYR 24:9"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "24:9",
+    "words": "and these exorcisms are divine, having been collected out of the divine Scriptures",
+    "source": "cyril-catechetical",
+    "at": "CYR 24:9"
+   },
+   "check": "The first sentence is the AI’s summary of how the word is used in the prologue; it is not a definition from a book quoted here."
+  },
+  {
+   "id": "manichees",
+   "term": "Manichees",
+   "also": [
+    "Manichee",
+    "Manicheans",
+    "Manichæans",
+    "Manes",
+    "Mani"
+   ],
+   "text": [
+    "The followers of a teacher whom St. Cyril of Jerusalem calls Manes and says arose “in the reign of Probus”, about seventy years before his lectures. As he tells it, they spoke of two powers without beginning, one good and one evil. His account of them, in lecture 6, is taken from their opponents and is hostile; it is not a fair history. St. Antony too kept apart from them."
+   ],
+   "refs": [
+    "CYR 6:20",
+    "CYR 6:13",
+    "ANT 68"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "6:13",
+    "words": "Heretics have dared to say that there are two Gods, and of good and evil two sources, and these unbegotten",
+    "source": "cyril-catechetical",
+    "at": "CYR 6:13"
+   },
+   "check": "That his account comes from their opponents rests on Gifford’s note on lecture 6, section 22, which names the book he drew on."
+  },
+  {
+   "id": "laver",
+   "term": "The Laver",
+   "also": [
+    "laver",
+    "laver of regeneration"
+   ],
+   "text": [
+    "A basin or place for washing. In these lectures it is a name for baptism, and for the water in which it is given. St. Cyril of Jerusalem will not have it looked at as water only."
+   ],
+   "refs": [
+    "CYR 3:3",
+    "CYR 18:35"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "3:3",
+    "words": "Regard not the Laver as simple water",
+    "source": "cyril-catechetical",
+    "at": "CYR 3:3"
+   }
+  },
+  {
+   "id": "seal",
+   "term": "The seal",
+   "also": [
+    "sealed",
+    "sealing",
+    "seal of salvation",
+    "spiritual seal"
+   ],
+   "text": [
+    "A mark that shows whose a thing is, and keeps it. St. Cyril of Jerusalem uses the word often of what the Holy Ghost gives to the soul at baptism, and of the sign of the Cross on the forehead."
+   ],
+   "refs": [
+    "CYR 3:4",
+    "CYR 13:36",
+    "CYR 17:35"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "3:4",
+    "words": "the water cleanses the body, and the Spirit seals the soul",
+    "source": "cyril-catechetical",
+    "at": "CYR 3:4"
+   }
+  },
+  {
+   "id": "comforter",
+   "term": "The Comforter",
+   "also": [
+    "Paraclete"
+   ],
+   "text": [
+    "A name of the Holy Spirit, from the Lord’s own words in St. John: “he shall give you another Comforter”. St. Cyril of Jerusalem explains it by what the Spirit does: he encourages, he helps the weak, and he prays for those who do not know how to pray. The Greek word is sometimes left as Paraclete."
+   ],
+   "refs": [
+    "CYR 16:20",
+    "CYR 17:4",
+    "JHN 14:16"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "16:20",
+    "words": "And He is called the Comforter, because He comforts and encourages us",
+    "source": "cyril-catechetical",
+    "at": "CYR 16:20"
+   }
+  },
+  {
+   "id": "catholic",
+   "term": "Catholic",
+   "also": [
+    "Catholic Church",
+    "Holy Catholic Church"
+   ],
+   "text": [
+    "A word in the Creed for the whole Church. St. Cyril of Jerusalem gives his reasons for it: she is in all the world, teaches all that people need to know, brings every kind of person to God, heals every kind of sin, and has every kind of virtue and gift. This is how he explained the word in about the year 350."
+   ],
+   "refs": [
+    "CYR 18:23",
+    "CYR 18:26"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "18:23",
+    "words": "It is called Catholic then because it extends over all the world",
+    "source": "cyril-catechetical",
+    "at": "CYR 18:23"
+   },
+   "check": "The date is Gifford’s reckoning."
+  },
+  {
+   "id": "invocation",
+   "term": "The invocation",
+   "also": [
+    "invoke",
+    "invoking"
+   ],
+   "text": [
+    "A calling upon God. In these lectures it is the prayer in which God is called on to send his Holy Spirit on the bread and wine, and on the holy ointment. St. Cyril of Jerusalem gives the prayer over the gifts in his own words, in lecture 23."
+   ],
+   "refs": [
+    "CYR 23:7",
+    "CYR 21:3",
+    "CYR 19:7"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "23:7",
+    "words": "we beseech the merciful God to send forth His Holy Spirit upon the gifts lying before Him",
+    "source": "cyril-catechetical",
+    "at": "CYR 23:7"
+   }
+  },
+  {
+   "id": "chrism",
+   "term": "Chrism",
+   "also": [
+    "holy ointment",
+    "holy chrism"
+   ],
+   "text": [
+    "A holy ointment, and the anointing with it. In Jerusalem in St. Cyril’s day it was given after baptism, on the forehead, the ears, the nostrils and the breast. He says that the name Christian belongs with it, since Christ means the Anointed."
+   ],
+   "refs": [
+    "CYR 21:3",
+    "CYR 21:4",
+    "CYR 21:5"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "21:3",
+    "words": "But beware of supposing this to be plain ointment.",
+    "source": "cyril-catechetical",
+    "at": "CYR 21:3"
+   },
+   "check": "That Christ means the Anointed is said by St. Cyril in 21:1 and 21:6."
+  },
+  {
+   "id": "liturgy",
+   "term": "The Liturgy",
+   "also": [
+    "Divine Liturgy",
+    "liturgies"
+   ],
+   "text": [
+    "The service of the Church in which the bread and wine are offered and Communion is given. St. Cyril of Jerusalem goes through it step by step in his last lecture, as it was served in his own church."
+   ],
+   "refs": [
+    "CYR 23:4",
+    "CYR 23:7",
+    "CYR 23:20"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "23:8",
+    "words": "the spiritual sacrifice, the bloodless service",
+    "source": "cyril-catechetical",
+    "at": "CYR 23:8"
+   },
+   "check": "The word stands in the editor’s title of lecture 23, and not in the lecture itself."
   }
  ]
 }
