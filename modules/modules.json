@@ -11,6 +11,16 @@
       "size": 156369
     },
     {
+      "id": "athanasius-antony",
+      "file": "athanasius-antony.json",
+      "module": "work",
+      "name": "The Life of St. Antony",
+      "by": "St. Athanasius",
+      "about": "The life of St. Antony the Great, the father of monks, written by St. Athanasius of Alexandria for monks in other lands. A whole work of the fourth century, in 94 short chapters.",
+      "version": "2026-12-31.1",
+      "size": 136359
+    },
+    {
       "id": "matthew-helps",
       "file": "matthew-helps.json",
       "module": "helps",
