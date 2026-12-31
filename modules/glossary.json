@@ -4,10 +4,43 @@
  "name": "Plain words",
  "by": "Written by AI",
  "label": "Written by AI.",
- "checked": "Checked by William Caress.",
- "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
+ "checked": "",
+ "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it. The 24 newest entries are not yet checked by a person.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book.",
- "version": "2026-12-30.5",
+ "version": "2026-12-30.9",
+ "waiting": {
+  "ids": [
+   "magi",
+   "emmanuel",
+   "nativity",
+   "holy-innocents",
+   "nazarene",
+   "temptation",
+   "galilee",
+   "beatitudes",
+   "law-prophets",
+   "alms",
+   "lords-prayer",
+   "mammon",
+   "centurion",
+   "bridegroom",
+   "tares",
+   "tetrarch",
+   "church",
+   "keys",
+   "guardian-angel",
+   "talent",
+   "phylacteries",
+   "proselyte",
+   "pilate",
+   "gethsemane"
+  ],
+  "version": "2026-12-30.5",
+  "checked": "Checked by WJCTech.",
+  "works": [
+   "catena-matthew"
+  ]
+ },
  "works": {
   "chrysostom": {
    "cite": "St. John Chrysostom, Homilies on the Gospel of Saint Matthew (Nicene and Post-Nicene Fathers, first series, vol. 10, 1888)",
@@ -25,6 +58,11 @@
    "cite": "Flavius Josephus, translated by William Whiston (1737)",
    "copy": "https://ccel.org/ccel/josephus/complete",
    "note": "Words in square brackets were added by the translator."
+  },
+  "catena-matthew": {
+   "cite": "Catena Aurea on St. Matthew, gathered by Thomas Aquinas (Oxford translation, 1841-42)",
+   "copy": "https://ccel.org/ccel/aquinas/catena1",
+   "note": "The Catena gives each Father in a shortened form, so these are his words as given there, not always his exact words."
   }
  },
  "entries": [
@@ -1229,6 +1267,595 @@
     "at": "MRK 13:32-37",
     "words": "ascending as a conqueror to His Father after the Resurrection, left His Church, as to His bodily presence, but has never deprived her of the safeguard of His Divine presence."
    }
+  },
+  {
+   "id": "magi",
+   "term": "Wise men",
+   "also": [
+    "Magi",
+    "the three kings"
+   ],
+   "text": [
+    "Men from the east who saw a star and came to worship the child born King of the Jews (Matthew 2:1-12). Matthew does not say how many they were, or that they were kings. Magi is their name in Greek. The Church honours them as the first of the nations to come to Christ. The troparion of the Nativity says that those who worshipped the stars were taught by a star to worship him."
+   ],
+   "refs": [
+    "MAT 2:1-12"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Remigius",
+    "name": "Remigius",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 2:1-2",
+    "source": "catena-matthew",
+    "at": "MAT 2:1-2",
+    "words": "Some say they were Chaldaeans, who are known to have worshipped a star as God; thus their fictitious Deity shewed them the way to the true God."
+   },
+   "check": "The line about the troparion of the Nativity gives its sense from memory. Please compare it with your service book."
+  },
+  {
+   "id": "emmanuel",
+   "term": "Emmanuel",
+   "also": [
+    "Immanuel"
+   ],
+   "text": [
+    "A Hebrew name which Matthew explains: “God with us” (Matthew 1:23). Isaiah gave it to the child whom a virgin would bear (Isaiah 7:14). In Christ it is true in the fullest way, for he is God, and he has come to live among us (John 1:14)."
+   ],
+   "refs": [
+    "MAT 1:23",
+    "ISA 7:14",
+    "JHN 1:14"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Jerome",
+    "name": "Jerome",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 1:22-23",
+    "source": "catena-matthew",
+    "at": "MAT 1:22-23",
+    "words": "This Child, that shall be born of a Virgin of the house of David, shall now be called Emmanuel, that is, God with us"
+   }
+  },
+  {
+   "id": "nativity",
+   "term": "Nativity of Christ",
+   "also": [
+    "Christmas",
+    "the birth of Christ"
+   ],
+   "orthodox": true,
+   "text": [
+    "The birth of the Son of God from the Virgin Mary in Bethlehem (Matthew 1:18 to 2:12; Luke 2:1-20). The Church keeps it as one of her great feasts, on December 25, after a fast of forty days."
+   ],
+   "refs": [
+    "MAT 2:1",
+    "MAT 1:18",
+    "LUK 2:1-20"
+   ],
+   "anchored": false,
+   "check": "The fast of forty days is stated from common knowledge of the Orthodox calendar; no book is quoted for it."
+  },
+  {
+   "id": "holy-innocents",
+   "term": "Holy Innocents",
+   "also": [
+    "the children of Bethlehem"
+   ],
+   "orthodox": true,
+   "text": [
+    "The young children whom Herod killed in Bethlehem and the country round it when he was seeking to kill Christ (Matthew 2:16). They died for his sake before they could speak his name. The Church honours them among the martyrs, a few days after the Nativity."
+   ],
+   "refs": [
+    "MAT 2:16"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Augustine",
+    "name": "Augustine",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 2:16",
+    "source": "catena-matthew",
+    "at": "MAT 2:16",
+    "words": "Behold how this unrighteous enemy never could have so much profited these infants by his love, as he did by his hate; for as much as iniquity abounded against them, so much did the grace of blessing abound on them."
+   },
+   "check": "That the Church keeps their memory a few days after the Nativity is from common knowledge of the Orthodox calendar; no book is quoted for it."
+  },
+  {
+   "id": "nazarene",
+   "term": "Nazarene",
+   "also": [
+    "Nazareth",
+    "of Nazareth"
+   ],
+   "text": [
+    "Someone from Nazareth, the town in Galilee where the Lord grew up. Matthew hears in the name something that the prophets had said (Matthew 2:23). It was not a name of honour: Nathanael asked, “Can there any good thing come out of Nazareth?” (John 1:46). It was written over his head on the cross (John 19:19), and the apostles healed by it (Acts 3:6)."
+   ],
+   "refs": [
+    "MAT 2:23",
+    "JHN 1:46",
+    "JHN 19:19",
+    "ACT 3:6"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "temptation",
+   "term": "Temptation",
+   "also": [
+    "tempt",
+    "tempted"
+   ],
+   "text": [
+    "The word has two sides. To tempt is to draw someone toward evil, as the devil does (Matthew 4:3). It can also mean to try or to test. God tempts no one to evil (James 1:13), but he may let us be tried. To be tempted is not yet to sin: the Lord himself was tempted, “yet without sin” (Hebrews 4:15). He taught us to pray, “lead us not into temptation” (Matthew 6:13)."
+   ],
+   "refs": [
+    "MAT 4:3",
+    "JAS 1:13",
+    "HEB 4:15",
+    "MAT 6:13"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Augustine",
+    "name": "Augustine",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 6:13",
+    "source": "catena-matthew",
+    "at": "MAT 6:13",
+    "words": "God would have us pray to Him that we may not be led into temptation, though He could have granted it without our prayer, that we might be kept in mind who it is from whom we receive all benefits."
+   }
+  },
+  {
+   "id": "galilee",
+   "term": "Galilee",
+   "also": [
+    "Galilee of the Gentiles",
+    "the sea of Galilee"
+   ],
+   "text": [
+    "The northern part of the land of Israel, around a lake that is also called the sea of Galilee. The Lord grew up there, and there he did most of the works that Matthew tells. Isaiah called it Galilee of the nations (Isaiah 9:1). The risen Lord met his disciples there (Matthew 28:16).",
+    {
+     "quote": {
+      "who": "Josephus",
+      "work": "The Jewish War",
+      "place": "3.3.2",
+      "source": "josephus",
+      "at": "Jewish War 3.3.2",
+      "words": "the cities lie here very thick, and the very many villages there are here are every where so full of people, by the richness of their soil"
+     }
+    }
+   ],
+   "refs": [
+    "ISA 9:1",
+    "MAT 28:16"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "beatitudes",
+   "term": "Beatitudes",
+   "also": [
+    "the Blessings",
+    "Blessed are"
+   ],
+   "orthodox": true,
+   "text": [
+    "The sayings with which the Sermon on the Mount begins, each opening with “Blessed” (Matthew 5:3-12). They tell who are the people of the kingdom and what God will do for them. Orthodox Christians sing them at the Divine Liturgy in many churches, as the Gospel book is about to be brought out."
+   ],
+   "refs": [
+    "MAT 5:3-12"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Hilary",
+    "name": "Hilary",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 5:9",
+    "source": "catena-matthew",
+    "at": "MAT 5:9",
+    "words": "For God is our common parent, and no other way can we pass into His family than by living in brotherly love together."
+   },
+   "check": "That the Beatitudes are sung at the third antiphon is stated from common knowledge of the Liturgy; no book is quoted for it."
+  },
+  {
+   "id": "law-prophets",
+   "term": "The Law and the Prophets",
+   "also": [
+    "the Law",
+    "the Prophets",
+    "the law of Moses"
+   ],
+   "text": [
+    "A way of naming the holy books of Israel. The Law is the five books of Moses, Genesis to Deuteronomy. The Prophets are the books of those through whom God spoke afterwards. The Lord said that he had not come to destroy them, but to fulfil them (Matthew 5:17), and that all of them hang on two commandments, to love God and to love one’s neighbour (Matthew 22:37-40)."
+   ],
+   "refs": [
+    "MAT 5:17",
+    "MAT 22:37-40"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Matthew",
+    "place": "Homily 16",
+    "source": "chrysostom",
+    "at": "Homily 16",
+    "words": "For He said not only, “I do not destroy it;” though this had been enough; but “I even fulfill it:” which are the words of one so far from opposing himself, as to be even establishing it."
+   }
+  },
+  {
+   "id": "alms",
+   "term": "Almsgiving",
+   "also": [
+    "alms",
+    "charity"
+   ],
+   "orthodox": true,
+   "text": [
+    "Giving to those in need, for the sake of God. The Lord speaks of it together with prayer and fasting, and tells us to do it without being seen (Matthew 6:1-4). The Church keeps the three together, above all in Great Lent."
+   ],
+   "refs": [
+    "MAT 6:1-4"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Gregory",
+    "name": "St. Gregory",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 6:17-18",
+    "source": "catena-matthew",
+    "at": "MAT 6:17-18",
+    "words": "For God approves that fasting, which before His eyes opens the hands of alms."
+   },
+   "check": "That the Church keeps prayer, fasting and almsgiving together in Great Lent is from common knowledge; no book is quoted for it."
+  },
+  {
+   "id": "lords-prayer",
+   "term": "The Lord’s Prayer",
+   "also": [
+    "the Our Father",
+    "Our Father"
+   ],
+   "text": [
+    "The prayer that the Lord taught his disciples (Matthew 6:9-13; Luke 11:2-4). It is said at the Divine Liturgy and in the daily prayers of Christians. Chrysostom draws attention to its first word: we say our Father and not my Father, and so each one prays for all."
+   ],
+   "refs": [
+    "MAT 6:9-13",
+    "LUK 11:2-4"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Matthew",
+    "place": "Homily 19",
+    "source": "chrysostom",
+    "at": "Homily 19",
+    "words": "For He saith not, “my Father, which art in Heaven,” but, “our Father,” offering up his supplications for the body in common, and nowhere looking to his own, but everywhere to his neighbor’s good."
+   },
+   "check": "That the prayer is said at the Divine Liturgy and in daily prayers is from common knowledge; no book is quoted for it."
+  },
+  {
+   "id": "mammon",
+   "term": "Mammon",
+   "text": [
+    "Riches, spoken of as if they were a master. The Lord said, “Ye cannot serve God and mammon” (Matthew 6:24). He does not say that no one may own anything. He says that no one can take orders from both."
+   ],
+   "refs": [
+    "MAT 6:24"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "name": "St. John Chrysostom",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 6:24",
+    "source": "catena-matthew",
+    "at": "MAT 6:24",
+    "words": "Riches do not only harm us in that they arm robbers against us, and that they cloud our understanding, but they moreover turn us away from God’s service."
+   }
+  },
+  {
+   "id": "centurion",
+   "term": "Centurion",
+   "text": [
+    "An officer in charge of about a hundred soldiers, as the name says. Several are spoken of with honour in the New Testament: the one at Capernaum whose faith the Lord praised (Matthew 8:5-13), the one at the cross who confessed the Son of God (Matthew 27:54), and Cornelius, who was baptized with his household (Acts 10:1, 48)."
+   ],
+   "refs": [
+    "MAT 8:5-13",
+    "MAT 27:54",
+    "ACT 10:1",
+    "ACT 10:48"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "bridegroom",
+   "term": "The Bridegroom",
+   "orthodox": true,
+   "text": [
+    "A name that the Lord took for himself (Matthew 9:15; Matthew 25:1-13). In the prophets God speaks of his people as his bride (Isaiah 62:5). Paul says that Christ loved the Church as a husband loves his wife (Ephesians 5:25). In the first days of Holy Week the Orthodox Church sings of the Bridegroom who comes at midnight, and calls those services by his name."
+   ],
+   "refs": [
+    "MAT 9:15",
+    "MAT 25:1-13",
+    "ISA 62:5",
+    "EPH 5:25"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Augustine",
+    "name": "Augustine",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 9:14-17",
+    "source": "catena-matthew",
+    "at": "MAT 9:14-17",
+    "words": "Then we must mourn because the Bridegroom is taken away from us."
+   },
+   "check": "The Bridegroom services of Holy Week are stated from common knowledge; no book is quoted for them."
+  },
+  {
+   "id": "tares",
+   "term": "Tares",
+   "also": [
+    "darnel"
+   ],
+   "text": [
+    "A weed that looks like wheat while it is young. In the Lord’s parable an enemy sows tares among the wheat, and both are left to grow until the harvest (Matthew 13:24-30). He explains that the tares are “the children of the wicked one” (Matthew 13:38)."
+   ],
+   "refs": [
+    "MAT 13:24-30",
+    "MAT 13:38"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "name": "St. John Chrysostom",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 13:24-30",
+    "source": "catena-matthew",
+    "at": "MAT 13:24-30",
+    "words": "tares which bear a great likeness to wheat corn."
+   }
+  },
+  {
+   "id": "tetrarch",
+   "term": "Tetrarch",
+   "also": [
+    "Herod the tetrarch"
+   ],
+   "text": [
+    "A ruler over part of a country, below a king in rank. Herod Antipas, who killed John the Baptist, was tetrarch of Galilee (Luke 3:1). Mark also calls him king (Mark 6:14). Josephus tells how his father shared out the land:",
+    {
+     "quote": {
+      "who": "Josephus",
+      "work": "Antiquities of the Jews",
+      "place": "17.8.1",
+      "source": "josephus",
+      "at": "Antiquities 17.8.1",
+      "words": "he appointed Antipas, to whom he had before left the kingdom, to be tetrarch of Galilee and Perea"
+     }
+    }
+   ],
+   "refs": [
+    "MAT 14:1",
+    "LUK 3:1",
+    "MRK 6:14"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "church",
+   "term": "Church",
+   "also": [
+    "ekklesia"
+   ],
+   "orthodox": true,
+   "text": [
+    "The people whom Christ has gathered and joined to himself. He said, “I will build my church; and the gates of hell shall not prevail against it” (Matthew 16:18). St. Paul calls the Church the body of Christ (Ephesians 1:22-23). The word is used of all the faithful together, on earth and in heaven, and also of the people of one place, gathered around the holy table. The building has its name from them."
+   ],
+   "refs": [
+    "MAT 16:18",
+    "EPH 1:22-23"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Hilary",
+    "name": "Hilary",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 16:13-19",
+    "source": "catena-matthew",
+    "at": "MAT 16:13-19",
+    "words": "to shew the firmness of this Church thus built upon a rock"
+   }
+  },
+  {
+   "id": "keys",
+   "term": "Keys of the kingdom",
+   "also": [
+    "binding and loosing",
+    "power of the keys"
+   ],
+   "orthodox": true,
+   "text": [
+    "A sign of authority given by Christ. He promised the keys to Peter, to bind and to loose on earth and in heaven (Matthew 16:19), and spoke of binding and loosing to the other disciples too (Matthew 18:18). In the Church this is seen above all in confession, when sins are forgiven in his name (John 20:22-23)."
+   ],
+   "refs": [
+    "MAT 16:19",
+    "MAT 18:18",
+    "JHN 20:22-23"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Rabanus",
+    "name": "Rabanus",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 16:13-19",
+    "source": "catena-matthew",
+    "at": "MAT 16:13-19",
+    "words": "is indeed given also to the other Apostles"
+   },
+   "check": "That the power of the keys is seen above all in confession is said from general knowledge of Orthodox practice."
+  },
+  {
+   "id": "guardian-angel",
+   "term": "Guardian angel",
+   "also": [
+    "angel guardian"
+   ],
+   "orthodox": true,
+   "text": [
+    "An angel whom God gives to a person, to guard and to guide. The Lord says of the little ones that “their angels do always behold the face of my Father which is in heaven” (Matthew 18:10). In the litanies of the Church we ask the Lord for an angel of peace, to guide us and to guard our souls and bodies."
+   ],
+   "refs": [
+    "MAT 18:10"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Jerome",
+    "name": "Jerome",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 18:10-14",
+    "source": "catena-matthew",
+    "at": "MAT 18:10-14",
+    "words": "High dignity of souls, that each from its birth has an Angel set in charge over it!"
+   },
+   "check": "What is said of the litanies gives the sense of a petition in the service books, from general knowledge."
+  },
+  {
+   "id": "talent",
+   "term": "Talent",
+   "also": [
+    "talents"
+   ],
+   "text": [
+    "A great weight of silver or gold, and so a very large sum of money. In one parable a servant owes his king ten thousand talents, which he could never repay (Matthew 18:24). In another a master trusts his servants with five talents, two, and one (Matthew 25:14-30). Our word for a gift or an ability comes from this second parable."
+   ],
+   "refs": [
+    "MAT 18:24",
+    "MAT 25:14-30"
+   ],
+   "anchored": false,
+   "check": "That the English word talent, for an ability, comes from the parable is said from general knowledge."
+  },
+  {
+   "id": "phylacteries",
+   "term": "Phylacteries",
+   "also": [
+    "tefillin",
+    "frontlets"
+   ],
+   "text": [
+    "Small cases with words of the Law in them, bound on the forehead and the arm at prayer. The custom comes from the command to bind God’s words “for a sign upon thine hand” (Deuteronomy 6:8). The Lord does not blame it. He blames men who make them broad to be seen (Matthew 23:5)."
+   ],
+   "refs": [
+    "DEU 6:8",
+    "MAT 23:5"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Jerome",
+    "name": "Jerome",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 23:5-12",
+    "source": "catena-matthew",
+    "at": "MAT 23:5-12",
+    "words": "This embroidery then of the Decalogue they called phylacteries, that is, conservatories, because those who wore them, wore them for their own protection and security."
+   }
+  },
+  {
+   "id": "proselyte",
+   "term": "Proselyte",
+   "also": [
+    "convert",
+    "proselytes"
+   ],
+   "text": [
+    "Someone from another nation who has come over to the faith of Israel. The Pharisees would “compass sea and land to make one proselyte” (Matthew 23:15). Proselytes were among those who heard Peter at Pentecost (Acts 2:10), and one of the seven men chosen to serve in Jerusalem was a proselyte (Acts 6:5)."
+   ],
+   "refs": [
+    "MAT 23:15",
+    "ACT 2:10",
+    "ACT 6:5"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Jerome",
+    "name": "Jerome",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 23:15",
+    "source": "catena-matthew",
+    "at": "MAT 23:15",
+    "words": "compassed the whole world to make proselytes of the Gentiles"
+   }
+  },
+  {
+   "id": "pilate",
+   "term": "Pontius Pilate",
+   "also": [
+    "Pilate",
+    "the governor"
+   ],
+   "text": [
+    "The Roman governor of Judaea who handed the Lord over to be crucified (Matthew 27:2-26). He knew that the Lord had been handed over out of envy, and he gave way to the crowd (Matthew 27:18, 24). His name is in the Creed, because the Lord suffered at a real time and under a real ruler. Josephus writes of him as",
+    {
+     "quote": {
+      "who": "Josephus",
+      "work": "Antiquities of the Jews",
+      "place": "18.3.1",
+      "source": "josephus",
+      "at": "Antiquities 18.3.1",
+      "words": "Pilate, the procurator of Judea"
+     }
+    }
+   ],
+   "refs": [
+    "MAT 27:2-26",
+    "MAT 27:18",
+    "MAT 27:24"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "gethsemane",
+   "term": "Gethsemane",
+   "also": [
+    "the garden",
+    "agony in the garden"
+   ],
+   "text": [
+    "The garden at the foot of the Mount of Olives where the Lord prayed on the night when he was taken (Matthew 26:36-46). It was across the brook Kidron from the city (John 18:1). He prayed there, “not as I will, but as thou wilt.” Orthodox Christians also remember it as the place where the Mother of God was buried."
+   ],
+   "refs": [
+    "MAT 26:36-46",
+    "JHN 18:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Origen",
+    "name": "Origen",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 26:39-44",
+    "source": "catena-matthew",
+    "at": "MAT 26:39-44",
+    "words": "teaching us that we should pray, not that our own will, but that God’s will, should be done."
+   },
+   "check": "That the tomb of the Mother of God is kept at Gethsemane is a well-known tradition, and was not looked up in a book for this entry."
   }
  ]
 }

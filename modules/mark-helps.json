@@ -5,10 +5,10 @@
  "for": "MRK",
  "by": "Written by AI",
  "label": "Written by AI.",
- "checked": "Checked by William Caress.",
+ "checked": "Checked by WJCTech.",
  "about": "Helps for reading the Gospel of Mark at four levels, from a first reading to deeper study: an introduction and all sixteen chapters. Written by AI, not by the Fathers; where a help rests on a Father, his own words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
- "version": "2026-12-30.5",
+ "version": "2026-12-30.9",
  "levels": [
   {
    "n": 1,

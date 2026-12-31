@@ -11,14 +11,24 @@
       "size": 156369
     },
     {
+      "id": "matthew-helps",
+      "file": "matthew-helps.json",
+      "module": "helps",
+      "name": "Study helps for the Gospel of Matthew",
+      "by": "Written by AI",
+      "about": "Helps for reading the Gospel of Matthew at four levels: an introduction and all twenty-eight chapters. Written by AI, not by the Fathers; where a help rests on a Father, his own words are shown with it. Not yet checked by a person.",
+      "version": "2026-12-30.9",
+      "size": 520168
+    },
+    {
       "id": "mark-helps",
       "file": "mark-helps.json",
       "module": "helps",
       "name": "Study helps for the Gospel of Mark",
       "by": "Written by AI",
       "about": "Helps for reading the Gospel of Mark at four levels, from a first reading to deeper study: an introduction and all sixteen chapters. Written by AI, not by the Fathers; where a help rests on a Father, his own words are shown with it.",
-      "version": "2026-12-30.5",
-      "size": 325448
+      "version": "2026-12-30.9",
+      "size": 325441
     },
     {
       "id": "glossary",
@@ -26,9 +36,9 @@
       "module": "dictionary",
       "name": "Plain words",
       "by": "Written by AI",
-      "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
-      "version": "2026-12-30.5",
-      "size": 40501
+      "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it. The 24 newest entries are not yet checked by a person.",
+      "version": "2026-12-30.9",
+      "size": 61743
     }
   ],
   "kind": "a-word-in-season modules"
