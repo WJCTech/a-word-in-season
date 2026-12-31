@@ -21,6 +21,16 @@
       "size": 136359
     },
     {
+      "id": "sayings-desert-fathers",
+      "file": "sayings-desert-fathers.json",
+      "module": "work",
+      "name": "The Sayings of the Desert Fathers",
+      "by": "The Fathers of the Egyptian desert",
+      "about": "Counsels, stories, questions and answers of the first monks of Egypt, from a Syriac collection known as The Paradise of the Fathers. More than 1,300 numbered sayings, in 23 chapters.",
+      "version": "2026-12-31.1",
+      "size": 899727
+    },
+    {
       "id": "matthew-helps",
       "file": "matthew-helps.json",
       "module": "helps",
