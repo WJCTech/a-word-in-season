@@ -13,7 +13,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Helps for reading St. Cyril of Jerusalem’s Catechetical Lectures at four levels. Written by AI, not by the Fathers; where a help rests on his words, or on another book, those words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-31. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
- "version": "2026-12-31.2",
+ "version": "2026-12-31.3",
  "levels": [
   {
    "n": 1,
@@ -3290,7 +3290,7 @@
     "MRK 10:38"
    ],
    "anchored": false,
-   "check": "The help adds no statement of the Church’s teaching on this. If one is wanted here, it is for William or a priest to give.",
+   "check": "The help adds no statement of the Church’s teaching on this. If one is wanted here, it is for WJCTech or a priest to give.",
    "terms": [
     "martyr",
     "baptism"
@@ -4584,7 +4584,7 @@
     "CYR 9:2"
    ],
    "anchored": false,
-   "check": "The help gives his list and Gifford’s note, and says nothing of what any church reads today. The King James Apocrypha and the Book of Enoch are on the app’s shelves; William may wish to see how this help reads beside them.",
+   "check": "The help gives his list and Gifford’s note, and says nothing of what any church reads today. The King James Apocrypha and the Book of Enoch are on the app’s shelves; WJCTech may wish to see how this help reads beside them.",
    "sources": [
     "gifford"
    ]
