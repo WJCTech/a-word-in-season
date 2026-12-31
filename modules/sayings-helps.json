@@ -13,7 +13,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Helps for reading The Sayings of the Desert Fathers at four levels. Written by AI, not by the Fathers; where a help rests on their words, or on another book, those words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-31. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
- "version": "2026-12-31.4",
+ "version": "2026-12-31.5",
  "levels": [
   {
    "n": 1,
@@ -12126,6 +12126,162 @@
     "SAY 15:1",
     "SAY 17:299",
     "SAY 18:301"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "SAY.8.277.L3.youth",
+   "at": "SAY 8:277-305",
+   "level": 3,
+   "kind": "note",
+   "title": "Sayings 277 to 305: not judging, not boasting. Abba Poemen on dwelling with a youth",
+   "text": [
+    "Abba Poemen says a hard thing in one line.",
+    {
+     "quote": {
+      "who": "The Paradise of the Fathers",
+      "work": "The Sayings of the Desert Fathers",
+      "place": "8:292",
+      "words": "If a man dwelleth with a youth, however much he may guard his thoughts he maketh a means for sin.",
+      "source": "sayings-desert-fathers",
+      "at": "SAY 8:292",
+      "own": true,
+      "voice": "Abba Poemen"
+     }
+    },
+    "He is speaking to monks, about who shares a monk’s cell. The danger he means is to chastity, which is the matter of chapter xj. He lays no fault on the youth. He lays none on the man’s intentions either, for he grants that the man may guard his thoughts. His word is about the arrangement itself, which he calls a means for sin.",
+    "The same elder could honour the young. In Book II the brethren ask him why he gives a young man the title of an elder.",
+    {
+     "quote": {
+      "who": "The Paradise of the Fathers",
+      "work": "The Sayings of the Desert Fathers",
+      "place": "15:100",
+      "words": "His mouth made him to be called Abbâ.",
+      "source": "sayings-desert-fathers",
+      "at": "SAY 15:100",
+      "own": true,
+      "voice": "Abba Poemen"
+     }
+    },
+    "The saying is a monk’s caution for monks about their own way of living. It is not a word about the young at home or in church."
+   ],
+   "refs": [
+    "SAY 8:292",
+    "SAY 15:100"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "SAY.8.277.L3.mighty",
+   "at": "SAY 8:277-305",
+   "level": 3,
+   "kind": "note",
+   "title": "Sayings 277 to 305: not judging, not boasting. Abba Chronius: the strong man too",
+   "text": [
+    "Three sayings after Abba Poemen’s word about dwelling with a youth (292), Abba Chronius says much the same, and adds the man who is strong.",
+    {
+     "quote": {
+      "who": "The Paradise of the Fathers",
+      "work": "The Sayings of the Desert Fathers",
+      "place": "8:295",
+      "words": "The man who dwelleth with a youth will, unless he be mighty, go downwards, and if he be mighty, even though he doth not go downwards temporarily, yet he will never advance in spiritual excellence.",
+      "source": "sayings-desert-fathers",
+      "at": "SAY 8:295",
+      "own": true,
+      "voice": "Abba Chronius"
+     }
+    },
+    "The strong man does not fall. He does not go forward either. The saying does not say why. What it makes plain is that the elders did not count strength a reason for taking a risk.",
+    "Between the two sayings stands another about where a monk lives, and it ends in the same way.",
+    {
+     "quote": {
+      "who": "The Paradise of the Fathers",
+      "work": "The Sayings of the Desert Fathers",
+      "place": "8:294",
+      "words": "Do not dwell in a place wherein thou seest that there are those who have envy against thee, for if thou dost thou wilt never advance.",
+      "source": "sayings-desert-fathers",
+      "at": "SAY 8:294",
+      "own": true,
+      "voice": "Abba Poemen"
+     }
+    },
+    "In all three the place a monk chooses is counted part of his work. None of them blames anyone. They are said by monks to monks."
+   ],
+   "refs": [
+    "SAY 8:292",
+    "SAY 8:294",
+    "SAY 8:295"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "SAY.11.559.L3.vain",
+   "at": "SAY 11:559-578",
+   "level": 3,
+   "kind": "note",
+   "title": "Sayings 559 to 578: bearing it, and telling an elder. A war that need not be fought",
+   "text": [
+    "The great old man Abraham comes to a monastery, sees a youth there, and will not stay the night. The brethren with him are surprised, and ask whether even he is afraid.",
+    {
+     "quote": {
+      "who": "The Paradise of the Fathers",
+      "work": "The Sayings of the Desert Fathers",
+      "place": "11:569",
+      "words": "Indeed, my sons, I am not afraid, but of what use is a vain war to me?",
+      "source": "sayings-desert-fathers",
+      "at": "SAY 11:569",
+      "own": true,
+      "voice": ""
+     }
+    },
+    "Most of this chapter is about wars that come unasked, and how they are borne. This saying is about one that need not be fought at all. The old man does not say that he would lose. He says that there is nothing in it to gain.",
+    "He says nothing against the youth, and nothing against the monastery, and he gives no command to anyone else. He will not pass the night there, and that is all."
+   ],
+   "refs": [
+    "SAY 11:569"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "SAY.18.301.L3.turned",
+   "at": "SAY 18:301-325",
+   "level": 3,
+   "kind": "note",
+   "title": "Sayings 301 to 325: a king under half a mat. Abba Ammon, turned away when he was young",
+   "text": [
+    "Abba Ammon tells this of himself, and of Abba Paphnutius the Simple, who was from Scete.",
+    {
+     "quote": {
+      "who": "The Paradise of the Fathers",
+      "work": "The Sayings of the Desert Fathers",
+      "place": "18:305",
+      "words": "When I went down there I was a young man, and he would not allow me to dwell there",
+      "source": "sayings-desert-fathers",
+      "at": "SAY 18:305",
+      "own": true,
+      "voice": "Abba Ammon"
+     }
+    },
+    "He remembers the reason he was given.",
+    {
+     "quote": {
+      "who": "The Paradise of the Fathers",
+      "work": "The Sayings of the Desert Fathers",
+      "place": "18:305",
+      "words": "In my days I will not permit the faces of young men, which resemble those of women, to dwell in Scete, because of the war of the Enemy against the holy men.",
+      "source": "sayings-desert-fathers",
+      "at": "SAY 18:305",
+      "own": true,
+      "voice": ""
+     }
+    },
+    "The reason given is not a fault in the young. It is “the war of the Enemy against the holy men.” The elder fears for his monks, and guards them by whom he lets in.",
+    "The one who was turned away is the one who tells the story, and he adds no complaint. Where he went next, the saying does not say.",
+    "It is one elder’s word for one place, and he marks it so himself: “In my days.” Another saying of this book shows a young man honoured among the elders, and called by their title (saying 100)."
+   ],
+   "refs": [
+    "SAY 18:305",
+    "SAY 15:100"
    ],
    "anchored": false
   }
