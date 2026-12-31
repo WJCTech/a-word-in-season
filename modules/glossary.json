@@ -7,7 +7,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book.",
- "version": "2026-12-31.3",
+ "version": "2026-12-31.4",
  "works": {
   "chrysostom": {
    "cite": "St. John Chrysostom, Homilies on the Gospel of Saint Matthew (Nicene and Post-Nicene Fathers, first series, vol. 10, 1888)",
@@ -56,6 +56,10 @@
    "cite": "W. M. Ramsay, St. Paul the Traveller and the Roman Citizen (London, 1895)",
    "copy": "https://ccel.org/ccel/ramsay/paul_roman",
    "note": "W. M. Ramsay was a Scottish scholar who travelled in the lands of St. Paul, writing in 1895. His opinions are his own."
+  },
+  "athanasius-antony": {
+   "cite": "St. Athanasius, Life of Antony, translated by H. Ellershaw (Nicene and Post-Nicene Fathers, second series, vol. 4, 1892)",
+   "copy": "https://ccel.org/ccel/schaff/npnf204"
   }
  },
  "entries": [
@@ -2598,6 +2602,453 @@
     "at": "Homily 43"
    },
    "check": "That every Sunday is kept as a small Pascha is known from the services and is not in the books this project holds."
+  },
+  {
+   "id": "monk",
+   "term": "Monk",
+   "also": [
+    "monks",
+    "monastery",
+    "monasteries",
+    "nun",
+    "solitary life"
+   ],
+   "orthodox": true,
+   "text": [
+    "One who leaves ordinary life to live for God alone: in prayer, fasting and work, unmarried and without possessions of his own. The word means one who lives alone. Some monks live by themselves, and some together under a father. Women who live so are called nuns. St. Antony is honoured as the father of monks."
+   ],
+   "refs": [
+    "ANT 14",
+    "ANT 94"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "14",
+    "words": "cells arose even in the mountains, and the desert was colonised by monks, who came forth from their own people, and enrolled themselves for the citizenship in the heavens.",
+    "source": "athanasius-antony",
+    "at": "ANT 14"
+   },
+   "check": "That the word monk means one who lives alone, and that St. Antony is called the father of monks, are common knowledge and not from a book quoted here."
+  },
+  {
+   "id": "discipline",
+   "term": "Discipline",
+   "also": [
+    "the discipline",
+    "ascetic",
+    "ascetics",
+    "asceticism",
+    "training"
+   ],
+   "text": [
+    "In The Life of St. Antony, the training of a Christian who gives his whole life to God: prayer, fasting, watching, work, and the guarding of the heart. It is not a punishment. It is practice, as a runner practises. One who lives so is called an ascetic, from the Greek word for training."
+   ],
+   "refs": [
+    "ANT 3",
+    "ANT 7"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "3",
+    "words": "he henceforth devoted himself outside his house to discipline, taking heed to himself and training himself with patience.",
+    "source": "athanasius-antony",
+    "at": "ANT 3"
+   },
+   "check": "That ascetic comes from the Greek word for training is common knowledge and not from a book quoted here."
+  },
+  {
+   "id": "hermit",
+   "term": "Hermit",
+   "also": [
+    "hermits",
+    "solitary",
+    "solitude"
+   ],
+   "text": [
+    "One who lives alone for the sake of prayer. The first monks were hermits, each in his own cell, visiting one another for counsel."
+   ],
+   "refs": [
+    "ANT 3"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "3",
+    "words": "Now there was then in the next village an old man who had lived the life of a hermit from his youth up.",
+    "source": "athanasius-antony",
+    "at": "ANT 3"
+   }
+  },
+  {
+   "id": "virgins",
+   "term": "Virgins",
+   "also": [
+    "virgin",
+    "virginity",
+    "house of virgins",
+    "convent"
+   ],
+   "text": [
+    "In the early Church, women who gave themselves to Christ and did not marry. They lived in their families or together in a house. St. Antony placed his young sister with such women, and in old age she was herself their leader."
+   ],
+   "refs": [
+    "ANT 3",
+    "ANT 54"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "54",
+    "words": "his sister grown old in virginity, and that she herself also was the leader of other virgins.",
+    "source": "athanasius-antony",
+    "at": "ANT 54"
+   }
+  },
+  {
+   "id": "vigil",
+   "term": "Vigil",
+   "also": [
+    "vigils",
+    "watch",
+    "keeping watch",
+    "watching"
+   ],
+   "text": [
+    "Staying awake to pray, for part of the night or all of it. The Lord said to his disciples, “Watch and pray”. The Church keeps vigil before great feasts."
+   ],
+   "refs": [
+    "MAT 26:41",
+    "ANT 7"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "7",
+    "words": "He kept vigil to such an extent that he often continued the whole night without sleep",
+    "source": "athanasius-antony",
+    "at": "ANT 7"
+   },
+   "check": "That the Church keeps vigil before great feasts is known from the services and is not in the books this project holds."
+  },
+  {
+   "id": "demons",
+   "term": "Demons",
+   "also": [
+    "demon",
+    "devils",
+    "evil spirits",
+    "the enemy",
+    "the devil"
+   ],
+   "text": [
+    "Angels who turned away from God. They were not made evil. They hate what is good, and try to draw people from God by lies, by temptation and by fear. The Gospels show the Lord casting them out with a word. St. Antony teaches that since Christ came they are weak, and that a Christian who holds to Christ has only God to fear. The glossary has another entry under Unclean spirit."
+   ],
+   "refs": [
+    "ANT 22",
+    "ANT 28",
+    "ANT 30",
+    "MRK 1:27"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "22",
+    "words": "for God made nothing evil, but even they have been made good.",
+    "source": "athanasius-antony",
+    "at": "ANT 22",
+    "voice": "St. Antony"
+   }
+  },
+  {
+   "id": "sign-of-cross",
+   "term": "Sign of the cross",
+   "also": [
+    "sign of the Cross",
+    "sign yourselves",
+    "signed",
+    "the sign"
+   ],
+   "orthodox": true,
+   "text": [
+    "The tracing of the cross upon oneself with the hand. Christians make it at prayer, on waking and lying down, before food, and in any fear or temptation. In The Life of St. Antony it is the plain answer to every terror: “sign yourselves and your houses, and pray”."
+   ],
+   "refs": [
+    "ANT 13",
+    "ANT 35"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "13",
+    "words": "Be the Cross our seal made with boldness by our fingers on our brow, and on everything",
+    "source": "cyril",
+    "at": "Catechetical Lecture 13"
+   }
+  },
+  {
+   "id": "discernment",
+   "term": "Discernment of spirits",
+   "also": [
+    "discernment",
+    "discerning of spirits",
+    "discerning spirits",
+    "discretion"
+   ],
+   "text": [
+    "The gift of telling what comes from God from what does not: in thoughts, in visions, in advice. St. Paul lists “discerning of spirits” among the gifts of the Spirit, and St. John writes “believe not every spirit”. In The Life of St. Antony it is something to be prayed for, and its plainest mark is given in chapters 35 to 37: what is of God brings calm and joy."
+   ],
+   "refs": [
+    "1CO 12:10",
+    "1JN 4:1",
+    "ANT 35",
+    "ANT 38"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "38",
+    "words": "But we ought always to pray, as I said above, that we may receive the gift of discerning spirits",
+    "source": "athanasius-antony",
+    "at": "ANT 38",
+    "voice": "St. Antony"
+   }
+  },
+  {
+   "id": "arians",
+   "term": "Arians",
+   "also": [
+    "Arian",
+    "Arius",
+    "Arianism"
+   ],
+   "text": [
+    "Followers of Arius, a presbyter of Alexandria, who taught that the Son of God was created, and that there was a time when he was not. The Church answered at the council of Nicaea, confessing in the Creed that the Son is of one essence with the Father. St. Athanasius spent his life defending that faith."
+   ],
+   "refs": [
+    "ANT 69",
+    "JHN 1:1-3"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "69",
+    "words": "he taught the people that the Son of God was not a created being, neither had He come into being from non-existence, but that He was the Eternal Word and Wisdom of the Essence of the Father.",
+    "source": "athanasius-antony",
+    "at": "ANT 69"
+   },
+   "check": "That Arius was a presbyter of Alexandria, and what was done at Nicaea, are common knowledge and not from a book quoted here."
+  },
+  {
+   "id": "cell",
+   "term": "Cell",
+   "also": [
+    "cells"
+   ],
+   "text": [
+    "The small dwelling of a monk, where he prays, works and sleeps. In The Life of St. Antony the cells stand scattered over the mountains, with the monks meeting for counsel and psalms."
+   ],
+   "refs": [
+    "ANT 44"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "44",
+    "words": "So their cells were in the mountains, like tabernacles, filled with holy bands of men who sang psalms, loved reading, fasted, prayed, rejoiced in the hope of things to come, laboured in alms-giving",
+    "source": "athanasius-antony",
+    "at": "ANT 44"
+   }
+  },
+  {
+   "id": "confessor",
+   "term": "Confessor",
+   "also": [
+    "confessors"
+   ],
+   "orthodox": true,
+   "text": [
+    "One who confessed Christ before persecutors and suffered for it, in prison, in the mines or in the body, and yet was not put to death. One who died for the confession is a martyr. St. Antony served the confessors at Alexandria."
+   ],
+   "refs": [
+    "ANT 46"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "46",
+    "words": "he ministered to the confessors in the mines and in the prisons.",
+    "source": "athanasius-antony",
+    "at": "ANT 46"
+   }
+  },
+  {
+   "id": "heresy",
+   "term": "Heresy",
+   "also": [
+    "heresies",
+    "heretic",
+    "heretics",
+    "heretical"
+   ],
+   "text": [
+    "A teaching held against the faith of the Church, above all about who Christ is. The word is used of the teaching. The Church prays for those who hold it, and asks that they return. St. Antony would have dealings with such men only to urge them to change."
+   ],
+   "refs": [
+    "ANT 68"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "68",
+    "words": "nor had he friendly dealings with the Manichæans or any other heretics; or, if he had, only as far as advice that they should change to piety.",
+    "source": "athanasius-antony",
+    "at": "ANT 68"
+   },
+   "check": "That the Church prays for the return of those in heresy is known from the services and is not in the books this project holds."
+  },
+  {
+   "id": "schism",
+   "term": "Schism",
+   "also": [
+    "schismatic",
+    "schismatics",
+    "Meletian",
+    "Meletians"
+   ],
+   "text": [
+    "A tear in the unity of the Church: people who part from their bishop and from the rest, even where they do not teach a different faith. In The Life of St. Antony it is said of the Meletians, a party in Egypt."
+   ],
+   "refs": [
+    "ANT 68"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "68",
+    "words": "he never held communion with the Meletian schismatics",
+    "source": "athanasius-antony",
+    "at": "ANT 68"
+   },
+   "check": "The difference between schism and heresy is stated from common knowledge and not from a book quoted here."
+  },
+  {
+   "id": "greeks",
+   "term": "Greeks (pagans)",
+   "also": [
+    "Greeks",
+    "heathen",
+    "pagans",
+    "pagan",
+    "philosophers"
+   ],
+   "text": [
+    "In The Life of St. Antony, as in other early Christian books, “the Greeks” often means those who worshipped the old gods, whatever people they came from, and those trained in their schools. It does not mean the Greek people, among whom the Church had grown from the days of the Apostles."
+   ],
+   "refs": [
+    "ANT 70",
+    "ANT 74"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "70",
+    "words": "And many Greeks asked that they might even but touch the old man, believing that they should be profited.",
+    "source": "athanasius-antony",
+    "at": "ANT 70"
+   }
+  },
+  {
+   "id": "oracles",
+   "term": "Oracles",
+   "also": [
+    "oracle"
+   ],
+   "text": [
+    "Places where the old gods were thought to answer questions about the future, through a priest or priestess. St. Athanasius says that they fell silent once Christ was preached."
+   ],
+   "refs": [
+    "ANT 33",
+    "ANT 79",
+    "INC 47:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "On the Incarnation",
+    "place": "47:1",
+    "words": "now, since Christ has begun to be preached everywhere, their madness also has ceased and there is none among them to divine any more.",
+    "source": "athanasius-incarnation",
+    "at": "INC 47:1"
+   }
+  },
+  {
+   "id": "providence",
+   "term": "Providence",
+   "also": [
+    "the Providence of God"
+   ],
+   "text": [
+    "God’s care for all he has made, by which he sees, sustains and guides it. The Lord said that not a sparrow falls to the ground without the Father. In The Life of St. Antony it is Providence that brings a friend to the tomb in time, and that gives each day of life."
+   ],
+   "refs": [
+    "MAT 10:29",
+    "ANT 8",
+    "ANT 19"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "19",
+    "words": "For our life is naturally uncertain, and Providence allots it to us daily.",
+    "source": "athanasius-antony",
+    "at": "ANT 19",
+    "voice": "St. Antony"
+   }
+  },
+  {
+   "id": "burial",
+   "term": "Burial",
+   "also": [
+    "buried",
+    "bury",
+    "the grave"
+   ],
+   "orthodox": true,
+   "text": [
+    "The laying of the body in the earth, to wait for the resurrection. Christ himself was laid in a tomb. The Orthodox Church buries the dead with prayer and psalms and treats the body with honour, because it is to rise. St. Antony asked to be buried in a place no one would know."
+   ],
+   "refs": [
+    "ANT 90",
+    "ANT 91"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "91",
+    "words": "For at the resurrection of the dead I shall receive it incorruptible from the Saviour.",
+    "source": "athanasius-antony",
+    "at": "ANT 91",
+    "voice": "St. Antony"
+   },
+   "check": "How the Orthodox Church buries the dead is known from the services and is not in the books this project holds."
   }
  ]
 }

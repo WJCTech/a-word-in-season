@@ -47,8 +47,8 @@
       "name": "Plain words",
       "by": "Written by AI",
       "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
-      "version": "2026-12-31.3",
-      "size": 86799
+      "version": "2026-12-31.4",
+      "size": 101117
     },
     {
       "id": "acts-helps",
@@ -69,6 +69,16 @@
       "about": "Helps for reading On the Incarnation at four levels. The whole work, its seven parts and 57 chapters. Written by AI, not by St. Athanasius; where a help rests on his words, or on another book, those words are shown with it.",
       "version": "2026-12-30.5",
       "size": 397522
+    },
+    {
+      "id": "antony-helps",
+      "file": "antony-helps.json",
+      "module": "helps",
+      "name": "Study helps for The Life of St. Antony",
+      "by": "Written by AI",
+      "about": "Helps for reading The Life of St. Antony at four levels. Written by AI, not by St. Athanasius; where a help rests on his words, or on another book, those words are shown with it.",
+      "version": "2026-12-31.2",
+      "size": 337682
     }
   ],
   "kind": "a-word-in-season modules"
