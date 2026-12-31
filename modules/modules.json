@@ -41,6 +41,16 @@
       "size": 75435
     },
     {
+      "id": "cyril-catechetical",
+      "file": "cyril-catechetical.json",
+      "module": "work",
+      "name": "Catechetical Lectures",
+      "by": "St. Cyril of Jerusalem",
+      "about": "What St. Cyril taught those preparing for baptism in fourth-century Jerusalem: eighteen lectures on repentance, faith and the Creed, and five on the Mysteries for the newly baptized. The prologue stands last, as 24, so that each lecture keeps its own number.",
+      "version": "2026-12-31.1",
+      "size": 592901
+    },
+    {
       "id": "matthew-helps",
       "file": "matthew-helps.json",
       "module": "helps",
@@ -77,7 +87,7 @@
       "name": "Study helps for the Acts of the Apostles",
       "by": "Written by AI",
       "about": "Helps for reading the Acts of the Apostles at four levels: an introduction and all twenty-eight chapters. Written by AI, not by the Fathers; where a help rests on a Father, his own words are shown with it.",
-      "version": "2026-12-31.3",
+      "version": "2026-12-31.4",
       "size": 499389
     },
     {

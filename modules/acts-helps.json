@@ -8,7 +8,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Helps for reading the Acts of the Apostles at four levels: an introduction and all twenty-eight chapters. Written by AI, not by the Fathers; where a help rests on a Father, his own words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
- "version": "2026-12-31.3",
+ "version": "2026-12-31.4",
  "levels": [
   {
    "n": 1,
@@ -3296,7 +3296,7 @@
     "who": "St. Cyril of Jerusalem",
     "work": "Catechetical Lectures",
     "place": "Lecture 17",
-    "words": "Of whom Stephen, rightly so named, the first fruits of the Martyrs",
+    "words": "Of whom Stephen, rightly so named, the first-fruits of the Martyrs",
     "source": "cyril",
     "at": "Catechetical Lecture 17"
    },
