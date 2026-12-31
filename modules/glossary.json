@@ -4,10 +4,10 @@
  "name": "Plain words",
  "by": "Written by AI",
  "label": "Written by AI.",
- "checked": "Checked by WJCTech.",
- "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
+ "checked": "",
+ "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it. The 23 newest entries are not yet checked by a person.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book.",
- "version": "2026-12-30.14",
+ "version": "2026-12-31.2",
  "works": {
   "chrysostom": {
    "cite": "St. John Chrysostom, Homilies on the Gospel of Saint Matthew (Nicene and Post-Nicene Fathers, first series, vol. 10, 1888)",
@@ -38,6 +38,24 @@
   "creed": {
    "cite": "The Creed, translated by Henry R. Percival, The Seven Ecumenical Councils (Nicene and Post-Nicene Fathers, second series, vol. 14, 1900)",
    "copy": "https://ccel.org/ccel/schaff/npnf214"
+  },
+  "cyril": {
+   "cite": "St. Cyril of Jerusalem, Catechetical Lectures, translated by E. H. Gifford (Nicene and Post-Nicene Fathers, second series, vol. 7, 1894)",
+   "copy": "https://ccel.org/ccel/schaff/npnf207"
+  },
+  "irenaeus": {
+   "cite": "St. Irenaeus of Lyons, Against Heresies (Ante-Nicene Fathers, vol. 1, 1885)",
+   "copy": "https://ccel.org/ccel/schaff/anf01"
+  },
+  "chrysostom-acts": {
+   "cite": "St. John Chrysostom, Homilies on the Acts of the Apostles (Nicene and Post-Nicene Fathers, first series, vol. 11, 1889)",
+   "copy": "https://ccel.org/ccel/schaff/npnf111",
+   "note": "These homilies come down to us in the notes of a listener, which St. John did not revise. Words in square brackets were added by the English translators."
+  },
+  "ramsay": {
+   "cite": "W. M. Ramsay, St. Paul the Traveller and the Roman Citizen (London, 1895)",
+   "copy": "https://ccel.org/ccel/ramsay/paul_roman",
+   "note": "W. M. Ramsay was a Scottish scholar who travelled in the lands of St. Paul, writing in 1895. His opinions are his own."
   }
  },
  "entries": [
@@ -1993,6 +2011,628 @@
     "source": "creed",
     "at": "Constantinople, 381"
    }
+  },
+  {
+   "id": "pentecost",
+   "term": "Pentecost",
+   "also": [
+    "Whitsun",
+    "Feast of Weeks",
+    "Trinity Sunday"
+   ],
+   "orthodox": true,
+   "text": [
+    "The fiftieth day after the Passover, when Israel gave thanks for the wheat harvest. On that day, fifty days after the Resurrection, the Holy Spirit came down upon the disciples (Acts 2:1-4). The Church keeps it as one of its greatest feasts, fifty days after Pascha."
+   ],
+   "refs": [
+    "LEV 23:15-16",
+    "ACT 2:1-4"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "Lecture 17",
+    "words": "there sounded as it were a heavenly trumpet",
+    "source": "cyril",
+    "at": "Catechetical Lecture 17"
+   }
+  },
+  {
+   "id": "holy-spirit",
+   "term": "Holy Ghost",
+   "also": [
+    "Holy Spirit",
+    "Spirit",
+    "Comforter",
+    "Paraclete"
+   ],
+   "text": [
+    "The Holy Spirit, one of the Holy Trinity, who is God with the Father and the Son. Ghost is the old English word for spirit. The Lord called him “the Comforter” (John 14:26). He spoke by the prophets, he came down at Pentecost, and he makes holy all that is made holy. In Acts he speaks, sends, forbids and fills, as a person does."
+   ],
+   "refs": [
+    "JHN 14:26"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "Lecture 16",
+    "words": "Beholdest thou the Spirit living, separating, calling, and with authority sending forth?",
+    "source": "cyril",
+    "at": "Catechetical Lecture 16"
+   }
+  },
+  {
+   "id": "tongues",
+   "term": "Tongues",
+   "also": [
+    "speaking in tongues",
+    "gift of tongues",
+    "other tongues"
+   ],
+   "text": [
+    "An old word for languages. At Pentecost the disciples spoke “with other tongues,” and people from many lands understood them (Acts 2:4-11). St. Paul speaks also of a gift of tongues in the Church at Corinth, which others could not understand unless someone interpreted (1 Corinthians 14:2-13)."
+   ],
+   "refs": [
+    "ACT 2:4-11",
+    "1CO 14:2-13"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "Lecture 17",
+    "words": "The Galilean Peter or Andrew spoke Persian or Median.",
+    "source": "cyril",
+    "at": "Catechetical Lecture 17"
+   }
+  },
+  {
+   "id": "deacon",
+   "term": "Deacon",
+   "also": [
+    "diaconate",
+    "the Seven",
+    "protodeacon"
+   ],
+   "orthodox": true,
+   "text": [
+    "One of the three orders of the clergy, with bishops and priests. The word means one who serves. Many early writers saw the first deacons in the seven men whom the apostles set over the daily care of the widows (Acts 6:1-6). The deacon serves at the altar, leads the people in the litanies, and cares for those in need."
+   ],
+   "refs": [
+    "ACT 6:1-6"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Irenaeus",
+    "work": "Against Heresies",
+    "place": "3.12",
+    "words": "Stephen, who was chosen the first deacon by the apostles",
+    "source": "irenaeus",
+    "at": "Against Heresies 3.12"
+   }
+  },
+  {
+   "id": "laying-on-of-hands",
+   "term": "Laying on of hands",
+   "also": [
+    "ordination",
+    "chrismation",
+    "imposition of hands"
+   ],
+   "orthodox": true,
+   "text": [
+    "An act of blessing older than the Church, by which a gift or a charge is given with prayer. In Acts it heals the sick, it gives the Holy Spirit to those who have been baptized (Acts 8:17), and it sets men apart for a work (Acts 6:6). The Church keeps it in ordination. The gift given after baptism is now given by anointing with holy chrism, which is called chrismation."
+   ],
+   "refs": [
+    "ACT 8:17",
+    "ACT 6:6"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "Lecture 16",
+    "words": "by laying on of hands Peter also gives the Spirit.",
+    "source": "cyril",
+    "at": "Catechetical Lecture 16"
+   },
+   "check": "That chrismation answers to the laying on of hands in Acts 8 is the common Orthodox teaching; the anchor carries only the first half of it."
+  },
+  {
+   "id": "martyr",
+   "term": "Martyr",
+   "also": [
+    "martyrdom",
+    "first martyr",
+    "protomartyr",
+    "witness"
+   ],
+   "orthodox": true,
+   "text": [
+    "The Greek word means a witness. The apostles were witnesses of the Resurrection (Acts 1:8), and the word came to mean one who gives that witness with his life. St. Stephen was the first after the Lord (Acts 7:59-60). The Church keeps the days on which the martyrs died as their feasts."
+   ],
+   "refs": [
+    "ACT 1:8",
+    "ACT 7:59-60"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Irenaeus",
+    "work": "Against Heresies",
+    "place": "3.12",
+    "words": "who, of all men, was the first to follow the footsteps of the martyrdom of the Lord",
+    "source": "irenaeus",
+    "at": "Against Heresies 3.12"
+   }
+  },
+  {
+   "id": "elders",
+   "term": "Elders",
+   "also": [
+    "elder",
+    "presbyter",
+    "presbytery",
+    "priest"
+   ],
+   "orthodox": true,
+   "text": [
+    "Older men who led a community. Israel had its elders, and so had every synagogue. In the Church the apostles ordained elders in each place (Acts 14:23). The Greek word is presbyter, from which the English word priest comes. In Acts the same men may be called elders and overseers (Acts 20:17-28)."
+   ],
+   "refs": [
+    "ACT 14:23",
+    "ACT 20:17-28"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Irenaeus",
+    "work": "Against Heresies",
+    "place": "3.14",
+    "words": "the bishops and presbyters who came from Ephesus and the other cities adjoining had assembled in Miletus",
+    "source": "irenaeus",
+    "at": "Against Heresies 3.14"
+   }
+  },
+  {
+   "id": "bishop",
+   "term": "Bishop",
+   "also": [
+    "overseer",
+    "bishoprick",
+    "episcopate"
+   ],
+   "orthodox": true,
+   "text": [
+    "The word means an overseer. The apostles gave the care of the churches to such men, and the Church holds that bishops have followed one another from the apostles until now. A bishop has the care of all the churches in his place, and ordains priests and deacons. The King James Bible has the word “bishoprick” of the office of an apostle (Acts 1:20)."
+   ],
+   "refs": [
+    "ACT 1:20"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Acts",
+    "place": "Homily 3",
+    "words": "The soul of a Bishop is for all the world like a vessel in a storm",
+    "source": "chrysostom-acts",
+    "at": "Homily 3"
+   }
+  },
+  {
+   "id": "gentiles",
+   "term": "Gentiles",
+   "also": [
+    "the nations",
+    "heathen",
+    "uncircumcision"
+   ],
+   "text": [
+    "All the peoples who are not Israel. The word means the nations. God promised Abraham that in him all the families of the earth would be blessed (Genesis 12:3). In Acts the Gentiles come into the Church without first becoming Jews, beginning with Cornelius (Acts 10:44-48)."
+   ],
+   "refs": [
+    "GEN 12:3",
+    "ACT 10:44-48"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Acts",
+    "place": "Homily 22",
+    "words": "Observe with whom the beginning of the Gentiles is made—with “a devout man,” and one proved to be worthy by his works.",
+    "source": "chrysostom-acts",
+    "at": "Homily 22"
+   }
+  },
+  {
+   "id": "circumcision",
+   "term": "Circumcision",
+   "also": [
+    "circumcised",
+    "they of the circumcision",
+    "uncircumcised"
+   ],
+   "text": [
+    "The sign of the covenant that God made with Abraham, given to every son of Israel on the eighth day (Genesis 17:10-12). “They that were of the circumcision” means the Jews. The council in Jerusalem decided that Gentiles who believed need not be circumcised (Acts 15:28-29). In its place the Church has baptism (Colossians 2:11-12)."
+   ],
+   "refs": [
+    "ACT 11:2",
+    "COL 2:11-12",
+    "GEN 17:10-12",
+    "ACT 15:28-29"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "grecians",
+   "term": "Grecians",
+   "also": [
+    "Hellenists",
+    "Greek-speaking Jews"
+   ],
+   "text": [
+    "In Acts, Jews who spoke Greek, most of whom had lived outside the land of Israel. They read the Scriptures in Greek. The Hebrews in the same verse are Jews who spoke the language of the land (Acts 6:1). St. Stephen and St. Philip served them."
+   ],
+   "refs": [
+    "ACT 6:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Acts",
+    "place": "Homily 14",
+    "words": "But by “Hellenists” I suppose he means those who spoke Greek",
+    "source": "chrysostom-acts",
+    "at": "Homily 14"
+   }
+  },
+  {
+   "id": "christian",
+   "term": "Christian",
+   "also": [
+    "Christians",
+    "name of Christian"
+   ],
+   "text": [
+    "One who belongs to Christ. The disciples were first called so at Antioch (Acts 11:26). Before that they called themselves brethren, disciples, believers, and people of the way. The name appears only twice more in Scripture (Acts 26:28; 1 Peter 4:16)."
+   ],
+   "refs": [
+    "ACT 11:26",
+    "ACT 26:28",
+    "1PE 4:16"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "Lecture 17",
+    "words": "the Holy Ghost, methinks, bestowing on the believers that new Name",
+    "source": "cyril",
+    "at": "Catechetical Lecture 17"
+   }
+  },
+  {
+   "id": "simony",
+   "term": "Simony",
+   "also": [
+    "Simon Magus",
+    "Simon the sorcerer",
+    "buying of offices"
+   ],
+   "text": [
+    "The sin of buying or selling holy things, such as ordination. It is named after Simon, who offered the apostles money for the power to give the Holy Spirit (Acts 8:18-20). The canons of the Church forbid it."
+   ],
+   "refs": [
+    "ACT 8:18-20"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "Lecture 16",
+    "words": "that he might sell to others that which could not be sold, and which he did not himself possess.",
+    "source": "cyril",
+    "at": "Catechetical Lecture 16"
+   }
+  },
+  {
+   "id": "samaritans",
+   "term": "Samaritans",
+   "also": [
+    "Samaria",
+    "Samaritan"
+   ],
+   "text": [
+    "The people of the country between Judaea and Galilee. Josephus gives the account of them that the Jews held, that they had come from abroad:",
+    {
+     "quote": {
+      "who": "Josephus",
+      "work": "Antiquities of the Jews",
+      "place": "9.14.3",
+      "words": "the Cutheans, who removed into Samaria",
+      "source": "josephus",
+      "at": "Antiquities 9.14.3"
+     }
+    },
+    "They kept the books of Moses and worshipped on Mount Gerizim, not at Jerusalem, and the Jews had no dealings with them (John 4:9). The Lord spoke with a woman of Samaria, and praised a Samaritan in a parable (Luke 10:33). Philip preached Christ to them (Acts 8:5)."
+   ],
+   "refs": [
+    "JHN 4:9",
+    "LUK 10:33",
+    "ACT 8:5"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "hours-of-prayer",
+   "term": "Hours of prayer",
+   "also": [
+    "ninth hour",
+    "third hour",
+    "sixth hour",
+    "the Hours"
+   ],
+   "orthodox": true,
+   "text": [
+    "Set times of prayer in the day. The day was counted from sunrise, so the third hour is about nine in the morning, the sixth is noon, and the ninth is about three in the afternoon. The apostles kept them (Acts 3:1; Acts 10:9). The Orthodox Church still has short services for the First, Third, Sixth and Ninth Hours."
+   ],
+   "refs": [
+    "ACT 2:15",
+    "PSA 55:17",
+    "ACT 3:1",
+    "ACT 10:9"
+   ],
+   "anchored": false,
+   "check": "The services of the Hours are known from common use and are not in the books this project holds."
+  },
+  {
+   "id": "name-of-jesus",
+   "term": "The name of Jesus",
+   "also": [
+    "in the name of Jesus",
+    "the Name"
+   ],
+   "text": [
+    "To act in someone’s name is to act by that person’s authority and power. The apostles heal “in the name of Jesus Christ of Nazareth” (Acts 3:6) and baptize in his name (Acts 2:38). It is not a charm. When men who did not know him tried to use it, it failed them (Acts 19:13-16). The name itself means that the Lord saves (Matthew 1:21)."
+   ],
+   "refs": [
+    "ACT 3:6",
+    "ACT 2:38",
+    "ACT 19:13-16",
+    "MAT 1:21"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Jerome",
+    "work": "Catena Aurea",
+    "place": "on Matthew 10:1-4",
+    "via": "catena",
+    "words": "Whatever He does He does with the power of a master, whatever they do it is with confession of their own weakness",
+    "source": "catena-matthew",
+    "at": "MAT 10:1-4",
+    "name": "Jerome"
+   }
+  },
+  {
+   "id": "roman-citizen",
+   "term": "Roman citizen",
+   "also": [
+    "Roman",
+    "citizenship",
+    "appeal to Caesar",
+    "uncondemned"
+   ],
+   "text": [
+    "One who had the full rights of Rome, by birth, by gift or by purchase. A citizen might not be bound or beaten without a trial, and could appeal to Caesar. St. Paul was born a citizen (Acts 22:25-28), and used the right (Acts 16:37; Acts 25:11)."
+   ],
+   "refs": [
+    "ACT 22:25-28",
+    "ACT 16:37",
+    "ACT 25:11"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Acts",
+    "place": "Homily 48",
+    "words": "They held this as a great privilege, at that time",
+    "source": "chrysostom-acts",
+    "at": "Homily 48"
+   }
+  },
+  {
+   "id": "deputy",
+   "term": "Deputy",
+   "also": [
+    "proconsul",
+    "Gallio",
+    "Sergius Paulus"
+   ],
+   "text": [
+    "In the King James Bible, the Roman governor called a proconsul, who ruled a province in the name of the senate. Acts names two, Sergius Paulus in Cyprus (Acts 13:7) and Gallio in Achaia (Acts 18:12). W. M. Ramsay says of the first:",
+    {
+     "quote": {
+      "who": "W. M. Ramsay",
+      "work": "St. Paul the Traveller and the Roman Citizen",
+      "place": "chapter IV",
+      "words": "We notice, first, the accuracy of the title proconsul, applied to the governor of Cyprus.",
+      "source": "ramsay",
+      "at": "Chapter IV. The Misssionary Journey of Barnabas and Saul."
+     }
+    }
+   ],
+   "refs": [
+    "ACT 13:7",
+    "ACT 18:12"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "epicureans",
+   "term": "Epicureans",
+   "also": [
+    "Epicurus",
+    "Epicurean"
+   ],
+   "text": [
+    "Followers of the Greek teacher Epicurus. They held that the world came about by chance, that the gods take no care of it, and that the best life is one of quiet and freedom from pain. St. Paul met some of them in Athens (Acts 17:18)."
+   ],
+   "refs": [
+    "ACT 17:18"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Acts",
+    "place": "Homily 38",
+    "words": "the Epicureans affirm all to be fortuitously formed",
+    "source": "chrysostom-acts",
+    "at": "Homily 38"
+   }
+  },
+  {
+   "id": "stoics",
+   "term": "Stoics",
+   "also": [
+    "Stoic",
+    "Zeno"
+   ],
+   "text": [
+    "A school of Greek philosophers. They held that one divine reason runs through all things, and that a wise man lives by it and is not shaken by what happens to him. St. Paul met some of them in Athens (Acts 17:18), and quoted a poet whom they valued (Acts 17:28)."
+   ],
+   "refs": [
+    "ACT 17:18",
+    "ACT 17:28"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Acts",
+    "place": "Homily 38",
+    "words": "the Stoics held it to be body and fire",
+    "source": "chrysostom-acts",
+    "at": "Homily 38"
+   },
+   "check": "What the Stoics and the Epicureans taught is given shortly from common knowledge; the anchors carry one point of each."
+  },
+  {
+   "id": "nazarite",
+   "term": "Nazarite vow",
+   "also": [
+    "Nazarite",
+    "Nazirite",
+    "shaved his head",
+    "vow"
+   ],
+   "text": [
+    "A vow by which a man or woman of Israel was set apart to God for a time, taking no wine and leaving the hair uncut (Numbers 6:2-5). At the end the hair was cut and offered with a sacrifice. St. Paul had a vow at Cenchrea (Acts 18:18), and helped four men to finish theirs (Acts 21:23-26). It has nothing to do with the town of Nazareth. Josephus speaks of them so:",
+    {
+     "quote": {
+      "who": "Josephus",
+      "work": "Antiquities of the Jews",
+      "place": "4.4.4",
+      "words": "those that are called Nazarites, that suffer their hair to grow long, and use no wine",
+      "source": "josephus",
+      "at": "Antiquities 4.4.4"
+     }
+    }
+   ],
+   "refs": [
+    "NUM 6:2-5",
+    "ACT 18:18",
+    "ACT 21:23-26"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "council",
+   "term": "Council of the Church",
+   "also": [
+    "synod",
+    "Apostolic Council",
+    "Council of Jerusalem",
+    "ecumenical council"
+   ],
+   "orthodox": true,
+   "text": [
+    "A gathering of the leaders of the Church to settle a question together, in prayer. The first was held in Jerusalem, with the apostles and elders, about the Gentiles (Acts 15:6-29). They wrote, “it seemed good to the Holy Ghost, and to us.” The Church has met in councils ever since. It is not the same as the council of the Jews, which is called the Sanhedrin."
+   ],
+   "refs": [
+    "ACT 15:6-29"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Irenaeus",
+    "work": "Against Heresies",
+    "place": "3.12",
+    "words": "when these things had been said, and all had given their consent, they wrote to them after this manner",
+    "source": "irenaeus",
+    "at": "Against Heresies 3.12"
+   }
+  },
+  {
+   "id": "first-day",
+   "term": "First day of the week",
+   "also": [
+    "Lord’s Day",
+    "Sunday",
+    "the eighth day"
+   ],
+   "orthodox": true,
+   "text": [
+    "Sunday, the day on which the Lord rose. The disciples came together on it “to break bread” (Acts 20:7), and it is called “the Lord’s day” (Revelation 1:10). Every Sunday is a small Pascha, and the Divine Liturgy is served on it."
+   ],
+   "refs": [
+    "MRK 16:9",
+    "1CO 16:2",
+    "ACT 20:7",
+    "REV 1:10"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Acts",
+    "place": "Homily 43",
+    "words": "It was also, it says, the Lord’s day.",
+    "source": "chrysostom-acts",
+    "at": "Homily 43"
+   },
+   "check": "That every Sunday is kept as a small Pascha is known from the services and is not in the books this project holds."
   }
- ]
+ ],
+ "waiting": {
+  "ids": [
+   "pentecost",
+   "holy-spirit",
+   "tongues",
+   "deacon",
+   "laying-on-of-hands",
+   "martyr",
+   "elders",
+   "bishop",
+   "gentiles",
+   "circumcision",
+   "grecians",
+   "christian",
+   "simony",
+   "samaritans",
+   "hours-of-prayer",
+   "name-of-jesus",
+   "roman-citizen",
+   "deputy",
+   "epicureans",
+   "stoics",
+   "nazarite",
+   "council",
+   "first-day"
+  ],
+  "works": [
+   "cyril",
+   "irenaeus",
+   "chrysostom-acts",
+   "ramsay"
+  ],
+  "version": "2026-12-30.14",
+  "checked": "Checked by WJCTech."
+ }
 }
