@@ -7,7 +7,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book.",
- "version": "2026-12-31.4",
+ "version": "2026-12-31.6",
  "works": {
   "chrysostom": {
    "cite": "St. John Chrysostom, Homilies on the Gospel of Saint Matthew (Nicene and Post-Nicene Fathers, first series, vol. 10, 1888)",
@@ -60,6 +60,13 @@
   "athanasius-antony": {
    "cite": "St. Athanasius, Life of Antony, translated by H. Ellershaw (Nicene and Post-Nicene Fathers, second series, vol. 4, 1892)",
    "copy": "https://ccel.org/ccel/schaff/npnf204"
+  },
+  "sayings-desert-fathers": {
+   "cite": "The Paradise or Garden of the Holy Fathers, translated from the Syriac by E. A. Wallis Budge, vol. 2 (London, 1907)"
+  },
+  "cassian-monks": {
+   "cite": "St. John Cassian, Institutes and Conferences, translated by Edgar C. S. Gibson (Nicene and Post-Nicene Fathers, second series, vol. 11, 1894)",
+   "copy": "https://ccel.org/ccel/schaff/npnf211"
   }
  },
  "entries": [
@@ -3049,6 +3056,179 @@
     "voice": "St. Antony"
    },
    "check": "How the Orthodox Church buries the dead is known from the services and is not in the books this project holds."
+  },
+  {
+   "id": "abba",
+   "term": "Abba",
+   "also": [
+    "abbâ",
+    "amma"
+   ],
+   "text": [
+    "Father. Among the first monks it was the title of an elder, a monk to whom others came for counsel: Abba Poemen, Abba Arsenius. The Sayings of the Desert Fathers gives the title Mother to women among the elders, as to Mother Sarah."
+   ],
+   "refs": [
+    "SAY 1:1",
+    "SAY 8:268"
+   ],
+   "anchored": false,
+   "check": "That abba means father is common knowledge and is not from a book quoted here."
+  },
+  {
+   "id": "a-word",
+   "term": "A word",
+   "also": [
+    "speak a word",
+    "tell me a word"
+   ],
+   "text": [
+    "What a younger monk asked of an elder: a few words to live by, given to him and fitted to him. The Sayings of the Desert Fathers is a book of such words. Because each was given to one person, the next person may be told something different."
+   ],
+   "refs": [
+    "SAY 11:560",
+    "SAY 15:21"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "The Paradise of the Fathers",
+    "work": "The Sayings of the Desert Fathers",
+    "place": "11:560",
+    "words": "Do an act of grace, father, and tell me a word",
+    "source": "sayings-desert-fathers",
+    "at": "SAY 11:560",
+    "voice": ""
+   },
+   "check": "The words shown are a brother’s, asking an old man."
+  },
+  {
+   "id": "old-man",
+   "term": "Old man",
+   "also": [
+    "old men",
+    "the old man"
+   ],
+   "text": [
+    "In The Sayings of the Desert Fathers, the usual name for an elder: an experienced monk whom others ask for counsel. Often the book does not give his name. St. John Cassian heard in Egypt that it is the life and not the years that make an elder."
+   ],
+   "refs": [
+    "SAY 1:3",
+    "SAY 15:17"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Cassian",
+    "work": "Conferences",
+    "place": "2.13",
+    "words": "the true riches of old men are not to be measured by grey hairs but by their diligence in youth",
+    "source": "cassian-monks",
+    "at": "Conferences 2.13",
+    "voice": "Abbot Moses"
+   }
+  },
+  {
+   "id": "scete",
+   "term": "Scete",
+   "also": [
+    "Scetis"
+   ],
+   "text": [
+    "A desert settlement of monks in Egypt, named in The Sayings of the Desert Fathers more often than any other place. The Cells was another. Abba Sisoes left Scete when it grew crowded."
+   ],
+   "refs": [
+    "SAY 1:10",
+    "SAY 1:11",
+    "SAY 1:25"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "The Paradise of the Fathers",
+    "work": "The Sayings of the Desert Fathers",
+    "place": "1:11",
+    "words": "When Scete began to be filled [with monks] I heard that Abbâ Antonius had fallen asleep, and I came to the mountain here, and found that this place was quiet",
+    "source": "sayings-desert-fathers",
+    "at": "SAY 1:11",
+    "voice": "Abba Sisoes"
+   },
+   "check": "Where Scete lay, and what is there now, is not told in the books quoted here."
+  },
+  {
+   "id": "thoughts",
+   "term": "Thoughts",
+   "also": [
+    "thought",
+    "evil thoughts"
+   ],
+   "text": [
+    "In The Sayings of the Desert Fathers, what comes into the mind unasked and pulls at a person: to leave, to judge, to give up, to desire. The elders do not count the coming of a thought as a sin. They ask what is done with it, and they advise telling an elder."
+   ],
+   "refs": [
+    "SAY 1:38",
+    "SAY 11:570",
+    "SAY 11:593"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "The Paradise of the Fathers",
+    "work": "The Sayings of the Desert Fathers",
+    "place": "11:593",
+    "words": "for we are not the roots of the thoughts, but are those who strive against them.",
+    "source": "sayings-desert-fathers",
+    "at": "SAY 11:593",
+    "voice": "An old man"
+   }
+  },
+  {
+   "id": "passions",
+   "term": "Passions",
+   "also": [
+    "passion",
+    "the passions"
+   ],
+   "text": [
+    "The disordered pulls of the soul and body: anger, greed, lust, pride and the like. The word does not mean strong feeling as such, and it is not used here of the Passion of Christ. The monks fasted and kept watch to weaken the passions, and not because food or sleep is evil."
+   ],
+   "refs": [
+    "SAY 15:6",
+    "SAY 11:576"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "The Paradise of the Fathers",
+    "work": "The Sayings of the Desert Fathers",
+    "place": "15:6",
+    "words": "we abstain from certain things not because the things themselves are bad, but because the passions are mighty",
+    "source": "sayings-desert-fathers",
+    "at": "SAY 15:6",
+    "voice": "An old man"
+   },
+   "check": "The list of passions given is the common one and is not from a book quoted here."
+  },
+  {
+   "id": "silent-contemplation",
+   "term": "Silent contemplation",
+   "also": [
+    "contemplation in silence",
+    "life of silent contemplation",
+    "spiritual repose"
+   ],
+   "text": [
+    "The name this translation gives to the quiet life of a monk alone in his cell: few words, few visitors, and the mind kept on God. The elders prize it very highly. One of them also says that it is not the one work for everyone: Abraham welcomed strangers, Elijah loved silence, David was humble, and God was with each."
+   ],
+   "refs": [
+    "SAY 1:2",
+    "SAY 15:21",
+    "SAY 23:660"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "The Paradise of the Fathers",
+    "work": "The Sayings of the Desert Fathers",
+    "place": "15:21",
+    "words": "Elijah was a lover of a life of silent contemplation, and God was with him",
+    "source": "sayings-desert-fathers",
+    "at": "SAY 15:21",
+    "voice": "Abba Nastîr"
+   }
   }
  ]
 }

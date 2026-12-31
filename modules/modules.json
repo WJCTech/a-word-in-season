@@ -77,8 +77,8 @@
       "name": "Plain words",
       "by": "Written by AI",
       "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
-      "version": "2026-12-31.4",
-      "size": 101117
+      "version": "2026-12-31.6",
+      "size": 107083
     },
     {
       "id": "acts-helps",
@@ -109,6 +109,16 @@
       "about": "Helps for reading The Life of St. Antony at four levels. Written by AI, not by St. Athanasius; where a help rests on his words, or on another book, those words are shown with it.",
       "version": "2026-12-31.3",
       "size": 340304
+    },
+    {
+      "id": "sayings-helps",
+      "file": "sayings-helps.json",
+      "module": "helps",
+      "name": "Study helps for The Sayings of the Desert Fathers",
+      "by": "Written by AI",
+      "about": "Helps for reading The Sayings of the Desert Fathers at four levels. Written by AI, not by the Fathers; where a help rests on their words, or on another book, those words are shown with it.",
+      "version": "2026-12-31.4",
+      "size": 418951
     }
   ],
   "kind": "a-word-in-season modules"
