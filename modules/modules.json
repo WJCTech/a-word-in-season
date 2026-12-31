@@ -36,9 +36,19 @@
       "module": "dictionary",
       "name": "Plain words",
       "by": "Written by AI",
-      "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
-      "version": "2026-12-30.10",
-      "size": 61203
+      "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it. The 6 newest entries are not yet checked by a person.",
+      "version": "2026-12-30.13",
+      "size": 67486
+    },
+    {
+      "id": "incarnation-helps",
+      "file": "incarnation-helps.json",
+      "module": "helps",
+      "name": "Study helps for On the Incarnation",
+      "by": "Written by AI",
+      "about": "Helps for reading On the Incarnation at four levels. The whole work, its seven parts and 57 chapters. Written by AI, not by St. Athanasius; where a help rests on his words, or on another book, those words are shown with it. Not yet checked by a person.",
+      "version": "2026-12-30.4",
+      "size": 397532
     }
   ],
   "kind": "a-word-in-season modules"
