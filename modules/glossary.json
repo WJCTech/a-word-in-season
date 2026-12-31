@@ -7,7 +7,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book.",
- "version": "2026-12-31.6",
+ "version": "2026-12-31.8",
  "works": {
   "chrysostom": {
    "cite": "St. John Chrysostom, Homilies on the Gospel of Saint Matthew (Nicene and Post-Nicene Fathers, first series, vol. 10, 1888)",
@@ -67,6 +67,10 @@
   "cassian-monks": {
    "cite": "St. John Cassian, Institutes and Conferences, translated by Edgar C. S. Gibson (Nicene and Post-Nicene Fathers, second series, vol. 11, 1894)",
    "copy": "https://ccel.org/ccel/schaff/npnf211"
+  },
+  "chrysostom-olympias": {
+   "cite": "St. John Chrysostom, Letters to Olympias, translated by W. R. W. Stephens (Nicene and Post-Nicene Fathers, first series, vol. 9, New York, 1889)",
+   "copy": "https://ccel.org/ccel/schaff/npnf109"
   }
  },
  "entries": [
@@ -3229,6 +3233,154 @@
     "at": "SAY 15:21",
     "voice": "Abba Nastîr"
    }
+  },
+  {
+   "id": "deaconess",
+   "term": "Deaconess",
+   "also": [
+    "deaconesses"
+   ],
+   "text": [
+    "A woman set apart for service in the Church in the early centuries. St. John Chrysostom greets Olympias by this title at the head of his first letter to her. What the work of a deaconess was is not told in the books quoted in this app."
+   ],
+   "refs": [
+    "OLY 1:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "1:1",
+    "words": "The most reverend and divinely favored deaconess Olympias, I John, Bishop, send greeting in the Lord.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 1:1"
+   },
+   "check": "That deaconesses belonged to the early centuries of the Church is common knowledge and is not from a book quoted here."
+  },
+  {
+   "id": "despondency",
+   "term": "Despondency",
+   "also": [
+    "dejection",
+    "despondent"
+   ],
+   "text": [
+    "In the Letters to Olympias, the translator’s word, with dejection, for the heavy sorrow that had settled on her: grief that has lost heart and feeds on itself. St. John Chrysostom treats it as a wound to be healed. He joins it with illness of the body, and sends her to physicians."
+   ],
+   "refs": [
+    "OLY 1:1",
+    "OLY 2:1",
+    "OLY 4:4"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "1:1",
+    "words": "Come now let me relieve the wound of thy despondency",
+    "source": "chrysostom-olympias",
+    "at": "OLY 1:1"
+   },
+   "check": "This is how the word is used in these letters. It is not a medical word, and the entry does not say what illness Olympias had."
+  },
+  {
+   "id": "philosophy",
+   "term": "Philosophy",
+   "also": [],
+   "text": [
+    "In the Letters to Olympias, not the study of the philosophers but a trained way of life: wisdom lived and practised. St. John Chrysostom counts the law, the prophets and grace as kinds of it, which Job had to do without."
+   ],
+   "refs": [
+    "OLY 2:3",
+    "OLY 3:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "2:3",
+    "words": "the law was not given, the prophets had not appeared, grace had not been shed forth as it was afterwards, nor had he the advantage of any other kind of philosophy.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 2:3"
+   },
+   "check": "That the Fathers used the word of the Christian life is the translator’s explanation, in his note on letter 3."
+  },
+  {
+   "id": "offended",
+   "term": "Offended",
+   "also": [
+    "to be offended",
+    "stumble",
+    "stumbling-block"
+   ],
+   "text": [
+    "In older English Bibles, and in the Letters to Olympias, not made angry but made to stumble: to lose heart or faith because of something one sees. St. John Chrysostom asks how many were offended when they saw the Lord bound and mocked."
+   ],
+   "refs": [
+    "OLY 1:4",
+    "OLY 1:5"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "1:5",
+    "words": "they who once stumbled were afterwards set upright",
+    "source": "chrysostom-olympias",
+    "at": "OLY 1:5"
+   },
+   "check": "That the word had this meaning in older English is common knowledge and is not from a book quoted here."
+  },
+  {
+   "id": "three-children",
+   "term": "The three children",
+   "also": [
+    "the three youths",
+    "Shadrach, Meshach and Abed-nego",
+    "Ananias, Azarias and Misael"
+   ],
+   "text": [
+    "The three young men of Judah, captives in Babylon, who would not worship the king’s golden image and were thrown into a burning furnace, where the fire did not hurt them. The story is in the third chapter of Daniel. Their song in the fire is printed in the Apocrypha of the King James Bible."
+   ],
+   "refs": [
+    "DAN 3:16-18",
+    "DAN 3:24-25",
+    "S3Y 1:26-28",
+    "OLY 1:2"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "1:2",
+    "words": "For the fire was bound, and the bondmen were released",
+    "source": "chrysostom-olympias",
+    "at": "OLY 1:2"
+   }
+  },
+  {
+   "id": "in-communion",
+   "term": "In communion",
+   "also": [
+    "communion with",
+    "hold communion"
+   ],
+   "text": [
+    "To be in communion with a bishop is to belong to the one Church with him, and to share the holy Gifts with him. To refuse it is to say that something is gravely wrong. In the Letters to Olympias it is said of clergy at Cæsarea that they were in communion with St. John Chrysostom, though he was in exile, and not with his adversaries."
+   ],
+   "refs": [
+    "OLY 4:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "4:1",
+    "words": "who declare that they were in communion with me and had no communication or intercourse or partnership with my adversaries.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 4:1"
+   },
+   "check": "The first two sentences are common knowledge and are not from a book quoted here. The last rests on letter 4, paragraph 1."
   }
  ]
 }

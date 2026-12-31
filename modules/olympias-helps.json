@@ -1,0 +1,5210 @@
+{
+ "module": "helps",
+ "id": "olympias-helps",
+ "name": "Study helps for Letters to Olympias",
+ "for": "OLY",
+ "unit": "paragraph",
+ "needs": {
+  "id": "chrysostom-olympias",
+  "name": "Letters to Olympias"
+ },
+ "by": "Written by AI",
+ "label": "Written by AI.",
+ "checked": "Checked by WJCTech.",
+ "about": "Helps for reading St. John Chrysostom’s Letters to Olympias at four levels. Written by AI, not by the Fathers; where a help rests on his words, or on another book, those words are shown with it.",
+ "source": "Written by AI (Claude) for this app, 2026-12-31. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
+ "version": "2026-12-31.2",
+ "levels": [
+  {
+   "n": 1,
+   "name": "Casual",
+   "about": "A short reflection and one question."
+  },
+  {
+   "n": 2,
+   "name": "Reader",
+   "about": "The outline, the people, the order of events, and questions for study."
+  },
+  {
+   "n": 3,
+   "name": "Student",
+   "about": "Themes, the prophets and the Septuagint, a Father on the passage, harder questions."
+  },
+  {
+   "n": 4,
+   "name": "Explorer",
+   "about": "History and places, each with its source, and what to search for."
+  }
+ ],
+ "works": {
+  "chrysostom-olympias": {
+   "cite": "St. John Chrysostom, Letters to Olympias, translated by W. R. W. Stephens (Nicene and Post-Nicene Fathers, first series, vol. 9 (New York, 1889))",
+   "copy": "https://ccel.org/ccel/schaff/npnf109"
+  },
+  "stephens": {
+   "cite": "W. R. W. Stephens, introductions and notes to the Letters to Olympias and to the treatise sent with them (Nicene and Post-Nicene Fathers, first series, vol. 9 (New York, 1889))",
+   "copy": "https://ccel.org/ccel/schaff/npnf109",
+   "note": "W. R. W. Stephens was an Anglican clergyman and scholar, writing in 1889."
+  },
+  "no-one-can-harm": {
+   "cite": "St. John Chrysostom, A Treatise to Prove that No One Can Harm the Man Who Does Not Injure Himself, translated by W. R. W. Stephens (Nicene and Post-Nicene Fathers, first series, vol. 9 (New York, 1889))",
+   "copy": "https://ccel.org/ccel/schaff/npnf109"
+  },
+  "sozomen": {
+   "cite": "Sozomen, Ecclesiastical History, revised by Chester D. Hartranft (Nicene and Post-Nicene Fathers, second series, vol. 2 (New York, 1890))",
+   "copy": "https://ccel.org/ccel/schaff/npnf202"
+  },
+  "socrates-exile": {
+   "cite": "Socrates, Church History, revised by A. C. Zenos (Nicene and Post-Nicene Fathers, second series, vol. 2 (New York, 1890))",
+   "copy": "https://ccel.org/ccel/schaff/npnf202"
+  },
+  "palladius-olympias": {
+   "cite": "Palladius, in The Paradise or Garden of the Holy Fathers, translated from the Syriac by E. A. Wallis Budge, vol. 1 (London, 1907)"
+  },
+  "cassian-monks": {
+   "cite": "St. John Cassian, Institutes and Conferences, translated by Edgar C. S. Gibson (Nicene and Post-Nicene Fathers, second series, vol. 11, 1894)",
+   "copy": "https://ccel.org/ccel/schaff/npnf211"
+  },
+  "chrysostom": {
+   "cite": "St. John Chrysostom, Homilies on the Gospel of Saint Matthew (Nicene and Post-Nicene Fathers, first series, vol. 10, 1888)",
+   "copy": "https://ccel.org/ccel/schaff/npnf110"
+  },
+  "kjv": {
+   "cite": "King James Bible, as in this app"
+  }
+ },
+ "helps": [
+  {
+   "id": "OLY.0.L1.intro",
+   "at": "OLY",
+   "level": 1,
+   "kind": "intro",
+   "title": "What these letters are, and how to read them",
+   "text": [
+    "These are five letters from one friend to another. St. John Chrysostom had been bishop in Constantinople. Now he was in exile, far away in Armenia, often ill and sometimes in danger. Olympias was a deaconess. She was ill too, and weighed down with sorrow. He writes to lift her out of it.",
+    "He thinks of his letters as medicine, and that is the way to read them: a little at a time, slowly, and more than once.",
+    "These letters were written to comfort. If you are ill, or have been low for a long time, talk to your priest, and see a doctor, as St. John told Olympias to do. The letters do not take the place of either."
+   ],
+   "refs": [
+    "OLY 1:1",
+    "OLY 2:1",
+    "OLY 4:3",
+    "OLY 4:4"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "1:1",
+    "words": "Come now let me relieve the wound of thy despondency, and disperse the thoughts which gather this cloud of care around thee.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 1:1",
+    "own": true
+   },
+   "terms": [
+    "deaconess",
+    "despondency"
+   ]
+  },
+  {
+   "id": "OLY.0.L1.overheard",
+   "at": "OLY",
+   "level": 1,
+   "kind": "reflection",
+   "title": "A letter written to someone else",
+   "text": [
+    "These letters were not written to us. They were written to one woman, by a bishop who had often taught her face to face, in answer to letters of hers that we do not have. Some of what is in them is tender and some is sharp, as it is between people who trust each other.",
+    "When he is sharp with her, he is not being sharp with you. Take what comforts, and let the rest be what it is: one friend’s word to another."
+   ],
+   "refs": [
+    "OLY 1:5",
+    "OLY 2:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "1:5",
+    "words": "For letters are a remedy of the proper kind to produce great cheerfulness in thee",
+    "source": "chrysostom-olympias",
+    "at": "OLY 1:5",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.0.L1.question",
+   "at": "OLY",
+   "level": 1,
+   "kind": "question",
+   "title": "One question",
+   "text": [
+    "He set Olympias a task: to count up the good things beside the painful ones. If you tried it today, what would go on the first list?"
+   ],
+   "refs": [
+    "OLY 1:5"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "1:5",
+    "words": "If then even now you will reckon up the good things with the painful, you will see that many events have occurred which if not positive signs and wonders do yet resemble signs, and are unspeakable proofs of the great providence and succour of God.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 1:5",
+    "own": true
+   },
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 1, he gives Olympias the task of reckoning up the good things beside the painful ones. What did the Fathers teach about giving thanks in hard times?"
+   ]
+  },
+  {
+   "id": "OLY.0.L2.letters",
+   "at": "OLY",
+   "level": 2,
+   "kind": "outline",
+   "title": "The five letters",
+   "text": [
+    "A line for each. The order is the book’s; it is not the order in which they were written (see level 4)."
+   ],
+   "items": [
+    {
+     "at": "OLY 1",
+     "text": "The storm over the Church, and who the pilot is. He sets before her the three children in the furnace and the Lord’s own sufferings, and gives her a task: to count up the good things."
+    },
+    {
+     "at": "OLY 2",
+     "text": "Written in winter. She is ill and has lost heart. He begs her to see physicians, speaks of Job, of Lazarus and of Timothy, and sends her a treatise he has written."
+    },
+    {
+     "at": "OLY 3",
+     "text": "He has been ill for two months and is better with the spring. She has been very ill and has recovered. The rest is his joy at her courage."
+    },
+    {
+     "at": "OLY 4",
+     "text": "She blames herself that she could not have him moved from Cucusus. He tells her, in confidence, what he suffered on the road at Cæsarea, answers her own words, and ends with errands for the Church."
+    },
+    {
+     "at": "OLY 5",
+     "text": "The shortest. Affliction does for a brave soul what fire does for gold. He rejoices in her, and gives news of his health."
+    }
+   ],
+   "refs": [],
+   "anchored": false
+  },
+  {
+   "id": "OLY.0.L2.people",
+   "at": "OLY",
+   "level": 2,
+   "kind": "people",
+   "title": "The people",
+   "text": [
+    "Each is given as the letters give them. Who they were beyond that is said only where a book quoted in these helps says it."
+   ],
+   "items": [
+    {
+     "at": "OLY 1:1",
+     "name": "Olympias",
+     "text": "He greets her as “The most reverend and divinely favored deaconess Olympias”. Level 4 gathers what older writers tell of her."
+    },
+    {
+     "at": "OLY 2:1",
+     "name": "Syncletion and Theophilus",
+     "text": "Syncletion had sent him a remedy, and he hopes the Count Theophilus will send more. The letters say no more of either."
+    },
+    {
+     "at": "OLY 4:1",
+     "name": "Patricius",
+     "text": "He carried her letters to St. John and will carry the answer back."
+    },
+    {
+     "at": "OLY 4:1",
+     "name": "Dioscorus",
+     "text": "He looks after St. John at Cucusus, and has found him a house fit for the winter."
+    },
+    {
+     "at": "OLY 4:2",
+     "name": "The Isaurians",
+     "text": "Raiders. In letter 4 they overrun the country round Cæsarea, and the fear of them is in letters 2 and 5 as well."
+    },
+    {
+     "at": "OLY 4:1",
+     "name": "Pharetrius",
+     "text": "The man from whom, as St. John supposed, the trouble at Cæsarea came. He is careful to call it only a suspicion."
+    },
+    {
+     "at": "OLY 4:2",
+     "name": "Seleucia",
+     "text": "She took him in at her house outside Cæsarea when he was driven from the city, sick."
+    },
+    {
+     "at": "OLY 4:5",
+     "name": "Maruthas",
+     "text": "The letter calls him Maruthas the Bishop. Olympias is asked to keep on good terms with him, for the sake of the Church in Persia."
+    }
+   ],
+   "refs": [
+    "OLY 4:3",
+    "OLY 4:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.0.L2.places",
+   "at": "OLY",
+   "level": 2,
+   "kind": "people",
+   "title": "His road, by the places the letters name",
+   "text": [
+    "The letters name the places. A church historian, Sozomen, adds where Cucusus lay.",
+    {
+     "quote": {
+      "who": "Sozomen",
+      "work": "Ecclesiastical History",
+      "place": "8.22",
+      "words": "the officers who held John in custody conveyed him to Cucusus, a city of Armenia",
+      "source": "sozomen",
+      "at": "Ecclesiastical History 8.22"
+     }
+    }
+   ],
+   "items": [
+    {
+     "at": "OLY 4:3",
+     "name": "Constantinople",
+     "text": "The city he was driven from. He speaks of “the envy which drove me from Constantinople”."
+    },
+    {
+     "at": "OLY 4:2",
+     "name": "Cæsarea",
+     "text": "On the road into exile he came to this city in a burning fever, and was driven out of it at noon."
+    },
+    {
+     "at": "OLY 4:1",
+     "name": "Cucusus",
+     "text": "The town of his exile. It had neither market-place nor market, and he was content there."
+    },
+    {
+     "at": "OLY 2:4",
+     "name": "Arabissus",
+     "text": "By letter 2 he has been moved again: he speaks of “my removal from Cucusus” and “my sojourn in Arabissus”."
+    },
+    {
+     "at": "OLY 2:1",
+     "name": "Armenia",
+     "text": "Its winter is the cold of letters 2 and 3: a fire always burning, screens, rugs, and never going out of doors."
+    }
+   ],
+   "refs": [],
+   "anchored": false,
+   "video": [
+    "Saint John Chrysostom exile Cucusus"
+   ],
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 4, he names Cæsarea, Cucusus and the Isaurians. Where were these places, and what is known of his road into exile?"
+   ],
+   "sources": [
+    "sozomen"
+   ]
+  },
+  {
+   "id": "OLY.0.L2.hers",
+   "at": "OLY",
+   "level": 2,
+   "kind": "note",
+   "title": "Her own words, as he gives them",
+   "text": [
+    "We have none of her letters. But four times, in letter 4, her own words are given back to her. They are the nearest we come to her voice in this book.",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:4",
+      "words": "perhaps you are annoyed with me as having neglected you,",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:4",
+      "own": true,
+      "voice": "Olympias"
+     }
+    },
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:4",
+      "words": "I am generally occupied in thinking how to increase my affliction.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:4",
+      "own": true,
+      "voice": "Olympias"
+     }
+    },
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:4",
+      "words": "I take a pride in increasing my sorrow by thinking over it:",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:4",
+      "own": true,
+      "voice": "Olympias"
+     }
+    },
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:4",
+      "words": "I accumulate sorrowful thoughts, even inventing things which do not exist,",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:4",
+      "own": true,
+      "voice": "Olympias"
+     }
+    },
+    "Each time her words are quoted in order to be answered, and the answers are in the helps on letter 4. Notice how clearly she saw herself. These are not the words of someone who did not know what her sorrow was doing."
+   ],
+   "refs": [
+    "OLY 4:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.0.L3.themes",
+   "at": "OLY",
+   "level": 3,
+   "kind": "note",
+   "title": "Themes to trace",
+   "text": [
+    "Five threads run through all five letters. Each is given with places to start from."
+   ],
+   "items": [
+    {
+     "at": "OLY 1:1",
+     "text": "One thing only is “really terrible”, and that is sin. Every other trouble is made small beside it. It comes again at 4:4."
+    },
+    {
+     "at": "OLY 1:2",
+     "text": "Why God waits. He does not put down evils at the outset, but when they have grown to a head. The three children are the pattern. See also 1:1."
+    },
+    {
+     "at": "OLY 2:2",
+     "text": "People set before her. He argues less than he shows: the three children (1:2), Job (2:2), Lazarus and Timothy (2:3), St. Paul (1:5, 2:3), and the Lord himself (1:3, 1:4)."
+    },
+    {
+     "at": "OLY 1:5",
+     "text": "Letters as medicine. “letters are a remedy”; two of them were “a salutary medicine” (4:4). Count how often he asks her to read them again."
+    },
+    {
+     "at": "OLY 5:1",
+     "text": "Joy. “rejoice and leap for joy” is his word for himself and his wish for her, in letters 3, 4 and 5."
+    }
+   ],
+   "refs": [
+    "OLY 4:4",
+    "OLY 1:3",
+    "OLY 1:4",
+    "OLY 2:3",
+    "OLY 3:1",
+    "OLY 4:3"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.0.L3.hard",
+   "at": "OLY",
+   "level": 3,
+   "kind": "note",
+   "title": "On reading a hard word said to someone else",
+   "text": [
+    "In letter 4 he is sharp with her. He tells her that some of her words make him ashamed, and that to feed her sorrow is to do the enemy’s work.",
+    "Three things are plain from the letters themselves. He is answering words of hers, which he quotes. He had long been her teacher, in person and by letter. And he is grieved, not cold:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:1",
+      "words": "Wherefore also I am very sorrowful and much distressed",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:1",
+      "own": true
+     }
+    },
+    "So these sentences have one address. They are a pastor’s word to one person he knew well, about things she had written. They are not a verdict on anyone who reads them while sad. The same pen writes this to her:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "3:1",
+      "words": "Therefore, my sweet lady, you deserve superlative admiration",
+      "source": "chrysostom-olympias",
+      "at": "OLY 3:1",
+      "own": true
+     }
+    },
+    "A reader who is low should read the sharp sentences as part of their story, and the comfort as meant for all who need it."
+   ],
+   "refs": [
+    "OLY 4:1",
+    "OLY 4:4",
+    "OLY 2:1",
+    "OLY 3:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.0.L4.olympias",
+   "at": "OLY",
+   "level": 4,
+   "kind": "background",
+   "title": "Who Olympias was",
+   "text": [
+    "The letters themselves say little of her: a deaconess, ill, brave, and dear to him. Three older writers say more. They do not agree in everything, and each is given here as his own word. First the translator, Stephens:",
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Introduction to the Letters to Olympias",
+      "place": "",
+      "words": "The deaconess Olympias to whom seventeen of Chrysostom’s extant letters are addressed was the most eminent of his female friends.",
+      "source": "stephens",
+      "at": "Introduction to the Letters to Olympias"
+     }
+    },
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Introduction to the Letters to Olympias",
+      "place": "",
+      "words": "in 384 at the age of sixteen she was wedded to Nebridius, a young man of high rank and irreproachable character.",
+      "source": "stephens",
+      "at": "Introduction to the Letters to Olympias"
+     }
+    },
+    "Palladius, who writes that he knew her, tells the marriage differently:",
+    {
+     "quote": {
+      "who": "Palladius",
+      "work": "The Paradise, volume 1",
+      "place": "i.xlij",
+      "words": "she was for a few days the daughter-in-law of Nebridius, the sub-prefect of Constantinople, but in truth she was not the wife of the man, for they say concerning her that she died in purity and in her virginity",
+      "source": "palladius-olympias",
+      "at": "Paradise i.xlij"
+     }
+    },
+    {
+     "quote": {
+      "who": "Palladius",
+      "work": "The Paradise, volume 1",
+      "place": "i.xlij",
+      "words": "I was a spectator of her excellence and of her angelic acts and deeds, and I was, as it were, a member of her household, and her kinsman in the Spirit",
+      "source": "palladius-olympias",
+      "at": "Paradise i.xlij"
+     }
+    },
+    "Sozomen, a church historian, tells how she was questioned after St. John was sent away, when the great church had burned and his friends were blamed for it. He gives her answer to the prefect:",
+    {
+     "quote": {
+      "who": "Sozomen",
+      "work": "Ecclesiastical History",
+      "place": "8.24",
+      "words": "My past life ought to avert all suspicion from me, for I have devoted my large property to the restoration of the temples of God.",
+      "source": "sozomen",
+      "at": "Ecclesiastical History 8.24",
+      "voice": "Olympias"
+     }
+    },
+    "She would not accept the bishop who had been put in St. John’s place, was fined, and left the city:",
+    {
+     "quote": {
+      "who": "Sozomen",
+      "work": "Ecclesiastical History",
+      "place": "8.24",
+      "words": "But she totally disregarded the loss of her property, and quitted Constantinople for Cyzicus.",
+      "source": "sozomen",
+      "at": "Ecclesiastical History 8.24"
+     }
+    },
+    "What became of her afterwards these writers do not tell. Stephens again:",
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Introduction to the Letters to Olympias",
+      "place": "",
+      "words": "nor have we any definite information concerning the remainder of her life.",
+      "source": "stephens",
+      "at": "Introduction to the Letters to Olympias"
+     }
+    }
+   ],
+   "refs": [],
+   "anchored": false,
+   "check": "Stephens and Palladius differ about her marriage, and the helps do not decide between them. The year 384 and her age are Stephens’s alone.",
+   "terms": [
+    "deaconess"
+   ],
+   "video": [
+    "Saint Olympias the Deaconess"
+   ],
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 1, the letter is addressed to the deaconess Olympias. Who was she, and how is she remembered in the Orthodox Church?"
+   ],
+   "sources": [
+    "stephens",
+    "palladius-olympias",
+    "sozomen"
+   ]
+  },
+  {
+   "id": "OLY.0.L4.exile",
+   "at": "OLY",
+   "level": 4,
+   "kind": "background",
+   "title": "How he came to be in exile",
+   "text": [
+    "The letters take for granted what Olympias knew: why he was in exile. They do not tell it, and these helps do not judge the quarrel. Sozomen, a church historian, gives the bare events.",
+    {
+     "quote": {
+      "who": "Sozomen",
+      "work": "Ecclesiastical History",
+      "place": "8.22",
+      "words": "A messenger having conveyed to him a mandate from the emperor enjoining his immediate departure, John obeyed, and escaped from the city, unnoticed by those who had been appointed to guard him. He made no other censure than that, in being sent into banishment without a legal trial or any of the forms of the law, he was treated more severely than murderers, sorcerers, and adulterers.",
+      "source": "sozomen",
+      "at": "Ecclesiastical History 8.22"
+     }
+    },
+    {
+     "quote": {
+      "who": "Sozomen",
+      "work": "Ecclesiastical History",
+      "place": "8.22",
+      "words": "the officers who held John in custody conveyed him to Cucusus, a city of Armenia, which the emperor by letter had appointed as the place of residence for the condemned man.",
+      "source": "sozomen",
+      "at": "Ecclesiastical History 8.22"
+     }
+    },
+    "In exile he was not idle, and Olympias had a share in what he did:",
+    {
+     "quote": {
+      "who": "Sozomen",
+      "work": "Ecclesiastical History",
+      "place": "8.27",
+      "words": "John acquired great celebrity even in his exile. He possessed ample pecuniary resources, and being besides liberally supplied with money by Olympias, the deaconess, and others, he purchased the liberty of many captives from the Isaurian robbers, and restored them to their families.",
+      "source": "sozomen",
+      "at": "Ecclesiastical History 8.27"
+     }
+    },
+    "Then he was ordered to a place still further off, and died on the road:",
+    {
+     "quote": {
+      "who": "Sozomen",
+      "work": "Ecclesiastical History",
+      "place": "8.28",
+      "words": "Being attacked with pain in the head, and being unable to bear the heat of the sun, he could not prosecute his journey, but closed his life in that town.",
+      "source": "sozomen",
+      "at": "Ecclesiastical History 8.28"
+     }
+    },
+    "The Church honours him as a saint and as one of her great teachers. The translator of these letters, Stephens, names him so:",
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Introduction to the treatise",
+      "place": "",
+      "words": "This very beautiful treatise was composed when St. Chrysostom was in exile, probably not long before his death, and was sent with a letter to his great friend the deaconess Olympias in Constantinople.",
+      "source": "stephens",
+      "at": "Introduction to the Treatise"
+     }
+    }
+   ],
+   "refs": [],
+   "anchored": false,
+   "check": "That the Church honours St. John Chrysostom as a saint and teacher is common knowledge and is not from a book quoted here.",
+   "video": [
+    "Saint John Chrysostom life and exile"
+   ],
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 4, he writes from exile at Cucusus. Why was he exiled from Constantinople, and what do the church historians Socrates and Sozomen say about it?"
+   ],
+   "sources": [
+    "sozomen",
+    "stephens"
+   ]
+  },
+  {
+   "id": "OLY.0.L4.five",
+   "at": "OLY",
+   "level": 4,
+   "kind": "background",
+   "title": "Five letters of seventeen, and their order",
+   "text": [
+    "Seventeen letters of his to Olympias are known, and this translation gives five. The translator, Stephens, says so:",
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Introduction to the Letters to Olympias",
+      "place": "",
+      "words": "The deaconess Olympias to whom seventeen of Chrysostom’s extant letters are addressed",
+      "source": "stephens",
+      "at": "Introduction to the Letters to Olympias"
+     }
+    },
+    "The order is the book’s, and it is not the order of writing. The letters show this themselves. Letter 4 is written at Cucusus, from which she had tried to have him moved. In letter 2 he has already left it.",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:1",
+      "words": "For why are you grieved because you could not remove me from Cucusus?",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:1",
+      "own": true
+     }
+    },
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "2:4",
+      "words": "what I endured after my arrival here, after my removal from Cucusus, and after my sojourn in Arabissus.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 2:4",
+      "own": true
+     }
+    },
+    "So letter 4 is the earlier of the two. These helps keep the book’s order and give the letters no dates.",
+    "In letter 4 the translator left out a few lines, and says so in a note:",
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Notes on the Letters to Olympias",
+      "place": "4:4",
+      "words": "A short passage is omitted here in the translation. It refers to the transaction of some business between Olympias and an unknown bishop, Heracleides.",
+      "source": "stephens",
+      "at": "Notes on the Letters to Olympias 4:4"
+     }
+    },
+    "To go further: the treatise he sent her with letter 2 stands in the same volume as these letters. It is quoted in the helps on that letter."
+   ],
+   "refs": [
+    "OLY 4:1",
+    "OLY 2:4"
+   ],
+   "anchored": false,
+   "sources": [
+    "stephens"
+   ]
+  },
+  {
+   "id": "OLY.1.L1.reflection",
+   "at": "OLY 1",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Letter 1: a sentence to begin with",
+   "text": [
+    "He does not begin by telling her that things are better than they look. He draws the storm at its worst, wave upon wave, and says that he sees it as well as she does. Only then does he say what he sees besides. His hope does not come from looking away."
+   ],
+   "refs": [
+    "OLY 1:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "1:1",
+    "words": "Nevertheless even when I look at these calamities I do not abandon the hope of better things",
+    "source": "chrysostom-olympias",
+    "at": "OLY 1:1",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.1.L1.question",
+   "at": "OLY 1",
+   "level": 1,
+   "kind": "question",
+   "title": "Letter 1: one question",
+   "text": [
+    "What helps you to hope when you can see plainly how bad a thing is?"
+   ],
+   "refs": [
+    "OLY 1:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.L1.passion",
+   "at": "OLY 1",
+   "level": 1,
+   "kind": "note",
+   "title": "Letter 1: before you read paragraphs 3 and 4",
+   "text": [
+    "In these two paragraphs he retells the Gospels, from the flight into Egypt to the tomb. He has one purpose: to show Olympias that the Lord himself was slandered and abandoned, that many stumbled at it, and that the truth still shone.",
+    "He speaks of those who did it with the heat of a preacher. Nothing here is licence for contempt of the Jewish people, or of any people. The Lord, his mother and his apostles were of that people, and from the cross he prayed:",
+    {
+     "quote": {
+      "who": "The Lord, in St. Luke",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "LUK 23:34",
+      "words": "Father, forgive them; for they know not what they do."
+     }
+    }
+   ],
+   "refs": [
+    "OLY 1:3",
+    "OLY 1:4"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "1:4",
+    "words": "Nevertheless the truth was not obscured, but shone forth all the more clearly.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 1:4",
+    "own": true
+   },
+   "check": "That the Lord, his mother and his apostles were of the Jewish people is from the Gospels and is common knowledge; no one book is quoted for it here.",
+   "sources": [
+    "kjv"
+   ]
+  },
+  {
+   "id": "OLY.1.L2.written",
+   "at": "OLY 1",
+   "level": 2,
+   "kind": "note",
+   "title": "Letter 1: what she seems to have written, and where he is",
+   "text": [
+    "Her letter is lost, and this one answers it only here and there. What troubled her can be gathered from his answer."
+   ],
+   "items": [
+    {
+     "at": "OLY 1:1",
+     "text": "From his answer, it was the state of the Church, first of all, that had cast her down: “the fierce black storm which has overtaken the Church”."
+    },
+    {
+     "at": "OLY 1:3",
+     "text": "From his answer, she was troubled that one had been put out of his place and another put into it."
+    },
+    {
+     "at": "OLY 1:4",
+     "text": "From his answer, she grieved over the many who had stumbled: “you call to mind many who were offended and went astray”."
+    },
+    {
+     "at": "OLY 1:5",
+     "text": "From his answer, she had written before that his letters gave her much comfort. He wants to hear more than that."
+    },
+    {
+     "text": "The letter does not name the place it was written from, and it has no word of his own health."
+    }
+   ],
+   "refs": [
+    "OLY 1:1",
+    "OLY 1:3",
+    "OLY 1:4",
+    "OLY 1:5"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.L2.turns",
+   "at": "OLY 1",
+   "level": 2,
+   "kind": "outline",
+   "title": "Letter 1: how the letter turns",
+   "text": [
+    "Five paragraphs. The greeting belongs to the first and the closing lines to the fifth."
+   ],
+   "items": [
+    {
+     "at": "OLY 1:1",
+     "text": "The storm, painted at length. Then the pilot. One thing only is terrible, and all else passes."
+    },
+    {
+     "at": "OLY 1:2",
+     "text": "Reproach wears out like a garment. Why God waits: the three children in the furnace."
+    },
+    {
+     "at": "OLY 1:3",
+     "text": "Give thanks, whatever comes. The Lord’s own life was opposed from the cradle."
+    },
+    {
+     "at": "OLY 1:4",
+     "text": "How many stumbled at the Passion; and God bore it."
+    },
+    {
+     "at": "OLY 1:5",
+     "text": "The Church grew in the midst of trouble. Her task is to count up the good things. She is to write to him truly."
+    }
+   ],
+   "refs": [],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.L3.beside",
+   "at": "OLY 1",
+   "level": 3,
+   "kind": "note",
+   "title": "Letter 1: beside letter 4",
+   "text": [
+    "He says in this letter that he has one theme and never leaves it:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "1:1",
+      "words": "For there is only one thing, Olympias, which is really terrible, only one real trial, and that is sin; and I have never ceased continually harping upon this theme",
+      "source": "chrysostom-olympias",
+      "at": "OLY 1:1",
+      "own": true
+     }
+    },
+    "Letter 4 bears him out. There he comes to it again, almost in the same words:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:4",
+      "words": "I at least have not ceased, and will not cease saying that sin is the only thing which is really distressing; and that all other things are but dust and smoke.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:4",
+      "own": true
+     }
+    },
+    "What stands round the sentence is different. Here he is comforting a woman who grieves for the Church. There he is answering a woman who has begun to feed her grief. The truth he offers is the same, and in both letters it is offered as medicine: if sin only is terrible, then nothing that others do to her can touch what matters most."
+   ],
+   "refs": [
+    "OLY 1:1",
+    "OLY 4:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.1.L1.reflection",
+   "at": "OLY 1:1",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 1: a sentence to begin with",
+   "text": [
+    "All through the picture of the storm the pilots sit clasping their knees, and no one is at the rudder. Then he remembers who the pilot is. God does not get the better of the storm by skill, as a sailor might. He calms it. The storm is as real as before, but someone is in command of it."
+   ],
+   "refs": [
+    "OLY 1:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "1:1",
+    "words": "considering as I do who the pilot is in all this—not one who gets the better of the storm by his art, but calms the raging waters by his rod.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 1:1",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.1.1.L1.question",
+   "at": "OLY 1:1",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 1: one question",
+   "text": [
+    "In the trouble nearest to you, who seems to be at the rudder? What would change if you were sure of the pilot?"
+   ],
+   "refs": [
+    "OLY 1:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.1.L2.steps",
+   "at": "OLY 1:1",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 1: the storm, the pilot, and the one thing to fear",
+   "text": [
+    "He begins as a physician and goes on as a painter."
+   ],
+   "items": [
+    {
+     "at": "OLY 1:1",
+     "text": "What he has come to do: “relieve the wound of thy despondency”, and scatter the thoughts that gather round her like a cloud."
+    },
+    {
+     "at": "OLY 1:1",
+     "text": "He asks what has cast her down, and answers for her: the storm that has overtaken the Church."
+    },
+    {
+     "at": "OLY 1:1",
+     "text": "He paints it: ships breaking up, sails torn, oars dashed away, pilots who have let go of the rudder, darkness over all. And no picture is equal to it: “speech shrinks baffled from the attempt”."
+    },
+    {
+     "at": "OLY 1:1",
+     "text": "Still he does not “abandon the hope of better things”, because of who the pilot is."
+    },
+    {
+     "at": "OLY 1:1",
+     "text": "Why no help has come yet: “such is His custom”. God lets evils come to their height, and then works beyond all expectation, “training the patience of those who undergo these calamities”."
+    },
+    {
+     "at": "OLY 1:1",
+     "text": "The heart of the letter: one thing only is “really terrible”, and that is sin. He goes through all the rest, from slander to exile to war, and calls them “idle tales”."
+    },
+    {
+     "at": "OLY 1:1",
+     "text": "Two witnesses. St. Paul: “the things which are seen are temporal”. A prophet: all the glory of man is as the flower of grass."
+    }
+   ],
+   "refs": [
+    "OLY 1:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.1.L2.questions",
+   "at": "OLY 1:1",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 1: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "Which of the things he lists as “idle tales” had he suffered himself, as these letters tell it?"
+    },
+    {
+     "text": "He gives a reason why God does not act “at the outset and speedily”. What does he say the waiting is for?"
+    }
+   ],
+   "refs": [
+    "OLY 1:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.1.L3.scripture",
+   "at": "OLY 1:1",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 1: his two witnesses, beside the Bible",
+   "text": [
+    "To show how small the present is, he brings two places of Scripture. The first is St. Paul’s. He quotes half a sentence:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "1:1",
+      "words": "“For the things which are seen are temporal.”",
+      "source": "chrysostom-olympias",
+      "at": "OLY 1:1",
+      "own": true,
+      "voice": ""
+     }
+    },
+    "Here is more of it, in the King James Bible:",
+    {
+     "quote": {
+      "who": "St. Paul",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "2CO 4:17-18",
+      "words": "For our light affliction, which is but for a moment, worketh for us a far more exceeding and eternal weight of glory; While we look not at the things which are seen, but at the things which are not seen: for the things which are seen are temporal; but the things which are not seen are eternal."
+     }
+    },
+    "The second he gives as a prophet’s:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "1:1",
+      "words": "“all the glory of man is as the flower of grass.”",
+      "source": "chrysostom-olympias",
+      "at": "OLY 1:1",
+      "own": true,
+      "voice": ""
+     }
+    },
+    "The translator points to Isaiah. In the King James Bible the words closest to his are in St. Peter, who is quoting Isaiah:",
+    {
+     "quote": {
+      "who": "St. Peter",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "1PE 1:24-25",
+      "words": "For all flesh is as grass, and all the glory of man as the flower of grass. The grass withereth, and the flower thereof falleth away: But the word of the Lord endureth for ever."
+     }
+    },
+    "In both places the sentence he quotes has a second half that he does not quote here: “the things which are not seen are eternal”, and “the word of the Lord endureth for ever”. The passing of things is told for the sake of what does not pass."
+   ],
+   "refs": [
+    "OLY 1:1",
+    "2CO 4:17-18",
+    "1PE 1:24-25",
+    "ISA 40:6-8"
+   ],
+   "anchored": false,
+   "sources": [
+    "kjv"
+   ]
+  },
+  {
+   "id": "OLY.1.1.L3.storm",
+   "at": "OLY 1:1",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 1: the pilot, in his homily on the storm at sea",
+   "text": [
+    "There is a homily of his on the storm in which the Lord slept in the boat. This is St. Mark’s telling:",
+    {
+     "quote": {
+      "who": "St. Mark",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "MRK 4:37-39",
+      "words": "And there arose a great storm of wind, and the waves beat into the ship, so that it was now full. And he was in the hinder part of the ship, asleep on a pillow: and they awake him, and say unto him, Master, carest thou not that we perish? And he arose, and rebuked the wind, and said unto the sea, Peace, be still. And the wind ceased, and there was a great calm."
+     }
+    },
+    "The homily gives a reason why the storm came upon the disciples at all:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Homilies on Matthew",
+      "place": "Homily 28",
+      "words": "He suffers them to be tossed with the tempest; at once correcting this, and disciplining them to bear trials nobly.",
+      "source": "chrysostom",
+      "at": "Homily 28"
+     }
+    },
+    "In the letter it is “training the patience of those who undergo these calamities”. In both, the storm is under command the whole time. The Lord was in the boat."
+   ],
+   "refs": [
+    "OLY 1:1",
+    "MRK 4:37-39"
+   ],
+   "anchored": false,
+   "video": [
+    "Jesus calms the storm Orthodox homily"
+   ],
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 1, he says the pilot in the storm calms the raging waters by his rod. How did St. John Chrysostom and other Fathers explain the Lord’s calming of the sea?"
+   ],
+   "sources": [
+    "kjv",
+    "chrysostom"
+   ]
+  },
+  {
+   "id": "OLY.1.1.L3.questions",
+   "at": "OLY 1:1",
+   "level": 3,
+   "kind": "questions",
+   "title": "Paragraph 1: harder questions",
+   "text": [],
+   "items": [
+    {
+     "text": "He names “the peril of the deep” and “warfare of the whole world” among idle tales. What must he mean by terrible, for that to be true?"
+    },
+    {
+     "text": "“most persons are reduced to despair, then He works wondrously”. What does this ask of the few who have not despaired, and what does it promise the many who have?"
+    }
+   ],
+   "refs": [
+    "OLY 1:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.2.L1.reflection",
+   "at": "OLY 1:2",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 2: a sentence to begin with",
+   "text": [
+    "He quotes St. Paul on what God is able to do, and he takes the words at their full size: not only as much as we hope for, but more. Whatever rescue Olympias was hoping for, he asks her to leave room for another, which she has not thought of."
+   ],
+   "refs": [
+    "OLY 1:2"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "1:2",
+    "words": "For He is not only able to turn as many things as we expect and hope, to good, but many more, yea infinitely more.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 1:2",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.1.2.L1.question",
+   "at": "OLY 1:2",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 2: one question",
+   "text": [
+    "Has good ever come to you by a way you had not thought to ask for?"
+   ],
+   "refs": [
+    "OLY 1:2"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.2.L2.steps",
+   "at": "OLY 1:2",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 2: why God waits: the three children",
+   "text": [
+    "He gives her objection first, “adversity is a terrible thing”, and answers it with two pictures: a garment, and a furnace."
+   ],
+   "items": [
+    {
+     "at": "OLY 1:2",
+     "text": "The garment: the insults of enemies wear out like old cloth and “moth-eaten wool”. God says so by the prophet."
+    },
+    {
+     "at": "OLY 1:2",
+     "text": "So she is to stop running after human help, which he calls “shadows”, and to “persistently call upon Jesus”."
+    },
+    {
+     "at": "OLY 1:2",
+     "text": "And if she has called, and nothing has changed? Then “such is the manner of God’s dealing”: he lets evils grow to a head, and then turns all to calm at once."
+    },
+    {
+     "at": "OLY 1:2",
+     "text": "The furnace: God could have kept the three children from the trial. He did not. They were bound and thrown in, and all who watched despaired."
+    },
+    {
+     "at": "OLY 1:2",
+     "text": "Then “the fire was bound, and the bondmen were released”. The furnace became “a temple of prayer”."
+    },
+    {
+     "at": "OLY 1:2",
+     "text": "They gave thanks even for the exile and the bonds: “all this was the outpouring of a grateful heart”."
+    },
+    {
+     "at": "OLY 1:2",
+     "text": "And the king who had thrown them in became the herald of the wonder. Coming from an enemy, his word could not be doubted."
+    }
+   ],
+   "refs": [
+    "OLY 1:2"
+   ],
+   "anchored": false,
+   "terms": [
+    "three-children"
+   ]
+  },
+  {
+   "id": "OLY.1.2.L2.questions",
+   "at": "OLY 1:2",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 2: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "In his telling, when exactly does help come to the three children, and who had given up by then?"
+    },
+    {
+     "text": "What did the three give thanks for? Which of those things had she and he also suffered?"
+    }
+   ],
+   "refs": [
+    "OLY 1:2"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.2.L3.children",
+   "at": "OLY 1:2",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 2: the three children, in the Bible",
+   "text": [
+    "He speaks of “the three children” as of people she knows, and names no book. Their story is in Daniel. The king looks into the furnace and sees a fourth:",
+    {
+     "quote": {
+      "who": "King Nebuchadnezzar, in Daniel",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "DAN 3:24-25",
+      "words": "He answered and said, Lo, I see four men loose, walking in the midst of the fire, and they have no hurt; and the form of the fourth is like the Son of God."
+     }
+    },
+    "The “fountains and dew” and the song are in the part of Daniel that the King James Bible prints in the Apocrypha, and which is sung in the Church:",
+    {
+     "quote": {
+      "who": "The Song of the Three Children",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "S3Y 1:26-28",
+      "words": "But the angel of the Lord came down into the oven together with Azarias and his fellows, and smote the flame of the fire out of the oven; And made the midst of the furnace as it had been a moist whistling wind, so that the fire touched them not at all, neither hurt nor troubled them. Then the three, as out of one mouth, praised, glorified, and blessed, God in the furnace, saying,"
+     }
+    },
+    "Their hymn calls on every created thing in turn to bless the Lord. It ends with themselves, and with mercy:",
+    {
+     "quote": {
+      "who": "The Song of the Three Children",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "S3Y 1:67",
+      "words": "O give thanks unto the Lord, because he is gracious: for his mercy endureth for ever."
+     }
+    }
+   ],
+   "refs": [
+    "OLY 1:2",
+    "DAN 3:24-25",
+    "S3Y 1:26-28"
+   ],
+   "anchored": false,
+   "check": "That the Song of the Three Children is sung in the services of the Church is common knowledge and is not from a book quoted here.",
+   "terms": [
+    "three-children"
+   ],
+   "video": [
+    "Song of the Three Holy Children Orthodox chant"
+   ],
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 1, he tells of the three children in the furnace and their song. How does the Orthodox Church use their song in its services, and what did the Fathers see in the story?"
+   ],
+   "sources": [
+    "kjv"
+   ]
+  },
+  {
+   "id": "OLY.1.2.L3.treatise",
+   "at": "OLY 1:2",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 2: the same furnace, in the treatise",
+   "text": [
+    "The treatise that went with letter 2 comes to the three children at its close, and says something the letter does not. In the letter their crown is ready when the trial is finished. In the treatise it is theirs before the fire has done anything at all:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "No One Can Harm the Man Who Does Not Injure Himself",
+      "place": "section 17",
+      "words": "But if not, be it known unto thee, O King, that we will not serve thy Gods nor worship the golden image which thou hast set up.",
+      "source": "no-one-can-harm",
+      "at": "No One Can Harm 17"
+     }
+    },
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "No One Can Harm the Man Who Does Not Injure Himself",
+      "place": "section 17",
+      "words": "After the utterance of these words I proclaimed them conquerors",
+      "source": "no-one-can-harm",
+      "at": "No One Can Harm 17"
+     }
+    },
+    "They had said that God was able to save them, and that if he did not they would still not worship the image. So the victory did not wait on the rescue. For someone whose own rescue had not come, that is the more useful half."
+   ],
+   "refs": [
+    "OLY 1:2",
+    "OLY 2:4",
+    "DAN 3:16-18"
+   ],
+   "anchored": false,
+   "terms": [
+    "three-children"
+   ],
+   "sources": [
+    "no-one-can-harm"
+   ]
+  },
+  {
+   "id": "OLY.1.2.L3.questions",
+   "at": "OLY 1:2",
+   "level": 3,
+   "kind": "questions",
+   "title": "Paragraph 2: harder questions",
+   "text": [],
+   "items": [
+    {
+     "text": "He tells her to stop asking “the aid of this or that person”. Yet in letter 4 he sends her on errands to several people. How do the two fit together?"
+    },
+    {
+     "text": "“thereby conferring great pain upon them”: he does not hide that God’s waiting cost the three something. Why say so to her?"
+    }
+   ],
+   "refs": [
+    "OLY 1:2",
+    "OLY 4:5"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.3.L1.reflection",
+   "at": "OLY 1:3",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 3: a sentence to begin with",
+   "text": [
+    "He gives her a list of things God can do. Every line of it begins with something ruined: people who have fallen, people gone astray, things decayed, things grown old. None of them is out of his reach. He who made all things out of nothing will not be at a loss over what is only broken."
+   ],
+   "refs": [
+    "OLY 1:3"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "1:3",
+    "words": "For our Master is not baffled by the difficulty, even if all things are reduced to the extremity of ruin.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 1:3",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.1.3.L1.question",
+   "at": "OLY 1:3",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 3: one question",
+   "text": [
+    "Which line of his list would you most like to see come true, and for whom?"
+   ],
+   "refs": [
+    "OLY 1:3"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.3.L2.steps",
+   "at": "OLY 1:3",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 3: the Lord’s own life, slandered from the first",
+   "text": [
+    "From what God can do, to what the Lord himself went through."
+   ],
+   "items": [
+    {
+     "at": "OLY 1:3",
+     "text": "The three children show God’s wisdom, power and “loving-kindness and care”. So she is to “continue to give thanks to God for all things”."
+    },
+    {
+     "at": "OLY 1:3",
+     "text": "God is not baffled. He raises the fallen, turns back those who have strayed, and gives “freshness to those which have waxen old”."
+    },
+    {
+     "at": "OLY 1:3",
+     "text": "Her objection: many perish. His answer: most such things have since been put right, “save some few”. He does not say all."
+    },
+    {
+     "at": "OLY 1:3",
+     "text": "Then her particular trouble: “such a person is cast out and such another is put into his place”. He answers with the choice of Barabbas."
+    },
+    {
+     "at": "OLY 1:3",
+     "text": "He goes further back. The Lord was “a wanderer and a fugitive” from the cradle, and the children of Bethlehem were killed. God had power to prevent it and bore it, for a purpose he calls “inscrutably wise”."
+    },
+    {
+     "at": "OLY 1:3",
+     "text": "When the Lord was grown, John’s disciples envied him, though John himself honoured him; and he was called a deceiver, a sorcerer, a glutton, a false prophet."
+    },
+    {
+     "at": "OLY 1:3",
+     "text": "Even some of his own kin did not believe: “for neither did His brethren believe on Him”."
+    }
+   ],
+   "refs": [
+    "OLY 1:3"
+   ],
+   "anchored": false,
+   "terms": [
+    "holy-innocents",
+    "brethren"
+   ]
+  },
+  {
+   "id": "OLY.1.3.L2.questions",
+   "at": "OLY 1:3",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 3: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "He says that most of those who were caught have “received their appropriate correction”, but not all. Why might he tell her that some have not?"
+    },
+    {
+     "text": "What do the slanders in this paragraph have in common with what had been done to St. John, as far as these letters show it?"
+    }
+   ],
+   "refs": [
+    "OLY 1:3"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.3.L3.egypt",
+   "at": "OLY 1:3",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 3: the flight into Egypt, beside his homily",
+   "text": [
+    "His first example is the Lord’s infancy. In St. Matthew:",
+    {
+     "quote": {
+      "who": "St. Matthew",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "MAT 2:13-14",
+      "words": "And when they were departed, behold, the angel of the Lord appeareth to Joseph in a dream, saying, Arise, and take the young child and his mother, and flee into Egypt, and be thou there until I bring thee word: for Herod will seek the young child to destroy him. When he arose, he took the young child and his mother by night, and departed into Egypt:"
+     }
+    },
+    "There is a homily of his on this place too, and it draws the same lesson, for anyone who sets out to serve God and at once meets trouble:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Homilies on Matthew",
+      "place": "Homily 8",
+      "words": "To look from the beginning for temptations and plots.",
+      "source": "chrysostom",
+      "at": "Homily 8"
+     }
+    },
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Homilies on Matthew",
+      "place": "Homily 8",
+      "words": "shouldest not be greatly troubled, nor say, “What can this be? yet surely I ought to be crowned and celebrated, and be glorious and illustrious for fulfilling the Lord’s commandment:”",
+      "source": "chrysostom",
+      "at": "Homily 8"
+     }
+    },
+    "And why not be troubled?",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Homilies on Matthew",
+      "place": "Homily 8",
+      "words": "knowing that this especially is the order of all things spiritual, to have everywhere temptations in the same lot with them.",
+      "source": "chrysostom",
+      "at": "Homily 8"
+     }
+    },
+    "Of the children who were killed he gives her no explanation. He says that God bore it for a purpose that is “inscrutably wise”, and leaves it there."
+   ],
+   "refs": [
+    "OLY 1:3",
+    "MAT 2:13-14"
+   ],
+   "anchored": false,
+   "terms": [
+    "holy-innocents",
+    "providence"
+   ],
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 1, he tells of the flight into Egypt and the children of Bethlehem. How did the Fathers speak of the Holy Innocents, and how does the Orthodox Church remember them?"
+   ],
+   "sources": [
+    "kjv",
+    "chrysostom"
+   ]
+  },
+  {
+   "id": "OLY.1.3.L3.questions",
+   "at": "OLY 1:3",
+   "level": 3,
+   "kind": "questions",
+   "title": "Paragraph 3: harder questions",
+   "text": [],
+   "items": [
+    {
+     "text": "“such a person is cast out”: the answer to this present scandal is the life of the Lord. What does that do that an argument about the scandal itself could not?"
+    },
+    {
+     "text": "He calls God’s reasons “inscrutably wise”, and yet in paragraph 1 he gives a reason for God’s waiting. Where does he draw the line between what can be explained and what cannot?"
+    }
+   ],
+   "refs": [
+    "OLY 1:1",
+    "OLY 1:3"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.3.L4.place",
+   "at": "OLY 1:3",
+   "level": 4,
+   "kind": "background",
+   "title": "Paragraph 3: “cast out”, and “put into his place”",
+   "text": [
+    "The letter names no one: “such a person is cast out and such another is put into his place”. A reader in Constantinople would have thought at once of what had happened there. The historian Sozomen tells it. St. John was sent away, and then:",
+    {
+     "quote": {
+      "who": "Sozomen",
+      "work": "Ecclesiastical History",
+      "place": "8.23",
+      "words": "Arsacius, brother of Nectarius, who had administered the bishopric before John, was, not long afterwards, ordained as bishop of Constantinople.",
+      "source": "sozomen",
+      "at": "Ecclesiastical History 8.23"
+     }
+    },
+    "Sozomen tells also that Olympias would not hold communion with Arsacius, and was questioned for it:",
+    {
+     "quote": {
+      "who": "Sozomen",
+      "work": "Ecclesiastical History",
+      "place": "8.24",
+      "words": "The prefect, finding that he could not prevail upon her to hold communion with Arsacius, dismissed her that she might consult the advocates.",
+      "source": "sozomen",
+      "at": "Ecclesiastical History 8.24"
+     }
+    },
+    "That the letter means this very change is likely from the words, but it does not say so."
+   ],
+   "refs": [
+    "OLY 1:3"
+   ],
+   "anchored": false,
+   "check": "That “such a person” in 1:3 is St. John himself, and “such another” Arsacius, is a likely reading and is marked as one. No book quoted here says it.",
+   "terms": [
+    "in-communion"
+   ],
+   "sources": [
+    "sozomen"
+   ]
+  },
+  {
+   "id": "OLY.1.4.L1.reflection",
+   "at": "OLY 1:4",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 4: a sentence to begin with",
+   "text": [
+    "Olympias was troubled that so many had stumbled. He answers that the closest friends of the Lord lost heart too. They fled, and one denied him. It was not the end of them. A person who has stumbled at a dark hour is in the company of the apostles, and may get up again as they did."
+   ],
+   "refs": [
+    "OLY 1:4",
+    "OLY 1:5"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "1:4",
+    "words": "for all had taken to flight, all had hurried away from Him.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 1:4",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.1.4.L1.question",
+   "at": "OLY 1:4",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 4: one question",
+   "text": [
+    "Is there someone who lost heart, for whom you would like to hope again?"
+   ],
+   "refs": [
+    "OLY 1:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.4.L2.steps",
+   "at": "OLY 1:4",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 4: how many stumbled at the Passion",
+   "text": [
+    "One question comes again and again: “how many think you were offended?” The word means made to stumble."
+   ],
+   "items": [
+    {
+     "at": "OLY 1:4",
+     "text": "The friends: “One betrayed Him, the others took to flight, one denied Him”, and he was led away alone."
+    },
+    {
+     "at": "OLY 1:4",
+     "text": "The crowd, some of whom had lately seen his miracles, saw him bound and scourged, “and not one of His disciples standing by”."
+    },
+    {
+     "at": "OLY 1:4",
+     "text": "The mockery: the thorns, the robe, the reed, the blows, the parting of his garments, the cross."
+    },
+    {
+     "at": "OLY 1:4",
+     "text": "The words thrown at him: “He saved others, Himself He cannot save.”"
+    },
+    {
+     "at": "OLY 1:4",
+     "text": "The company he was put in. A robber was preferred to him, and two robbers were crucified with him, to blacken his name. “Nevertheless the truth was not obscured, but shone forth all the more clearly.”"
+    },
+    {
+     "at": "OLY 1:4",
+     "text": "The burial, done “as a matter of favour”, by one who was not, he says, of the Lord’s own friends. Then the story that the body was stolen, which was “bought for money”."
+    },
+    {
+     "at": "OLY 1:4",
+     "text": "Even the disciples had not understood that he must rise. “And yet the long-suffering God patiently endured”."
+    }
+   ],
+   "refs": [
+    "OLY 1:4"
+   ],
+   "anchored": false,
+   "terms": [
+    "offended"
+   ]
+  },
+  {
+   "id": "OLY.1.4.L2.questions",
+   "at": "OLY 1:4",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 4: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "Count how often he asks “how many”. What is the question meant to do for Olympias?"
+    },
+    {
+     "text": "He says that all was done “with a view to slander His fame”. Which details of the Passion does he pick out to show it?"
+    }
+   ],
+   "refs": [
+    "OLY 1:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.4.L3.truth",
+   "at": "OLY 1:4",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 4: the lie about the tomb, beside his homily",
+   "text": [
+    "He ends with the story that the disciples stole the body. St. Matthew tells how it began, with money given to the soldiers:",
+    {
+     "quote": {
+      "who": "St. Matthew",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "MAT 28:12-13",
+      "words": "they gave large money unto the soldiers, Saying, Say ye, His disciples came by night, and stole him away while we slept."
+     }
+    },
+    "In his homily on this place he shows what became of the lie. It ended by helping the truth:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Homilies on Matthew",
+      "place": "Homily 90",
+      "words": "For indeed even this establishes the resurrection, the fact I mean of their saying, that the disciples stole Him. For this is the language of men confessing, that the body was not there.",
+      "source": "chrysostom",
+      "at": "Homily 90"
+     }
+    },
+    "So the sentence in the letter is no mere brave word. The truth “was not obscured, but shone forth all the more clearly”, and the slander itself was made to serve it."
+   ],
+   "refs": [
+    "OLY 1:4",
+    "MAT 28:12-13"
+   ],
+   "anchored": false,
+   "sources": [
+    "kjv",
+    "chrysostom"
+   ]
+  },
+  {
+   "id": "OLY.1.4.L3.mercy",
+   "at": "OLY 1:4",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 4: what became of those who did it",
+   "text": [
+    "The letter tells how the Lord was treated, and stops there. In a homily he goes on to what the Lord did for the very people who had done it:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Homilies on Matthew",
+      "place": "Homily 60",
+      "words": "And those even that crucified Him, and acted in so many instances with contumely against Him, see how He continues to treat with kindness. For even to His Father He speaks for them, saying, “Forgive them, for they know not what they do.” And He sent His disciples moreover, after these things, unto them.",
+      "source": "chrysostom",
+      "at": "Homily 60"
+     }
+    },
+    "This belongs beside paragraph 4 for two reasons. It sets beside the sharp words of this letter what the Lord himself did: he prayed for them, went on treating them with kindness, and sent his apostles to them. And it is a deeper comfort than the letter had room for. Olympias grieved for those who had stumbled. If the Lord sent to seek even these, those who had only stumbled were not beyond his care."
+   ],
+   "refs": [
+    "OLY 1:4"
+   ],
+   "anchored": false,
+   "sources": [
+    "chrysostom"
+   ]
+  },
+  {
+   "id": "OLY.1.4.L3.questions",
+   "at": "OLY 1:4",
+   "level": 3,
+   "kind": "questions",
+   "title": "Paragraph 4: harder questions",
+   "text": [],
+   "items": [
+    {
+     "text": "The Gospels tell of women who stayed, by the cross or watching from afar. He says that “all had taken to flight”. Whom does he seem to be speaking of?"
+    },
+    {
+     "text": "“patiently endured”: he ends with God’s patience and not with God’s power. What does that say to someone waiting for wrong to be put right?"
+    }
+   ],
+   "refs": [
+    "OLY 1:4",
+    "MRK 15:40",
+    "JHN 19:25"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.5.L1.reflection",
+   "at": "OLY 1:5",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 5: a sentence to begin with",
+   "text": [
+    "He looks back on the first years of the Church, and they are not peaceful. Trouble comes, then a breathing space, then trouble again. That was the weather in which it was built. People who had stumbled stood up. What had been ruined was built again, stronger than before."
+   ],
+   "refs": [
+    "OLY 1:5"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "1:5",
+    "words": "And thus amidst alternate trials, and respites from trial, the fabric of the Church was wrought, and they who once stumbled were afterwards set upright, and they who wandered away were brought back, and the ruined places were built up more firmly than before.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 1:5",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.1.5.L1.question",
+   "at": "OLY 1:5",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 5: one question",
+   "text": [
+    "Look back over a hard stretch of your own life. What was being built in it that you could not see at the time?"
+   ],
+   "refs": [
+    "OLY 1:5"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.5.L2.steps",
+   "at": "OLY 1:5",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 5: the Church grew in trouble; her task",
+   "text": [
+    "The last of his examples, then St. Paul, then something for her to do."
+   ],
+   "items": [
+    {
+     "at": "OLY 1:5",
+     "text": "After the Resurrection the disciples hid. After Pentecost they worked miracles, and still had no “perfect security”."
+    },
+    {
+     "at": "OLY 1:5",
+     "text": "The death of Stephen scattered them. “And yet the Church continually grew”."
+    },
+    {
+     "at": "OLY 1:5",
+     "text": "He notices who helped: an angel, but also “common people and artisans”, a seller of purple, tentmakers, tanners by the sea shore."
+    },
+    {
+     "at": "OLY 1:5",
+     "text": "St. Paul prayed for a smooth road and did not get it: “my grace is sufficient for thee”."
+    },
+    {
+     "at": "OLY 1:5",
+     "text": "So let her count the good things with the painful. They may not be signs and wonders, but they “resemble signs”."
+    },
+    {
+     "at": "OLY 1:5",
+     "text": "He will not do it all for her: “I leave this as thy task”. The work itself will turn her mind from despondency."
+    },
+    {
+     "at": "OLY 1:5",
+     "text": "Greetings to her household. Then a request: she is not to say she is well if she is not. “do not deceive me”. Letters are a remedy, and he will send them."
+    }
+   ],
+   "refs": [
+    "OLY 1:5"
+   ],
+   "anchored": false,
+   "terms": [
+    "pentecost",
+    "providence"
+   ]
+  },
+  {
+   "id": "OLY.1.5.L2.questions",
+   "at": "OLY 1:5",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 5: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "He names the helpers of the apostles by their trades. What does that say about where help came from?"
+    },
+    {
+     "text": "“I leave this as thy task”, and “do not deceive me”: a task, and a truthful letter. How might each of them help her?"
+    }
+   ],
+   "refs": [
+    "OLY 1:5"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.5.L3.acts",
+   "at": "OLY 1:5",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 5: the hidden helpers, in Acts",
+   "text": [
+    "He gives no names, but the people can be found in the Bible. The disciple “let down through a window” is St. Paul, who tells it himself:",
+    {
+     "quote": {
+      "who": "St. Paul",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "2CO 11:33",
+      "words": "And through a window in a basket was I let down by the wall, and escaped his hands."
+     }
+    },
+    "One who was “brought out of prison by an angel”:",
+    {
+     "quote": {
+      "who": "Acts",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "ACT 12:7",
+      "words": "And, behold, the angel of the Lord came upon him, and a light shined in the prison: and he smote Peter on the side, and raised him up, saying, Arise up quickly. And his chains fell off from his hands."
+     }
+    },
+    "The seller of purple:",
+    {
+     "quote": {
+      "who": "Acts",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "ACT 16:14-15",
+      "words": "And a certain woman named Lydia, a seller of purple, of the city of Thyatira, which worshipped God, heard us: whose heart the Lord opened, that she attended unto the things which were spoken of Paul. And when she was baptized, and her household, she besought us, saying, If ye have judged me to be faithful to the Lord, come into my house, and abide there. And she constrained us."
+     }
+    },
+    "And after the death of Stephen, the scattering did what no plan had done:",
+    {
+     "quote": {
+      "who": "Acts",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "ACT 8:4",
+      "words": "Therefore they that were scattered abroad went every where preaching the word."
+     }
+    },
+    "Olympias too had a household; he sends it “many kind words” a few lines later."
+   ],
+   "refs": [
+    "OLY 1:5",
+    "2CO 11:33",
+    "ACT 12:7",
+    "ACT 16:14-15",
+    "ACT 8:4"
+   ],
+   "anchored": false,
+   "sources": [
+    "kjv"
+   ]
+  },
+  {
+   "id": "OLY.1.5.L3.task",
+   "at": "OLY 1:5",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 5: the task he sets her",
+   "text": [
+    "Most of the letter is his work. At the end he hands some of it to her:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "1:5",
+      "words": "I leave this as thy task, that you may reckon up everything accurately and compare them with the misfortunes, and by occupying yourself with this good employment may divert your mind from despondency",
+      "source": "chrysostom-olympias",
+      "at": "OLY 1:5",
+      "own": true
+     }
+    },
+    "Three things in the sentence are worth noticing. She is to count the painful things too, and not to pretend they are not there. She is to do it “accurately”: he expects the true sum to come out on the side of hope. And the counting is itself the medicine, because a mind at work on this is not at work on its sorrow.",
+    "In letter 4 she has been doing the opposite, by her own account:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:4",
+      "words": "I accumulate sorrowful thoughts, even inventing things which do not exist,",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:4",
+      "own": true,
+      "voice": "Olympias"
+     }
+    },
+    "It is the same labour turned the other way: one adds up what is good and true, the other what is dark and in part not even so."
+   ],
+   "refs": [
+    "OLY 1:5",
+    "OLY 4:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.1.5.L3.questions",
+   "at": "OLY 1:5",
+   "level": 3,
+   "kind": "questions",
+   "title": "Paragraph 5: harder questions",
+   "text": [],
+   "items": [
+    {
+     "text": "St. Paul prayed that the preaching “might proceed by a smooth course only”, and was refused. Letter 2 brings in the same refusal for a different reason. What use is made of it in each?"
+    },
+    {
+     "text": "“do not deceive me by saying that you have thrown off all despondency”. Why might someone in her place say so, and why does he not want it?"
+    }
+   ],
+   "refs": [
+    "OLY 1:5",
+    "OLY 2:3"
+   ],
+   "anchored": false,
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 1, he tells Olympias to reckon up the good things beside the misfortunes. What did St. John Chrysostom teach elsewhere about thanksgiving in affliction?"
+   ]
+  },
+  {
+   "id": "OLY.2.L1.reflection",
+   "at": "OLY 2",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Letter 2: a sentence to begin with",
+   "text": [
+    "This letter was written in winter, to a friend who was ill and had lost heart. Before he says anything about the soul, he begs her to look after her body: to see physicians, to take what they give, to be cared for. He does not think this beneath a bishop’s letter. His comfort begins with her health.",
+    "These letters were written to comfort. If you are ill, or have been low for a long time, talk to your priest, and see a doctor, as St. John told Olympias to do. The letters do not take the place of either."
+   ],
+   "refs": [
+    "OLY 2:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "2:1",
+    "words": "Wherefore I beseech thee dear lady, and entreat thee as a very great favour to pay great attention to the restoration of thy bodily health.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 2:1",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.2.L1.question",
+   "at": "OLY 2",
+   "level": 1,
+   "kind": "question",
+   "title": "Letter 2: one question",
+   "text": [
+    "He counts the care of her body as part of the care of her soul. Where have you seen the one help the other?"
+   ],
+   "refs": [
+    "OLY 2:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.L2.written",
+   "at": "OLY 2",
+   "level": 2,
+   "kind": "note",
+   "title": "Letter 2: what she seems to have written",
+   "text": [
+    "Her letter is lost. What was in it can be gathered only from his answer, and no further.",
+    "One thing more he says of her, told here in his own words: she had",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "2:1",
+      "words": "sunk so deeply under the tyranny of despondency as even to desire to depart out of this world.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 2:1",
+      "own": true
+     }
+    },
+    "He answers this in paragraphs 3 and 4, and he answers it as a wound to be healed.",
+    "Anyone who has such thoughts should tell their priest, and a doctor, and someone they trust, without delay."
+   ],
+   "items": [
+    {
+     "at": "OLY 2:1",
+     "text": "From his answer, she was anxious for him: for the winter, for his digestion, and for the raids of the Isaurians."
+    },
+    {
+     "at": "OLY 2:1",
+     "text": "From his answer, she had asked for more letters from him."
+    },
+    {
+     "at": "OLY 2:4",
+     "text": "From his answer, she had said that her sickness came from despondency and nothing else: “as you say in your letter”."
+    },
+    {
+     "at": "OLY 2:4",
+     "text": "From his answer, their separation weighed on her, and she had called her household desolate."
+    }
+   ],
+   "refs": [
+    "OLY 2:1",
+    "OLY 2:3",
+    "OLY 2:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.L2.turns",
+   "at": "OLY 2",
+   "level": 2,
+   "kind": "outline",
+   "title": "Letter 2: how the letter turns",
+   "text": [
+    "Four paragraphs. The unnumbered lines that close paragraph 3 belong to it."
+   ],
+   "items": [
+    {
+     "at": "OLY 2:1",
+     "text": "His own winter, briefly; then her health, and physicians; then her sorrow is named, and he begins again to heal it."
+    },
+    {
+     "at": "OLY 2:2",
+     "text": "Patient endurance in sickness is the queen of virtues. The proof is Job."
+    },
+    {
+     "at": "OLY 2:3",
+     "text": "Not Job’s lament but St. Paul’s choice is her pattern. Lazarus, Timothy and Paul himself. A life in bed is not an idle life."
+    },
+    {
+     "at": "OLY 2:4",
+     "text": "She is not to neglect the cure. He has survived everything. The treatise he sends. Longer letters when she is well. Last comforts."
+    }
+   ],
+   "refs": [],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.L2.where",
+   "at": "OLY 2",
+   "level": 2,
+   "kind": "note",
+   "title": "Letter 2: where he is, and how he is",
+   "text": [
+    "He writes in the Armenian winter, and by now he has been moved more than once.",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "2:4",
+      "words": "what I endured after my arrival here, after my removal from Cucusus, and after my sojourn in Arabissus.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 2:4",
+      "own": true
+     }
+    },
+    "He lives shut in one room, with a fire always burning. Robbers have attacked more than once. He is short of food and has no bath. And yet:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "2:4",
+      "words": "Yet I have survived all these things, and now I am in sound health, and great security",
+      "source": "chrysostom-olympias",
+      "at": "OLY 2:4",
+      "own": true
+     }
+    },
+    "He tells her all this so that she will stop fearing for him, and take heart for herself."
+   ],
+   "refs": [
+    "OLY 2:1",
+    "OLY 2:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.L3.treatise",
+   "at": "OLY 2",
+   "level": 3,
+   "kind": "note",
+   "title": "Letter 2: beside the treatise he sent with it",
+   "text": [
+    "With this letter went a treatise, and the letter, he says, argues the same thing.",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "2:4",
+      "words": "I sent you the treatise which I have lately written, that “no one can harm the man who does not injure himself,” and the letter which I now send your honour contends for the same position.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 2:4",
+      "own": true
+     }
+    },
+    "The treatise sets out at length what the letter says in brief. Lazarus, who is in paragraph 3 of the letter, is there too:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "No One Can Harm the Man Who Does Not Injure Himself",
+      "place": "section 4",
+      "words": "Again what harm was done to Lazarus by his disease, and sores, and poverty and dearth of protectors? Were they not the reasons why garlands of victory were more abundantly woven for him?",
+      "source": "no-one-can-harm",
+      "at": "No One Can Harm 4"
+     }
+    },
+    "And so is St. Paul:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "No One Can Harm the Man Who Does Not Injure Himself",
+      "place": "section 11",
+      "words": "Did he not experience innumerable storms of trial? And in what respect was he injured by them? Was he not crowned with victory all the more in consequence,—because he suffered hunger, because he was consumed with cold and nakedness, because he was often tortured with the scourge, because he was stoned, because he was cast into the sea?",
+      "source": "no-one-can-harm",
+      "at": "No One Can Harm 11"
+     }
+    },
+    "The treatise keeps one distinction with care. It does not say that no one does wrong. It says that the wrong does not reach the soul of the one who suffers it:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "No One Can Harm the Man Who Does Not Injure Himself",
+      "place": "section 4",
+      "words": "For I did not say that no one injures, but that no one is injured.",
+      "source": "no-one-can-harm",
+      "at": "No One Can Harm 4"
+     }
+    },
+    "The letter differs from the treatise in one thing. The treatise argues with a crowd. The letter is written to one sick friend, and it begins with physicians."
+   ],
+   "refs": [
+    "OLY 2:3",
+    "OLY 2:4"
+   ],
+   "anchored": false,
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 2, he says he has sent her his treatise that no one can harm the man who does not injure himself. What does that treatise teach, and how did the Fathers understand it?"
+   ],
+   "sources": [
+    "no-one-can-harm"
+   ]
+  },
+  {
+   "id": "OLY.2.L4.treatise",
+   "at": "OLY 2",
+   "level": 4,
+   "kind": "background",
+   "title": "Letter 2: the treatise",
+   "text": [
+    "The translator, Stephens, introduces the treatise in a sentence:",
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Introduction to the treatise",
+      "place": "",
+      "words": "This very beautiful treatise was composed when St. Chrysostom was in exile, probably not long before his death, and was sent with a letter to his great friend the deaconess Olympias in Constantinople.",
+      "source": "stephens",
+      "at": "Introduction to the Treatise"
+     }
+    },
+    "He asked her to “go over it constantly”, and to “recite it aloud” if her health allowed. It stands in the same volume as the letters, and is quoted at level 3."
+   ],
+   "refs": [
+    "OLY 2:4"
+   ],
+   "anchored": false,
+   "sources": [
+    "stephens"
+   ]
+  },
+  {
+   "id": "OLY.2.1.L1.reflection",
+   "at": "OLY 2:1",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 1: a sentence to begin with",
+   "text": [
+    "He calls her sorrow a wound. A wound is something to be tended, and he sets himself to tend it. He has said these things to her before, in person and by letter, and is not tired of saying them again. Some comfort has to be said many times before it can be heard."
+   ],
+   "refs": [
+    "OLY 2:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "2:1",
+    "words": "listen once more whilst I try to heal the wounds of thy despondency",
+    "source": "chrysostom-olympias",
+    "at": "OLY 2:1",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.2.1.L1.question",
+   "at": "OLY 2:1",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 1: one question",
+   "text": [
+    "Is there a word of comfort you have needed to hear more than once?"
+   ],
+   "refs": [
+    "OLY 2:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.1.L2.steps",
+   "at": "OLY 2:1",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 1: his winter, her health, and her sorrow named",
+   "text": [
+    "He begins with himself, to quiet her fear for him, and then turns to her."
+   ],
+   "items": [
+    {
+     "at": "OLY 2:1",
+     "text": "The winter is “only what it is wont to be in Armenia”. He keeps a fire, sets screens about his room, uses many rugs and stays indoors."
+    },
+    {
+     "at": "OLY 2:1",
+     "text": "Then her: he begs her, “as a very great favour”, to attend to her bodily health, because “dejection causes sickness”."
+    },
+    {
+     "at": "OLY 2:1",
+     "text": "She is to “employ various and skilled physicians” and to take their medicines."
+    },
+    {
+     "at": "OLY 2:1",
+     "text": "He tells of a drug that Syncletion sent him and what it did for him, asks her to try it, and hopes the Count Theophilus will send more. This is one sick friend’s news to another. These helps do not commend the remedy."
+    },
+    {
+     "at": "OLY 2:1",
+     "text": "He is better than he was last year, and she would be better too with care."
+    },
+    {
+     "at": "OLY 2:1",
+     "text": "Then he names her sorrow plainly, and asks: “Are you ignorant how great a reward even of sickness awaits one who has a thankful spirit?”"
+    },
+    {
+     "at": "OLY 2:1",
+     "text": "He will say again what he has often said: “to me indeed is not grievous, and for you it is safe.”"
+    }
+   ],
+   "refs": [
+    "OLY 2:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.1.L2.questions",
+   "at": "OLY 2:1",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 1: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "The letter opens “Do not be anxious on my behalf”, before a word about her. Why begin there?"
+    },
+    {
+     "text": "“dejection causes sickness”. What does the paragraph ask for the body, and what for the sorrow?"
+    }
+   ],
+   "refs": [
+    "OLY 2:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.1.L3.scripture",
+   "at": "OLY 2:1",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 1: the verse he quotes, beside the Bible",
+   "text": [
+    "He ends the paragraph with words of Scripture, saying only “it is said”.",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "2:1",
+      "words": "“to me indeed is not grievous, and for you it is safe.”",
+      "source": "chrysostom-olympias",
+      "at": "OLY 2:1",
+      "own": true,
+      "voice": ""
+     }
+    },
+    "They are St. Paul’s, to the Philippians. Here is the whole verse in the King James Bible:",
+    {
+     "quote": {
+      "who": "St. Paul",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "PHP 3:1",
+      "words": "Finally, my brethren, rejoice in the Lord. To write the same things to you, to me indeed is not grievous, but for you it is safe."
+     }
+    },
+    "St. John quotes the reason for saying a thing again. In St. Paul the thing said again is “rejoice in the Lord”. So the verse suits him twice over: he too is repeating himself, and what he repeats is a call to joy."
+   ],
+   "refs": [
+    "OLY 2:1"
+   ],
+   "anchored": false,
+   "sources": [
+    "kjv"
+   ]
+  },
+  {
+   "id": "OLY.2.1.L3.cassian",
+   "at": "OLY 2:1",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 1: another Father on dejection",
+   "text": [
+    "St. John Cassian, who had been St. John Chrysostom’s deacon, wrote for monks about the same trouble. He also treats it as a sickness to be healed:",
+    {
+     "quote": {
+      "who": "St. John Cassian",
+      "work": "Institutes",
+      "place": "9.2",
+      "words": "Wherefore if we are anxious to exert ourselves lawfully in the struggle of our spiritual combat we ought with no less care to set about healing this malady also.",
+      "source": "cassian-monks",
+      "at": "Institutes 9.2"
+     }
+    },
+    "He describes what it does: it takes away gladness in prayer and comfort in reading.",
+    {
+     "quote": {
+      "who": "St. John Cassian",
+      "work": "Institutes",
+      "place": "9.1",
+      "words": "It does not allow it to say its prayers with its usual gladness of heart, nor permit it to rely on the comfort of reading the sacred writings",
+      "source": "cassian-monks",
+      "at": "Institutes 9.1"
+     }
+    },
+    "And his remedy is close to St. John’s in these letters: hope, and the mind kept on what is promised.",
+    {
+     "quote": {
+      "who": "St. John Cassian",
+      "work": "Institutes",
+      "place": "9.13",
+      "words": "We should then be able to expel this most injurious passion from our hearts, so that by spiritual meditation we may keep our mind constantly occupied with hope of the future and contemplation of the promised blessedness.",
+      "source": "cassian-monks",
+      "at": "Institutes 9.13"
+     }
+    },
+    "Cassian writes a rule for monks in health. St. John writes to a friend who is ill, and so begins where Cassian does not: “employ various and skilled physicians”."
+   ],
+   "refs": [
+    "OLY 2:1"
+   ],
+   "anchored": false,
+   "check": "That Cassian had been St. John Chrysostom’s deacon is not from a book quoted here.",
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 2, he says that dejection causes sickness. What did the Fathers, such as St. John Cassian, teach about dejection and its healing?"
+   ],
+   "sources": [
+    "cassian-monks"
+   ]
+  },
+  {
+   "id": "OLY.2.1.L3.questions",
+   "at": "OLY 2:1",
+   "level": 3,
+   "kind": "questions",
+   "title": "Paragraph 1: harder questions",
+   "text": [],
+   "items": [
+    {
+     "text": "He calls his repeated counsel “incantations”. Why might a healing word need to be said over and over?"
+    },
+    {
+     "text": "She has “not derived any benefit” from his letters, and yet another is written. What does that show about how comfort works?"
+    }
+   ],
+   "refs": [
+    "OLY 2:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.2.L1.reflection",
+   "at": "OLY 2:2",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 2: a sentence to begin with",
+   "text": [
+    "He does not tell her that her illness is a small thing. He tells her it is the heaviest trial there is, heavier than loss or exile, and that to bear it patiently is the highest of the virtues. So a person who is ill and bears it is doing something great, even on a day when nothing else is done."
+   ],
+   "refs": [
+    "OLY 2:2"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "2:2",
+    "words": "Nothing, Olympias, redounds so much to the credit of any one as patient endurance in suffering.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 2:2",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.2.2.L1.question",
+   "at": "OLY 2:2",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 2: one question",
+   "text": [
+    "Whom have you known who bore a long illness with patience? What did you see in them?"
+   ],
+   "refs": [
+    "OLY 2:2"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.2.L2.steps",
+   "at": "OLY 2:2",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 2: patience in sickness, and Job",
+   "text": [
+    "One claim, and one proof. The man he means is Job, whom he names at the start of paragraph 3."
+   ],
+   "items": [
+    {
+     "at": "OLY 2:2",
+     "text": "The claim: patient endurance is “the queen of virtues, and the perfection of crowns”."
+    },
+    {
+     "at": "OLY 2:2",
+     "text": "He runs through what people count hard: loss of goods and honours, exile, toil, prison, abuse, the loss of children, enemies, death itself. None is “so oppressive as infirmity of body”."
+    },
+    {
+     "at": "OLY 2:2",
+     "text": "The proof is “the greatest hero of endurance”. His herds, his flocks and his shepherds were destroyed, and then all his children at once, at a feast."
+    },
+    {
+     "at": "OLY 2:2",
+     "text": "Through all that he was not “tortured by despondency”, and scarcely seemed to feel it, “save so far as he was a man and a father”."
+    },
+    {
+     "at": "OLY 2:2",
+     "text": "But when sickness and sores came, he lamented. So she may know “how this kind of suffering is more severe than all others, and this form of patience the highest of all”."
+    },
+    {
+     "at": "OLY 2:2",
+     "text": "The devil knew it too. That is the meaning, he says, of “skin for skin”. Beaten in this last contest, the devil “hid his face and retreated”."
+    }
+   ],
+   "refs": [
+    "OLY 2:2",
+    "OLY 2:3"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.2.L2.questions",
+   "at": "OLY 2:2",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 2: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "The death of Job’s children is told at length, down to the “last words” a father could not hear. Why, to a woman who is ill?"
+    },
+    {
+     "text": "“save so far as he was a man and a father”: what does this allow to Job, and to anyone who grieves?"
+    }
+   ],
+   "refs": [
+    "OLY 2:2",
+    "OLY 2:3"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.2.L3.scripture",
+   "at": "OLY 2:2",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 2: Job in the Bible",
+   "text": [
+    "The story is told here in St. John’s own way, of “the greatest hero of endurance”. Here is the place itself. When the last news came, Job did grieve, and worshipped:",
+    {
+     "quote": {
+      "who": "The book of Job",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "JOB 1:20-22",
+      "words": "Then Job arose, and rent his mantle, and shaved his head, and fell down upon the ground, and worshipped, And said, Naked came I out of my mother’s womb, and naked shall I return thither: the LORD gave, and the LORD hath taken away; blessed be the name of the LORD. In all this Job sinned not, nor charged God foolishly."
+     }
+    },
+    "The words “skin for skin” are the accuser’s:",
+    {
+     "quote": {
+      "who": "The book of Job",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "JOB 2:4-5",
+      "words": "And Satan answered the LORD, and said, Skin for skin, yea, all that a man hath will he give for his life. But put forth thine hand now, and touch his bone and his flesh, and he will curse thee to thy face."
+     }
+    },
+    "And this is how the apostle James sums up the whole story. It ends in mercy:",
+    {
+     "quote": {
+      "who": "St. James",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "JAS 5:11",
+      "words": "Behold, we count them happy which endure. Ye have heard of the patience of Job, and have seen the end of the Lord; that the Lord is very pitiful, and of tender mercy."
+     }
+    }
+   ],
+   "refs": [
+    "OLY 2:2",
+    "OLY 2:3"
+   ],
+   "anchored": false,
+   "video": [
+    "Book of Job Orthodox Christian teaching"
+   ],
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 2, he calls patience in sickness the queen of virtues and gives Job as the proof. How did St. John Chrysostom and other Fathers read the book of Job?"
+   ],
+   "sources": [
+    "kjv"
+   ]
+  },
+  {
+   "id": "OLY.2.2.L3.questions",
+   "at": "OLY 2:2",
+   "level": 3,
+   "kind": "questions",
+   "title": "Paragraph 2: harder questions",
+   "text": [],
+   "items": [
+    {
+     "text": "He ranks sickness above death itself as the heaviest of trials. What in Job’s story does he build that on?"
+    },
+    {
+     "text": "Job “scarcely seemed to feel the things which had happened”. The Bible shows him tearing his mantle and falling to the ground. How do the two fit together?"
+    }
+   ],
+   "refs": [
+    "OLY 2:2",
+    "OLY 2:3"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.3.L1.reflection",
+   "at": "OLY 2:3",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 3: a sentence to begin with",
+   "text": [
+    "She was confined to her bed. From his answer, it seems she counted such a life idle. He will not have it. To bear illness day after day, he says, is harder than much that looks like work. A day in bed, patiently borne, is not a wasted day."
+   ],
+   "refs": [
+    "OLY 2:3"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "2:3",
+    "words": "Therefore even if you remain at home, and are set fast in bed, do not consider your life an idle one",
+    "source": "chrysostom-olympias",
+    "at": "OLY 2:3",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.2.3.L1.question",
+   "at": "OLY 2:3",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 3: one question",
+   "text": [
+    "What would change if a day of weakness, patiently borne, were counted as a day’s work?"
+   ],
+   "refs": [
+    "OLY 2:3"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.3.L2.steps",
+   "at": "OLY 2:3",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 3: Lazarus, Timothy and Paul; a life in bed",
+   "text": [
+    "This is the paragraph that needs most care. He turns to what she had written of herself, and says:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "2:3",
+      "words": "Think not however that it is an excuse to justify you in desiring death, that Job desired it, not being able to bear his sufferings.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 2:3",
+      "own": true
+     }
+    },
+    "Anyone who has such thoughts should tell their priest, and a doctor, and someone they trust, without delay.",
+    "He speaks as her pastor, and he does not stay on blame. See where he goes next."
+   ],
+   "items": [
+    {
+     "at": "OLY 2:3",
+     "text": "Job is not her pattern now. Job lived before the law, the prophets and grace; more has been given since, and more is asked."
+    },
+    {
+     "at": "OLY 2:3",
+     "text": "Her pattern is St. Paul. To be with Christ is far better, but to stay is “more necessary for your sake”. One stays for the sake of others."
+    },
+    {
+     "at": "OLY 2:3",
+     "text": "Three pictures of what affliction does: garlands multiplied, gold purified by heat, a merchant whose longer voyage brings the larger freight."
+    },
+    {
+     "at": "OLY 2:3",
+     "text": "Her present labour, bodily infirmity, is “higher than all which you have undergone”."
+    },
+    {
+     "at": "OLY 2:3",
+     "text": "Lazarus did none of the great deeds of the patriarch, and yet came to his bosom, because “he cheerfully endured poverty, and infirmity, and friendlessness”."
+    },
+    {
+     "at": "OLY 2:3",
+     "text": "Suffering bravely borne is “a bright wreath of victory for the just”, and for those who have sinned a means of purification. He gives two places from St. Paul for the second. (Level 3 sets them out, with a note.)"
+    },
+    {
+     "at": "OLY 2:3",
+     "text": "Job was “more illustrious after it than before”. Timothy, good as he was, was often ill, and was left so."
+    },
+    {
+     "at": "OLY 2:3",
+     "text": "St. Paul himself had his thorn, asked many times to be freed, was not, and “rejoiced at the things which happened unto him”."
+    },
+    {
+     "at": "OLY 2:3",
+     "text": "So: “do not consider your life an idle one”."
+    }
+   ],
+   "refs": [
+    "OLY 2:3"
+   ],
+   "anchored": false,
+   "terms": [
+    "philosophy"
+   ]
+  },
+  {
+   "id": "OLY.2.3.L2.questions",
+   "at": "OLY 2:3",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 3: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "Lazarus “cheerfully endured”. What, in this paragraph, had Lazarus not done?"
+    },
+    {
+     "text": "Timothy was a good man and was often ill. What does St. John draw from that for Olympias?"
+    }
+   ],
+   "refs": [
+    "OLY 2:3"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.3.L3.paul",
+   "at": "OLY 2:3",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 3: St. Paul’s choice, beside the Bible",
+   "text": [
+    "Against her wish to be gone he sets St. Paul.",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "2:3",
+      "words": "“To depart and to be with Christ is far better, but to abide in the flesh is more necessary for your sake.”",
+      "source": "chrysostom-olympias",
+      "at": "OLY 2:3",
+      "own": true,
+      "voice": ""
+     }
+    },
+    "In the King James Bible:",
+    {
+     "quote": {
+      "who": "St. Paul",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "PHP 1:23-24",
+      "words": "For I am in a strait betwixt two, having a desire to depart, and to be with Christ; which is far better: Nevertheless to abide in the flesh is more needful for you."
+     }
+    },
+    "St. Paul’s longing was for Christ, and he set it below the need of his people. St. John gives her the same measure. And there were people who needed her. The historian Sozomen tells what her help did, even then:",
+    {
+     "quote": {
+      "who": "Sozomen",
+      "work": "Ecclesiastical History",
+      "place": "8.27",
+      "words": "He possessed ample pecuniary resources, and being besides liberally supplied with money by Olympias, the deaconess, and others, he purchased the liberty of many captives from the Isaurian robbers, and restored them to their families.",
+      "source": "sozomen",
+      "at": "Ecclesiastical History 8.27"
+     }
+    },
+    "Captives went home to their families because she was alive to send help.",
+    "Anyone who has such thoughts should tell their priest, and a doctor, and someone they trust, without delay."
+   ],
+   "refs": [
+    "OLY 2:3"
+   ],
+   "anchored": false,
+   "sources": [
+    "kjv",
+    "sozomen"
+   ]
+  },
+  {
+   "id": "OLY.2.3.L3.sickness",
+   "at": "OLY 2:3",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 3: sickness, sin, and the just",
+   "text": [
+    "This place is easily misread. Here are his own words:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "2:3",
+      "words": "For it is a bright wreath of victory for the just, shining far above the brightness of the sun, and it is the greatest means of purification for those who have sinned.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 2:3",
+      "own": true
+     }
+    },
+    "He speaks of two kinds of people. For the second he cites St. Paul, twice. In the King James Bible:",
+    {
+     "quote": {
+      "who": "St. Paul",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "1CO 5:5",
+      "words": "To deliver such an one unto Satan for the destruction of the flesh, that the spirit may be saved in the day of the Lord Jesus."
+     }
+    },
+    {
+     "quote": {
+      "who": "St. Paul",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "1CO 11:30-32",
+      "words": "For this cause many are weak and sickly among you, and many sleep. For if we would judge ourselves, we should not be judged. But when we are judged, we are chastened of the Lord, that we should not be condemned with the world."
+     }
+    },
+    "Even there, his point is rescue: “that we should not be condemned”. But it is with the first kind, the just, that he counts Olympias. The people he sets beside her are Job, Timothy and St. Paul. Nowhere in this letter does he tell her that she is ill because she sinned.",
+    "Nor may a reader say it of anyone. When the disciples reasoned so about a blind man, the Lord refused it:",
+    {
+     "quote": {
+      "who": "The Lord, in St. John",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "JHN 9:2-3",
+      "words": "And his disciples asked him, saying, Master, who did sin, this man, or his parents, that he was born blind? Jesus answered, Neither hath this man sinned, nor his parents: but that the works of God should be made manifest in him."
+     }
+    },
+    "What St. John gives her is this: illness patiently borne is a crown."
+   ],
+   "refs": [
+    "OLY 2:3"
+   ],
+   "anchored": false,
+   "check": "This help touches doctrine: how sickness, sin and healing stand to one another. It gives St. John’s words and the Scriptures he cites, and draws no rule from them for anyone’s illness. A priest should be asked.",
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 2, he says that sickness bravely borne is a crown for the just and a purification for sinners. How does the Orthodox Church understand sickness and suffering?"
+   ],
+   "sources": [
+    "kjv"
+   ]
+  },
+  {
+   "id": "OLY.2.3.L3.thorn",
+   "at": "OLY 2:3",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 3: Timothy’s stomach and Paul’s thorn, beside the Bible",
+   "text": [
+    "Two places from St. Paul close the paragraph. The first is plain:",
+    {
+     "quote": {
+      "who": "St. Paul",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "1TI 5:23",
+      "words": "Drink no longer water, but use a little wine for thy stomach’s sake and thine often infirmities."
+     }
+    },
+    "St. John draws from it that a holy man may be left in his illness, and be none the less holy. The second:",
+    {
+     "quote": {
+      "who": "St. Paul",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "2CO 12:7-9",
+      "words": "And lest I should be exalted above measure through the abundance of the revelations, there was given to me a thorn in the flesh, the messenger of Satan to buffet me, lest I should be exalted above measure. For this thing I besought the Lord thrice, that it might depart from me. And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me."
+     }
+    },
+    "St. John takes the thorn to be St. Paul’s beatings, chains and prisons, and explains “thrice” as many times. The answer St. Paul received is not quoted in this letter. It is in letter 1:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "1:5",
+      "words": "“my grace is sufficient for thee, for my strength is made perfect in weakness.”",
+      "source": "chrysostom-olympias",
+      "at": "OLY 1:5",
+      "own": true,
+      "voice": ""
+     }
+    },
+    "So the paragraph ends where St. Paul ended: he “held his peace, and rejoiced”."
+   ],
+   "refs": [
+    "OLY 2:3",
+    "OLY 1:5"
+   ],
+   "anchored": false,
+   "sources": [
+    "kjv"
+   ]
+  },
+  {
+   "id": "OLY.2.3.L3.questions",
+   "at": "OLY 2:3",
+   "level": 3,
+   "kind": "questions",
+   "title": "Paragraph 3: harder questions",
+   "text": [],
+   "items": [
+    {
+     "text": "“more is demanded from us than from those who lived then”, because grace has been given. Is that a burden, or a comfort, or both?"
+    },
+    {
+     "text": "St. Luke’s parable does not describe how Lazarus bore his sores. St. John says “cheerfully”. Why might he read it so?"
+    },
+    {
+     "text": "St. Paul prayed many times and was not relieved. What, in St. John’s account, did he learn?"
+    }
+   ],
+   "refs": [
+    "OLY 2:3"
+   ],
+   "anchored": false,
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 2, paragraph 3, he sets Lazarus, Timothy and St. Paul’s thorn before a sick woman. How did the Fathers explain St. Paul’s thorn in the flesh?"
+   ]
+  },
+  {
+   "id": "OLY.2.3.L4.thorn",
+   "at": "OLY 2:3",
+   "level": 4,
+   "kind": "background",
+   "title": "Paragraph 3: the translator on the thorn",
+   "text": [
+    "Stephens, the translator, adds a note of his own on the thorn. He reads it differently from St. John:",
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Notes on the Letters to Olympias",
+      "place": "2:3",
+      "words": "The word rendered “thorn” more properly signifies a “stake;” and the expression, especially when compared with Gal. iv. 14, would rather seem to indicate some painful bodily infirmity, perhaps weakness of eyesight (see Gal. iv. 19) than the indignities to which he was subjected.",
+      "source": "stephens",
+      "at": "Notes on the Letters to Olympias 2:3"
+     }
+    },
+    "On Stephens’s reading the thorn was itself an illness, which would bring St. Paul nearer still to Olympias. The helps do not choose between the two."
+   ],
+   "refs": [
+    "OLY 2:3"
+   ],
+   "anchored": false,
+   "sources": [
+    "stephens"
+   ]
+  },
+  {
+   "id": "OLY.2.4.L1.reflection",
+   "at": "OLY 2:4",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 4: a sentence to begin with",
+   "text": [
+    "After all his reasons, he gives her one plain comfort: he is alive, and he is well. Sometimes that is what a sorrowing friend most needs. It is not an argument. It is news that someone she loves is safe. He asks her to count it “the crown of your consolation”."
+   ],
+   "refs": [
+    "OLY 2:4"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "2:4",
+    "words": "Deem it then no small consolation that I am alive, and in good health",
+    "source": "chrysostom-olympias",
+    "at": "OLY 2:4",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.2.4.L1.question",
+   "at": "OLY 2:4",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 4: one question",
+   "text": [
+    "What plain piece of good news could be counted today as a consolation?"
+   ],
+   "refs": [
+    "OLY 2:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.4.L2.steps",
+   "at": "OLY 2:4",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 4: the cure, the treatise, and letters withheld",
+   "text": [
+    "The paragraph opens by joining two things:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "2:4",
+      "words": "Do not then now desire death, nor neglect the means of cure; for indeed this would not be safe.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 2:4",
+      "own": true
+     }
+    },
+    "Anyone who has such thoughts should tell their priest, and a doctor, and someone they trust, without delay.",
+    "In one breath he forbids her to give up and tells her to seek her cure. The rest of the paragraph is reasons for hope."
+   ],
+   "items": [
+    {
+     "at": "OLY 2:4",
+     "text": "Care of the body has an apostle’s word behind it: St. Paul told Timothy to take care of himself."
+    },
+    {
+     "at": "OLY 2:4",
+     "text": "If it is their separation that grieves her, she is to “expect release from this”. His reason: had it not been meant, he would not have lived through what he has."
+    },
+    {
+     "at": "OLY 2:4",
+     "text": "What he has lived through: the journey, Cucusus, Arabissus, the cold, robbers, want. “Yet I have survived all these things”."
+    },
+    {
+     "at": "OLY 2:4",
+     "text": "So she is to shake off despondency, and not to “exact inordinate and cruel penances” from herself."
+    },
+    {
+     "at": "OLY 2:4",
+     "text": "He has sent a treatise. She is to go over it constantly, aloud if she can: “it may prove an effectual remedy for you”."
+    },
+    {
+     "at": "OLY 2:4",
+     "text": "A friend’s bargain: fewer letters while she will not try to get well, and when she is well, letters “exceeding the limits of former communications”. He will judge by her health, since she herself traced her sickness to her sorrow."
+    },
+    {
+     "at": "OLY 2:4",
+     "text": "Last comforts. He is alive and well. Her household is not desolate: it has “a higher place assigned to it in Heaven”."
+    },
+    {
+     "at": "OLY 2:4",
+     "text": "He is grieved over a monk, and turns even that to her praise: how much they deserve “who bravely hold their ground”. (Level 4 has the translator’s note on the monk.)"
+    }
+   ],
+   "refs": [
+    "OLY 2:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.4.L2.questions",
+   "at": "OLY 2:4",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 4: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "What reasons does he give her for hope?"
+    },
+    {
+     "text": "He makes his long letters wait on her recovery. Is that hardness, or something else? What in the paragraph shows which?"
+    }
+   ],
+   "refs": [
+    "OLY 2:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.4.L3.penances",
+   "at": "OLY 2:4",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 4: “cruel penances”, and letter 4",
+   "text": [
+    "One phrase here opens a door into another letter.",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "2:4",
+      "words": "do not exact inordinate and cruel penances from yourself",
+      "source": "chrysostom-olympias",
+      "at": "OLY 2:4",
+      "own": true
+     }
+    },
+    "He does not say what she was doing to herself. But in letter 4 her own words are given, and they show the same turn of mind, in thought if not in deed:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:4",
+      "words": "I am generally occupied in thinking how to increase my affliction.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:4",
+      "own": true,
+      "voice": "Olympias"
+     }
+    },
+    "His answer in both letters is the same. Sorrow is not to be fed. She is to be as gentle with herself as he is with her; and he, though he pleads and bargains, never stops writing."
+   ],
+   "refs": [
+    "OLY 2:4",
+    "OLY 4:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.4.L3.questions",
+   "at": "OLY 2:4",
+   "level": 3,
+   "kind": "questions",
+   "title": "Paragraph 4: harder questions",
+   "text": [],
+   "items": [
+    {
+     "text": "“do not show me words but facts”. What does he want to see, and why will words not do?"
+    },
+    {
+     "text": "Of their meeting again he writes: “I am sure that it really will be the case”. The level 4 help on his exile tells how his life ended. What in his comfort stands, whatever came after?"
+    }
+   ],
+   "refs": [
+    "OLY 2:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.2.4.L4.pelagius",
+   "at": "OLY 2:4",
+   "level": 4,
+   "kind": "background",
+   "title": "Paragraph 4: Pelagius the monk",
+   "text": [
+    "Near the end he names a grief of his own.",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "2:4",
+      "words": "I was grievously distressed on account of Pelagius the monk.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 2:4",
+      "own": true
+     }
+    },
+    "The letter does not say what had happened. The translator’s note explains why this cannot be the Pelagius of later controversy:",
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Notes on the Letters to Olympias",
+      "place": "2:4",
+      "words": "If Pelagius the heresiarch were the person here alluded to, this would be the earliest historical notice of him. But as Pelagius was in Rome from 401 to 409, during which period he is mentioned with respect by his contemporaries, and this letter must have been written not later than 405 or 406, the identification is impossible.",
+      "source": "stephens",
+      "at": "Notes on the Letters to Olympias 2:4"
+     }
+    },
+    "So who he was is not known, and the helps do not guess. The dates in the note are Stephens’s. What St. John does with his grief is plain: if even monks may fall, those who stand firm, as Olympias does, deserve the more."
+   ],
+   "refs": [
+    "OLY 2:4"
+   ],
+   "anchored": false,
+   "sources": [
+    "stephens"
+   ]
+  },
+  {
+   "id": "OLY.3.L1.reflection",
+   "at": "OLY 3",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Letter 3: a sentence to begin with",
+   "text": [
+    "In this letter the storm is his own. For two months of the winter he was so ill that he calls it “the very gates of death”. Now he is coming into harbour, and his first thought is of her: he is glad that her servants found him well enough to send good news and mean it."
+   ],
+   "refs": [
+    "OLY 3:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "3:1",
+    "words": "I am very glad that thy servants have met me just as I am anchoring at last in harbour.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 3:1",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.3.L1.question",
+   "at": "OLY 3",
+   "level": 1,
+   "kind": "question",
+   "title": "Letter 3: one question",
+   "text": [
+    "To whom would you want to send word first, when you came through something hard?"
+   ],
+   "refs": [
+    "OLY 3:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.3.L2.written",
+   "at": "OLY 3",
+   "level": 2,
+   "kind": "note",
+   "title": "Letter 3: what she seems to have written, and where he is",
+   "text": [
+    "Her servants came to him, and letters from her. From his answer, two things were in them or were told him by others.",
+    "He does not name the place he writes from. It has been a hard winter, spent in one room, and spring has come. He speaks of “my present loneliness”."
+   ],
+   "items": [
+    {
+     "at": "OLY 3:1",
+     "text": "From his answer, she had been very ill, “brought to the verge of death”, and had recovered."
+    },
+    {
+     "at": "OLY 3:1",
+     "text": "From his answer, she had called her troubles “an idle tale”, and her illness with them. This is what delights him. It is very near his own phrase in letter 1, “idle tales”."
+    },
+    {
+     "at": "OLY 3:1",
+     "text": "From his answer, their separation still weighed on her."
+    }
+   ],
+   "refs": [
+    "OLY 3:1",
+    "OLY 1:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.3.L2.turns",
+   "at": "OLY 3",
+   "level": 2,
+   "kind": "outline",
+   "title": "Letter 3: how the letter turns",
+   "text": [
+    "The book prints it as one numbered paragraph with a single break. The helps follow that break."
+   ],
+   "items": [
+    {
+     "at": "OLY 3:1",
+     "text": "First half. His illness through the winter; the spring; then the news of her illness and her recovery."
+    },
+    {
+     "at": "OLY 3:1",
+     "text": "Second half. His joy at her courage, with picture after picture: a tower and a haven, a ship at ease in the storm, a wrestler crowned in every bout."
+    }
+   ],
+   "refs": [],
+   "anchored": false
+  },
+  {
+   "id": "OLY.3.L3.beside",
+   "at": "OLY 3",
+   "level": 3,
+   "kind": "note",
+   "title": "Letter 3: beside letter 1: two pictures of one storm",
+   "text": [
+    "In letter 1 he painted a storm, and she was among those cast down by it:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "1:1",
+      "words": "the pilots seated on the deck, clasping their knees with their hands instead of grasping the rudder, bewailing the hopelessness of their situation with sharp cries and bitter lamentations",
+      "source": "chrysostom-olympias",
+      "at": "OLY 1:1",
+      "own": true
+     }
+    },
+    "In this letter the storm is back, with nearly the same waves, and even with sailors floating dead upon the water. But now someone is sailing through it:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "3:1",
+      "words": "setting the sails of patience, float on with great serenity, as if it was noonday, and calm weather, and a favourable breeze wafting you on",
+      "source": "chrysostom-olympias",
+      "at": "OLY 3:1",
+      "own": true
+     }
+    },
+    "Read in the book’s order, the sea has not changed and she has. In the first letter he tells her who the pilot is. In this one she is steering, with virtue “as a rudder”.",
+    "Which of the two was written first, the letters do not say. In the book’s order she is low again in letter 4 and glad in letter 5. Her courage was not won once and for all, and he does not write as if it were."
+   ],
+   "refs": [
+    "OLY 3:1",
+    "OLY 1:1",
+    "OLY 4:1",
+    "OLY 5:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.3.L4.philosophy",
+   "at": "OLY 3",
+   "level": 4,
+   "kind": "background",
+   "title": "Letter 3: “philosophy”",
+   "text": [
+    "He calls her courage “a proof of the most finished philosophy”, and speaks of “the power of a philosophic soul”. He does not mean book-learning. The translator, Stephens, explains the word as he uses it:",
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Notes on the Letters to Olympias",
+      "place": "3:1",
+      "words": "in the sense of Christian training and moral discipline.",
+      "source": "stephens",
+      "at": "Notes on the Letters to Olympias 3:1"
+     }
+    },
+    "So what he praises is a trained life. That is why the pictures he chooses are of people who have practised something for years: the sailor and the wrestler."
+   ],
+   "refs": [
+    "OLY 3:1"
+   ],
+   "anchored": false,
+   "terms": [
+    "philosophy"
+   ],
+   "sources": [
+    "stephens"
+   ]
+  },
+  {
+   "id": "OLY.3.1b.L1.reflection",
+   "at": "OLY 3:1",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 1, first half: a sentence to begin with",
+   "text": [
+    "Two months in bed, in smoke and cold, without sleep. He did all he could, and nothing helped. Then the weather turned a little, and it was over. He makes no lesson of it. He only tells her, so that she can be glad: it lifted, and I am better."
+   ],
+   "refs": [
+    "OLY 3:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "3:1",
+    "words": "For as soon as spring approached, and a little change in the temperature took place, all my troubles spontaneously vanished.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 3:1",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.3.1b.L1.question",
+   "at": "OLY 3:1",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 1, first half: one question",
+   "text": [
+    "Do you remember a trouble that lifted by itself, when you had given up trying to shake it off?"
+   ],
+   "refs": [
+    "OLY 3:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.3.1b.L2.steps",
+   "at": "OLY 3:1",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 1, first half: two months ill, and well again",
+   "text": [
+    "The worst is told only when it is past: “from all of them I am now relieved”."
+   ],
+   "items": [
+    {
+     "at": "OLY 3:1",
+     "text": "He is “anchoring at last in harbour”, and glad that her servants did not come while he was still at sea. Then it would have been hard to deceive her “cautious spirit” with good news."
+    },
+    {
+     "at": "OLY 3:1",
+     "text": "The winter: “during the last two months I have been no better than one dead”. He had just enough life to feel it, and “day and dawn and noon were all one night to me”."
+    },
+    {
+     "at": "OLY 3:1",
+     "text": "What he tried: a fire, wraps, never leaving the one room. None of it kept off the cold."
+    },
+    {
+     "at": "OLY 3:1",
+     "text": "He stops himself: “not to distress thy mind by dwelling upon my miseries”. He is relieved of them all."
+    },
+    {
+     "at": "OLY 3:1",
+     "text": "He is still careful of what he eats."
+    },
+    {
+     "at": "OLY 3:1",
+     "text": "Then her illness. It gave him “no little concern” to hear how near to death she had been; but others had told him of her recovery before her own letters came."
+    }
+   ],
+   "refs": [
+    "OLY 3:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.3.1b.L2.questions",
+   "at": "OLY 3:1",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 1, first half: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "He says it would not have been easy to “deceive” her while he was ill. What does that show of how well the two knew each other?"
+    },
+    {
+     "text": "He describes his illness in full, and then says he will not dwell on it. Why tell her any of it?"
+    }
+   ],
+   "refs": [
+    "OLY 3:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.3.1c.L1.reflection",
+   "at": "OLY 3:1",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 1, second half: a sentence to begin with",
+   "text": [
+    "He is praising a woman whose body is weak and who is often ill. The contest that matters, he says, is not won by strong arms, and youth or age does not decide it. It is won in the spirit and the will. So it is open to anyone: the old, the sick, a child, someone who cannot leave the house."
+   ],
+   "refs": [
+    "OLY 3:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "3:1",
+    "words": "for the wrestlings of virtue do not depend upon age, or bodily strength, but only on the spirit and the disposition.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 3:1",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.3.1c.L1.question",
+   "at": "OLY 3:1",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 1, second half: one question",
+   "text": [
+    "Who has taught you courage without knowing it, from a small room or a sickbed?"
+   ],
+   "refs": [
+    "OLY 3:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.3.1c.L2.steps",
+   "at": "OLY 3:1",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 1, second half: his joy at her courage",
+   "text": [
+    "His joy, in one picture after another. Each says the same thing of her."
+   ],
+   "items": [
+    {
+     "at": "OLY 3:1",
+     "text": "What delights him is that she bears it all so bravely, and has called even her illness “an idle tale”."
+    },
+    {
+     "at": "OLY 3:1",
+     "text": "She is to the great city “like a tower, a haven, and a wall of defence”. Her example teaches men and women alike, “sitting all the while in a small house and confined chamber”."
+    },
+    {
+     "at": "OLY 3:1",
+     "text": "She is a ship on a calm course through the storm: “such is the force of virtue as a rudder”. Real sailors run for harbour. She sails on."
+    },
+    {
+     "at": "OLY 3:1",
+     "text": "Her strength is not of the soldiers’ kind, which guards only the body. It is “the power of a philosophic soul”."
+    },
+    {
+     "at": "OLY 3:1",
+     "text": "She fights demons and is not wounded. The blows aimed at her fall on those who aimed them."
+    },
+    {
+     "at": "OLY 3:1",
+     "text": "Often ill, she is more cheerful than the healthy. Insults do not press her down, and honours do not lift her up."
+    },
+    {
+     "at": "OLY 3:1",
+     "text": "Age and strength do not decide it: “women have been crowned victors, while men have been upset”."
+    },
+    {
+     "at": "OLY 3:1",
+     "text": "So he will not stop saying it: “I rejoice, and leap for joy”. Her courage is his comfort, and he hopes it may be hers, since their separation distresses her."
+    }
+   ],
+   "refs": [
+    "OLY 3:1"
+   ],
+   "anchored": false,
+   "terms": [
+    "philosophy"
+   ]
+  },
+  {
+   "id": "OLY.3.1c.L2.questions",
+   "at": "OLY 3:1",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 1, second half: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "How does someone who never leaves “a small house and confined chamber” come to strengthen a whole city?"
+    },
+    {
+     "text": "He uses three kinds of picture: a ship, a fortress, a contest. What does each say of her that the others do not?"
+    }
+   ],
+   "refs": [
+    "OLY 3:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.3.1c.L3.insensible",
+   "at": "OLY 3:1",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 1, second half: “insensible” to trouble",
+   "text": [
+    "One sentence here could be taken wrongly:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "3:1",
+      "words": "For not only to bear misfortunes bravely but to be actually insensible to them, to overlook them, and with such little exertion to wreathe your brows with the garland prize of patience",
+      "source": "chrysostom-olympias",
+      "at": "OLY 3:1",
+      "own": true
+     }
+    },
+    "He is praising what she has reached, and he is not laying it on anyone as a duty. Nor does he mean that a good person feels nothing. Of himself, when her letters were sad, he says:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:1",
+      "words": "Wherefore also I am very sorrowful and much distressed",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:1",
+      "own": true
+     }
+    },
+    "And when he praises Job, who bore more than anyone, he leaves room for a father’s grief:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "2:2",
+      "words": "scarcely seemed to feel the things which had happened, save so far as he was a man and a father.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 2:2",
+      "own": true
+     }
+    },
+    "What he admires in her is that trouble no longer rules her. None of these letters calls her tears a wrong. What he wants is that she should not spend her days in them."
+   ],
+   "refs": [
+    "OLY 3:1",
+    "OLY 4:1",
+    "OLY 2:2"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.3.1c.L3.women",
+   "at": "OLY 3:1",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 1, second half: “women have been crowned victors”",
+   "text": [
+    "He writes in the manner of his day, which took men for the stronger, and some of his phrases about women show it. What he says with them goes the other way:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "3:1",
+      "words": "Thus women have been crowned victors, while men have been upset",
+      "source": "chrysostom-olympias",
+      "at": "OLY 3:1",
+      "own": true
+     }
+    },
+    "The picture is St. Paul’s, of the games:",
+    {
+     "quote": {
+      "who": "St. Paul",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "1CO 9:24-25",
+      "words": "Know ye not that they which run in a race run all, but one receiveth the prize? So run, that ye may obtain. And every man that striveth for the mastery is temperate in all things. Now they do it to obtain a corruptible crown; but we an incorruptible."
+     }
+    },
+    "In this contest neither age nor strength is counted, and so he can name women and boys among the victors. A homily of his says the same of the women who waited at the Lord’s tomb:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Homilies on Matthew",
+      "place": "Homily 88",
+      "words": "Seest thou women’s courage? seest thou their affection? seest thou their noble spirit in money? their noble spirit even unto death?",
+      "source": "chrysostom",
+      "at": "Homily 88"
+     }
+    },
+    "Olympias stands in that company. She had many beside her who gave way, he says, and she held."
+   ],
+   "refs": [
+    "OLY 3:1",
+    "1CO 9:24-25"
+   ],
+   "anchored": false,
+   "video": [
+    "Women saints of the early Church Orthodox"
+   ],
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 3, he says that the wrestlings of virtue do not depend upon age or bodily strength, and that women have been crowned victors. What did the Fathers teach about women, courage and the struggle for virtue?"
+   ],
+   "sources": [
+    "kjv",
+    "chrysostom"
+   ]
+  },
+  {
+   "id": "OLY.3.1c.L3.questions",
+   "at": "OLY 3:1",
+   "level": 3,
+   "kind": "questions",
+   "title": "Paragraph 1, second half: harder questions",
+   "text": [],
+   "items": [
+    {
+     "text": "He says her calm comes from knowledge: “having gained perception by experience”. What had she learned that made her call trouble an idle tale?"
+    },
+    {
+     "text": "“by the sufferings which you undergo you take vengeance on those who inflict them”. What kind of vengeance is this, and how does it differ from the usual kind?"
+    },
+    {
+     "text": "He praises her very highly, to her face. In letter 4 he is stern. Which of the two is the harder thing for a friend to do well?"
+    }
+   ],
+   "refs": [
+    "OLY 3:1",
+    "OLY 4:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.L1.reflection",
+   "at": "OLY 4",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Letter 4: a sentence to begin with",
+   "text": [
+    "Olympias pictured him wretched in a poor, far-off town. He writes back that it is quiet, that he has time, that he is well. The town has no market, and people bring him what he needs. He looks at the same place she has been grieving over and counts what is good in it."
+   ],
+   "refs": [
+    "OLY 4:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "4:1",
+    "words": "Yet what can be pleasanter than my sojourn here? I have quietness, and tranquillity, plenty of leisure and good bodily health.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 4:1",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.4.L1.question",
+   "at": "OLY 4",
+   "level": 1,
+   "kind": "question",
+   "title": "Letter 4: one question",
+   "text": [
+    "Think of a place or a time you did not choose. What was good in it?"
+   ],
+   "refs": [
+    "OLY 4:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.L2.written",
+   "at": "OLY 4",
+   "level": 2,
+   "kind": "note",
+   "title": "Letter 4: what she had written, and where he is",
+   "text": [
+    "More of her letter can be seen here than anywhere else in the five, because it is answered point by point. Four times her own words are given, such as “perhaps you are annoyed with me as having neglected you”. They are gathered in a level 2 help on the whole work, and answered in paragraph 4.",
+    "He is at Cucusus, not long after the journey. He has a house fit for the winter. Dioscorus provides for him, and the bishop of the place is kind to him."
+   ],
+   "items": [
+    {
+     "at": "OLY 4:1",
+     "text": "From his answer, she grieved that she had tried to have him moved from Cucusus and had failed."
+    },
+    {
+     "at": "OLY 4:1",
+     "text": "From his answer, she had heard something of what happened at Cæsarea, and it distressed her."
+    },
+    {
+     "at": "OLY 4:4",
+     "text": "From his answer, she feared the cold for him, and the Isaurians."
+    },
+    {
+     "at": "OLY 4:4",
+     "text": "From his answer, she had said that she had no benefit of letters from him. He had sent three."
+    }
+   ],
+   "refs": [
+    "OLY 4:1",
+    "OLY 4:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.L2.turns",
+   "at": "OLY 4",
+   "level": 2,
+   "kind": "outline",
+   "title": "Letter 4: how the letter turns",
+   "text": [
+    "The longest story in the five letters stands in the middle of this one, between two answers to her."
+   ],
+   "items": [
+    {
+     "at": "OLY 4:1",
+     "text": "Why does she punish herself? Cucusus is good to him. Then he begins, in confidence, the story of Cæsarea."
+    },
+    {
+     "at": "OLY 4:2",
+     "text": "Cæsarea: fever, great kindness, then a crowd at the door, and he is carried out at noon."
+    },
+    {
+     "at": "OLY 4:3",
+     "text": "A house outside the city, and the flight by night. What he supposes the cause was. He is glad of it all."
+    },
+    {
+     "at": "OLY 4:4",
+     "text": "He is well. Her own words are given back to her and answered. Sin only is grievous."
+    },
+    {
+     "at": "OLY 4:5",
+     "text": "Errands for the Church: to befriend Maruthas, to delay the choice of a bishop for the Goths, to see that letters are carried."
+    }
+   ],
+   "refs": [],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.L2.secret",
+   "at": "OLY 4",
+   "level": 2,
+   "kind": "note",
+   "title": "Letter 4: told in confidence",
+   "text": [
+    "He asks her more than once to keep the story of Cæsarea to herself:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:1",
+      "words": "Now I beseech you to keep these matters secret, and so I will give you a short account of them, not in order to grieve you but rather to make you glad.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:1",
+      "own": true
+     }
+    },
+    "He is thinking of the clergy of Pharetrius, who had come to say that they were in communion with him. He does not want to upset them. And he is careful about blame. Of the cause of it all he writes:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:3",
+      "words": "This at least is what I suppose, for I do not positively declare it but only suspect it to be the fact.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:3",
+      "own": true
+     }
+    },
+    "The letter has been in print for a long time, and the secret is long out. But the helps keep his caution. They tell what he tells, in his words, and do not judge the people in it."
+   ],
+   "refs": [
+    "OLY 4:1",
+    "OLY 4:3"
+   ],
+   "anchored": false,
+   "terms": [
+    "in-communion"
+   ]
+  },
+  {
+   "id": "OLY.4.L3.beside",
+   "at": "OLY 4",
+   "level": 3,
+   "kind": "note",
+   "title": "Letter 4: beside letter 3",
+   "text": [
+    "Letters 3 and 4 show her strong and show her cast down, as he saw her. In letter 3 he writes:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "3:1",
+      "words": "you are all the more vigorous, and the increase of the contest gives you an increase of strength",
+      "source": "chrysostom-olympias",
+      "at": "OLY 3:1",
+      "own": true
+     }
+    },
+    "In this letter:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:1",
+      "words": "For the letters which you sent to me by the hands of Patricius have discovered to me the wounds which have been inflicted on your mind.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:1",
+      "own": true
+     }
+    },
+    "It is the same woman, and he does not think less of her. In both letters he wants the same thing for her, and says it with the same words, “leap for joy”. In letter 3 he is joining in a joy she already has. In this one he offers her his.",
+    "Those who have been strong and find themselves low again may take some comfort from the two letters side by side. He wrote both to the same friend."
+   ],
+   "refs": [
+    "OLY 3:1",
+    "OLY 4:1",
+    "OLY 4:3"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.L4.people",
+   "at": "OLY 4",
+   "level": 4,
+   "kind": "background",
+   "title": "Letter 4: the people of the road",
+   "text": [
+    "Stephens, the translator, adds a few notes on those who are named or hinted at.",
+    "On Pharetrius, Stephens has:",
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Notes on the Letters to Olympias",
+      "place": "4:1",
+      "words": "Pharetrius was Bishop of Cæsarea",
+      "source": "stephens",
+      "at": "Notes on the Letters to Olympias 4:1"
+     }
+    },
+    "The letter calls one enemy only “that man of Galatia”. Stephens:",
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Notes on the Letters to Olympias",
+      "place": "4:1",
+      "words": "Probably Leontius, Archbishop of Ancyra in Galatia",
+      "source": "stephens",
+      "at": "Notes on the Letters to Olympias 4:1"
+     }
+    },
+    "That he is not certain is his own word, “Probably”. The historian Sozomen names Leontius among the bishops who came to Constantinople before St. John was sent away:",
+    {
+     "quote": {
+      "who": "Sozomen",
+      "work": "Ecclesiastical History",
+      "place": "8.20",
+      "words": "Several bishops arrived soon after at Constantinople, and amongst them were Leontius, bishop of Ancyra, and Acacius, bishop of Berea.",
+      "source": "sozomen",
+      "at": "Ecclesiastical History 8.20"
+     }
+    },
+    "Of the Isaurians, Stephens writes:",
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Notes on the Letters to Olympias",
+      "place": "4:2",
+      "words": "A predatory race of barbarians who inhabited the fastnesses of Mount Taurus.",
+      "source": "stephens",
+      "at": "Notes on the Letters to Olympias 4:2"
+     }
+    },
+    "“Barbarians” was the common word, his and St. John’s, for peoples outside the empire’s ways. It is not the helps’ own."
+   ],
+   "refs": [
+    "OLY 4:1",
+    "OLY 4:2"
+   ],
+   "anchored": false,
+   "check": "What “barbarians” meant in common use is not from a book quoted here.",
+   "sources": [
+    "stephens",
+    "sozomen"
+   ]
+  },
+  {
+   "id": "OLY.4.1.L1.reflection",
+   "at": "OLY 4:1",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 1: a sentence to begin with",
+   "text": [
+    "She had tried hard to have him moved from Cucusus, and it had not been done. She counted that as failure. He does not. She had made “every exertion”, and in his eyes the thing was as good as done. What we do for love is not wasted because it did not succeed."
+   ],
+   "refs": [
+    "OLY 4:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "4:1",
+    "words": "Yet indeed, as far as you were concerned, you did remove me, having made every exertion and endeavour for this purpose.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 4:1",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.4.1.L1.question",
+   "at": "OLY 4:1",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 1: one question",
+   "text": [
+    "What have you tried to do for someone, and could not? Could you count it, as he does, as done?"
+   ],
+   "refs": [
+    "OLY 4:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.1.L2.steps",
+   "at": "OLY 4:1",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 1: her self-reproach, and his content at Cucusus",
+   "text": [
+    "He begins with her, and ends on the road to Cæsarea."
+   ],
+   "items": [
+    {
+     "at": "OLY 4:1",
+     "text": "Three questions at once: “Why do you lament?” Her letters have shown him how she is wounded, and he is “very sorrowful and much distressed”."
+    },
+    {
+     "at": "OLY 4:1",
+     "text": "She could not move him from Cucusus. But as far as it lay with her, “you did remove me”."
+    },
+    {
+     "at": "OLY 4:1",
+     "text": "Perhaps God wished him to run “the longer double course”, for a brighter crown."
+    },
+    {
+     "at": "OLY 4:1",
+     "text": "The place itself: “I have quietness, and tranquillity, plenty of leisure”. The bishop there and Dioscorus see to his needs, and Patricius can tell her so."
+    },
+    {
+     "at": "OLY 4:1",
+     "text": "Cæsarea: there too, he says, “garlands of victory” were woven for him, since everyone wondered at how he had been treated."
+    },
+    {
+     "at": "OLY 4:1",
+     "text": "She must keep it secret, for the sake of the clergy who have come to say that they are “in communion with me”."
+    },
+    {
+     "at": "OLY 4:1",
+     "text": "He tells it “not in order to grieve you but rather to make you glad”."
+    },
+    {
+     "at": "OLY 4:1",
+     "text": "The story begins. In Cappadocia people met him with word that Pharetrius was longing to embrace him. He expected “precisely the reverse”, and said nothing."
+    }
+   ],
+   "refs": [
+    "OLY 4:1"
+   ],
+   "anchored": false,
+   "terms": [
+    "in-communion"
+   ]
+  },
+  {
+   "id": "OLY.4.1.L2.questions",
+   "at": "OLY 4:1",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 1: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "“why are you grieved because you could not remove me from Cucusus?” Find two different answers in what follows."
+    },
+    {
+     "text": "He was told to expect a warm welcome and expected the opposite. Why do you think he “said nothing” of it to those who brought the message?"
+    }
+   ],
+   "refs": [
+    "OLY 4:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.1.L4.course",
+   "at": "OLY 4:1",
+   "level": 4,
+   "kind": "background",
+   "title": "Paragraph 1: the double course",
+   "text": [
+    "The translator, Stephens, explains the race that he has in mind:",
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Notes on the Letters to Olympias",
+      "place": "4:1",
+      "words": "The single course in the Grecian games was the stadium, so called because it was a stade in length. In the double course the runner had to turn the post at the extremity of the stadium and run back again.",
+      "source": "stephens",
+      "at": "Notes on the Letters to Olympias 4:1"
+     }
+    },
+    "Letter 3 uses the same picture of Olympias, who has gone “countless times round the farther turning post”."
+   ],
+   "refs": [
+    "OLY 4:1",
+    "OLY 3:1"
+   ],
+   "anchored": false,
+   "sources": [
+    "stephens"
+   ]
+  },
+  {
+   "id": "OLY.4.2.L1.reflection",
+   "at": "OLY 4:2",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 2: a sentence to begin with",
+   "text": [
+    "This is a frightening story, and it is worth seeing who else is in it. He came into Cæsarea almost dead with fever, a stranger and out of favour. And the people came: clergy, monks, nuns, physicians. Later, when he was driven out, a woman named Seleucia sent men to bring him to her house. In the worst of days, he remembered who had been kind."
+   ],
+   "refs": [
+    "OLY 4:2"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "4:2",
+    "words": "and I had the benefit of great attention, as all paid me every kind of ministration and assistance.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 4:2",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.4.2.L1.question",
+   "at": "OLY 4:2",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 2: one question",
+   "text": [
+    "In a bad time of your own, who was kind? Have you told them that you remember?"
+   ],
+   "refs": [
+    "OLY 4:2"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.2.L2.steps",
+   "at": "OLY 4:2",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 2: Cæsarea: the fever and the crowd",
+   "text": [
+    "The story is told in order, day by day."
+   ],
+   "items": [
+    {
+     "at": "OLY 4:2",
+     "text": "He came late in the evening to an inn at the edge of the city, “in an exhausted and worn-out condition”, and tried to find a physician."
+    },
+    {
+     "at": "OLY 4:2",
+     "text": "He was visited by “the whole body of the clergy, and the people, monks, nuns, physicians”. But Pharetrius “nowhere appeared”."
+    },
+    {
+     "at": "OLY 4:2",
+     "text": "As the fever eased, he planned to go on to Cucusus. Then came word that the Isaurians were overrunning the country, and the soldiers marched out."
+    },
+    {
+     "at": "OLY 4:2",
+     "text": "Toward dawn a crowd of monks came to the house and threatened to burn it unless he left. The soldiers on guard were afraid, and the governor could do nothing with them."
+    },
+    {
+     "at": "OLY 4:2",
+     "text": "The governor sent to Pharetrius to ask for a few days’ grace for a sick man. “But even then nothing was effected”."
+    },
+    {
+     "at": "OLY 4:2",
+     "text": "The next day they came again. None of the presbyters dared stand by him. They “concealed themselves”, ashamed."
+    },
+    {
+     "at": "OLY 4:2",
+     "text": "At noon, still in fever, he was carried out in a litter, while the people wept aloud. Some of the clergy came out after him, “mourning as they went”."
+    },
+    {
+     "at": "OLY 4:2",
+     "text": "“the good Seleucia” begged him to stay at her house five miles off, and sent men to bring him."
+    }
+   ],
+   "refs": [
+    "OLY 4:2"
+   ],
+   "anchored": false,
+   "terms": [
+    "elders",
+    "monk"
+   ]
+  },
+  {
+   "id": "OLY.4.2.L2.questions",
+   "at": "OLY 4:2",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 2: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "Who in this paragraph helps him, who wishes to help and does not dare, and who harms him? “the good Seleucia”: what words are used of the others?"
+    },
+    {
+     "text": "He says of the presbyters that they were covered “with shame and blushes”. What does he seem to feel towards them?"
+    }
+   ],
+   "refs": [
+    "OLY 4:2"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.2.L3.stranger",
+   "at": "OLY 4:2",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 2: “I was a stranger”",
+   "text": [
+    "He does not quote Scripture in this paragraph. But a reader who knows St. Matthew will hear it. He was sick, a stranger, and as good as a prisoner. And the Lord says:",
+    {
+     "quote": {
+      "who": "The Lord, in St. Matthew",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "MAT 25:35-36",
+      "words": "I was a stranger, and ye took me in: Naked, and ye clothed me: I was sick, and ye visited me: I was in prison, and ye came unto me."
+     }
+    },
+    "The people of Cæsarea who came to the inn, the physicians, the clergy who followed him out at last, and Seleucia, who “exhorted and entreated” him to come to her: these did what the verse describes. He names her, and calls her “the good Seleucia”."
+   ],
+   "refs": [
+    "OLY 4:2",
+    "MAT 25:35-36"
+   ],
+   "anchored": false,
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 4, he tells how the people of Cæsarea and a woman named Seleucia cared for him when he was sick and driven out. What did St. John Chrysostom teach about receiving strangers and visiting the sick?"
+   ],
+   "sources": [
+    "kjv"
+   ]
+  },
+  {
+   "id": "OLY.4.3.L1.reflection",
+   "at": "OLY 4:3",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 3: a sentence to begin with",
+   "text": [
+    "He has just told of a night without a moon, a fall, a fever, and being dragged on foot over the mountains. Then he says how it looks to him now. He goes back over it day by day, and it has become a treasure to him. He does not say that the night was good. He says that he is richer for it."
+   ],
+   "refs": [
+    "OLY 4:3"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "4:3",
+    "words": "as I recall them day by day, and continually bear them in mind, I am elated with pleasure, I leap for joy as one who has a great treasure laid up in store for him",
+    "source": "chrysostom-olympias",
+    "at": "OLY 4:3",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.4.3.L1.question",
+   "at": "OLY 4:3",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 3: one question",
+   "text": [
+    "Is there something that was hard to live through and that you would not now give back?"
+   ],
+   "refs": [
+    "OLY 4:3"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.3.L2.steps",
+   "at": "OLY 4:3",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 3: the flight by night",
+   "text": [
+    "The story goes on to its worst night, and then he looks at the whole of it."
+   ],
+   "items": [
+    {
+     "at": "OLY 4:3",
+     "text": "The lady of the house is threatened by Pharetrius for taking him in. She hides this from him, orders her steward to protect him, and begs him to come into her strong house. He stays in the villa, “knowing nothing of the plans”."
+    },
+    {
+     "at": "OLY 4:3",
+     "text": "Pressed harder, she gives way. At midnight she sends word that the barbarians are coming, “for she was ashamed to mention the compulsion which she had undergone”."
+    },
+    {
+     "at": "OLY 4:3",
+     "text": "Evethius the presbyter wakes him. They go out into “a dark, murky night without a moon”, and the torches are put out for fear."
+    },
+    {
+     "at": "OLY 4:3",
+     "text": "The mule falls, and he is thrown from the litter. Evethius leads him by the hand over the mountains, “or rather hauled” him."
+    },
+    {
+     "at": "OLY 4:3",
+     "text": "Would not even this, he asks, “avail to blot out many of my sins”? (Level 3 has a note on these words.)"
+    },
+    {
+     "at": "OLY 4:3",
+     "text": "The cause, as he supposes: the honour that the city showed him had stirred up envy. “I do not positively declare it but only suspect it to be the fact.”"
+    },
+    {
+     "at": "OLY 4:3",
+     "text": "Now, looking back: “I leap for joy”. She is to rejoice too, “and to glorify God who has counted me worthy to suffer such things”."
+    },
+    {
+     "at": "OLY 4:3",
+     "text": "And she is to keep it to herself."
+    }
+   ],
+   "refs": [
+    "OLY 4:3"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.3.L2.questions",
+   "at": "OLY 4:3",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 3: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "The lady of the house did not tell him the truth: “she was ashamed to mention the compulsion”. Does he blame her?"
+    },
+    {
+     "text": "“This at least is what I suppose”. Why might it matter to him to mark how sure he is?"
+    }
+   ],
+   "refs": [
+    "OLY 4:3"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.3.L3.sins",
+   "at": "OLY 4:3",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 3: “to blot out many of my sins”",
+   "text": [
+    "He asks Olympias a question about that night:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:3",
+      "words": "Do you not think that these sufferings alone, even if nothing else besides had befallen me, would avail to blot out many of my sins, and afford ample material for obtaining praise with God?",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:3",
+      "own": true
+     }
+    },
+    "He says this of himself, about wrongs he had borne patiently. He does not say it of her, or of what anyone else is suffering. The Lord says of those who are wronged for his sake:",
+    {
+     "quote": {
+      "who": "The Lord, in St. Matthew",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "MAT 5:11-12",
+      "words": "Blessed are ye, when men shall revile you, and persecute you, and shall say all manner of evil against you falsely, for my sake. Rejoice, and be exceeding glad: for great is your reward in heaven: for so persecuted they the prophets which were before you."
+     }
+    },
+    "And St. John himself, in a homily, says where the good in it lies. It is not in the blow, but in bearing it without doing wrong in return:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Homilies on Matthew",
+      "place": "Homily 84",
+      "words": "For nowhere do we overcome by doing wrongfully, but everywhere by suffering wrongfully.",
+      "source": "chrysostom",
+      "at": "Homily 84"
+     }
+    },
+    "What he makes of it all in the end is not a sum of merit. It is thanks: he glorifies God, “who has counted me worthy to suffer such things”."
+   ],
+   "refs": [
+    "OLY 4:3",
+    "MAT 5:11-12"
+   ],
+   "anchored": false,
+   "check": "This help touches doctrine: how suffering patiently borne stands to the forgiveness of sins. It gives St. John’s words about himself and draws no rule from them. A priest should be asked.",
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 4, he says that his sufferings on the road might blot out many of his sins. How does the Orthodox Church understand suffering patiently borne, and the forgiveness of sins?"
+   ],
+   "sources": [
+    "kjv",
+    "chrysostom"
+   ]
+  },
+  {
+   "id": "OLY.4.3.L3.questions",
+   "at": "OLY 4:3",
+   "level": 3,
+   "kind": "questions",
+   "title": "Paragraph 3: harder questions",
+   "text": [],
+   "items": [
+    {
+     "text": "In letter 1 it is the three children who give thanks for bonds and exile. Who gives thanks here? What has happened to the example he once set before her?"
+    }
+   ],
+   "refs": [
+    "OLY 4:3",
+    "OLY 1:2"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.4.L1.reflection",
+   "at": "OLY 4:4",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 4: a sentence to begin with",
+   "text": [
+    "He sends letters as a physician sends medicine, and he tells her how to take them: “constantly and thoroughly”. Once is not enough. The words have force, he says, but it is felt by going back to them. This is a good way to read these letters still."
+   ],
+   "refs": [
+    "OLY 4:4"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "4:4",
+    "words": "When you have received these letters then go over them constantly and thoroughly, and you will perceive their force and enjoy experience of their healing power",
+    "source": "chrysostom-olympias",
+    "at": "OLY 4:4",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.4.4.L1.question",
+   "at": "OLY 4:4",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 4: one question",
+   "text": [
+    "What do you go back to and read again when you are low?"
+   ],
+   "refs": [
+    "OLY 4:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.4.L2.steps",
+   "at": "OLY 4:4",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 4: her words given back; sin only is grievous",
+   "text": [
+    "The sharpest page in the five letters, and it is spoken to her alone. First he takes away what she fears for him. Then he gives her own words back to her, one after another, and answers each."
+   ],
+   "items": [
+    {
+     "at": "OLY 4:4",
+     "text": "He is free of the effects of the journey, and in better health than at Cæsarea. The house is warm, and the climate is like that of Antioch."
+    },
+    {
+     "at": "OLY 4:4",
+     "text": "Her words: “perhaps you are annoyed with me as having neglected you”. This has grieved him much. He had written days before to say that he did not want to be moved."
+    },
+    {
+     "at": "OLY 4:4",
+     "text": "Her words: “I am generally occupied in thinking how to increase my affliction.” This he takes as “a partial apology”."
+    },
+    {
+     "at": "OLY 4:4",
+     "text": "Her words: “I take a pride in increasing my sorrow by thinking over it”. Here he is stern. Her work should be to dispel her affliction. “Are you not aware how great an evil despondency is?”"
+    },
+    {
+     "at": "OLY 4:4",
+     "text": "The Isaurians have gone home. If he fears anyone now, he says, it is “the bishops, with a few exceptions”."
+    },
+    {
+     "at": "OLY 4:4",
+     "text": "He has sent three long letters, and two of them were “a salutary medicine”. She is to read them again and again."
+    },
+    {
+     "at": "OLY 4:4",
+     "text": "Her words: “I accumulate sorrowful thoughts, even inventing things which do not exist”. At this he is ashamed for her, and he holds back a further letter."
+    },
+    {
+     "at": "OLY 4:4",
+     "text": "Then the old theme: “sin is the only thing which is really distressing; and that all other things are but dust and smoke”. Prison, exile, loss of goods: he empties each word of its terror."
+    }
+   ],
+   "refs": [
+    "OLY 4:4"
+   ],
+   "anchored": false,
+   "terms": [
+    "despondency"
+   ]
+  },
+  {
+   "id": "OLY.4.4.L2.questions",
+   "at": "OLY 4:4",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 4: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "Which of her sentences does he half excuse, and which does he not? What is the difference between them?"
+    },
+    {
+     "text": "“fear nothing”: her reasons for fear are taken away before the sternest words come. What would the page be like in the other order?"
+    }
+   ],
+   "refs": [
+    "OLY 4:4"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.4.L3.sorrow",
+   "at": "OLY 4:4",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 4: two kinds of sorrow",
+   "text": [
+    "One thing in particular troubles him: that she has begun to feed her sorrow, and to be proud of it. These are her words, from his letter:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:4",
+      "words": "I take a pride in increasing my sorrow by thinking over it:",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:4",
+      "own": true,
+      "voice": "Olympias"
+     }
+    },
+    "He is not speaking against all sorrow. In this same letter he is “very sorrowful” himself. St. Paul knows two kinds:",
+    {
+     "quote": {
+      "who": "St. Paul",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "2CO 7:10",
+      "words": "For godly sorrow worketh repentance to salvation not to be repented of: but the sorrow of the world worketh death."
+     }
+    },
+    "St. John Cassian, writing for monks, tells the two apart by what they are like to live with. The good kind:",
+    {
+     "quote": {
+      "who": "St. John Cassian",
+      "work": "Institutes",
+      "place": "9.11",
+      "words": "is obedient, civil, humble, kindly, gentle, and patient, as it springs from the love of God",
+      "source": "cassian-monks",
+      "at": "Institutes 9.11"
+     }
+    },
+    "The other kind, he says, is rough and hard, and breaks a person down. Neither St. Paul nor Cassian is speaking of Olympias, and this help does not sort her sorrow into either kind. St. John himself calls it a wound. So it is not the sorrow of Olympias that St. John is against, but what this sorrow is doing to her: “tearing yourself to pieces for no purpose”. He wants her out of it because he loves her."
+   ],
+   "refs": [
+    "OLY 4:4",
+    "OLY 4:1",
+    "2CO 7:10"
+   ],
+   "anchored": false,
+   "terms": [
+    "despondency"
+   ],
+   "sources": [
+    "kjv",
+    "cassian-monks"
+   ]
+  },
+  {
+   "id": "OLY.4.4.L3.words",
+   "at": "OLY 4:4",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 4: “mere words”",
+   "text": [
+    "At the end he takes the great terrors one at a time:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:4",
+      "words": "if you speak of exile you mention that which only involves a change of country and the sight of many cities: or if you speak of confiscation of goods you mention what is only freedom and emancipation from care.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:4",
+      "own": true
+     }
+    },
+    "This would be a hard thing to say to an exile, or to someone who had lost her property. But an exile is saying it, and he has just told her what his journey was like. In paragraph 3 he does not call that night a mere word. He says “Imagine what my sufferings must have been”.",
+    "So he is not saying that such things do not hurt. The treatise that he sent her with letter 2 puts it more exactly:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "No One Can Harm the Man Who Does Not Injure Himself",
+      "place": "section 4",
+      "words": "For I did not say that no one injures, but that no one is injured.",
+      "source": "no-one-can-harm",
+      "at": "No One Can Harm 4"
+     }
+    },
+    "They wound the body and the feelings. They cannot make a person worse. Only sin does that, and no one can sin for us."
+   ],
+   "refs": [
+    "OLY 4:3",
+    "OLY 4:4",
+    "OLY 2:4"
+   ],
+   "anchored": false,
+   "sources": [
+    "no-one-can-harm"
+   ]
+  },
+  {
+   "id": "OLY.4.4.L3.questions",
+   "at": "OLY 4:4",
+   "level": 3,
+   "kind": "questions",
+   "title": "Paragraph 4: harder questions",
+   "text": [],
+   "items": [
+    {
+     "text": "“I have also a third letter ready”, and it is not to be sent yet. Letter 2 does the same kind of thing. What is he trying to bring about?"
+    },
+    {
+     "text": "Her words show that she had told him honestly about the worst of her thoughts. What might be gained by that, even though the answer was stern?"
+    },
+    {
+     "text": "“they who once stumbled were afterwards set upright”, he writes in letter 1. How might that sentence be read beside this page?"
+    }
+   ],
+   "refs": [
+    "OLY 4:4",
+    "OLY 2:4",
+    "OLY 1:5"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.5.L1.reflection",
+   "at": "OLY 4:5",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 5: a sentence to begin with",
+   "text": [
+    "He asks a great deal of her in this paragraph, and much of it may come to nothing. He knows that. So he tells her how such work is weighed. The widow in the Gospel gave two small coins, and gave more than anyone, because it was all she had. To do our part with our whole heart is to have done it completely."
+   ],
+   "refs": [
+    "OLY 4:5"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "4:5",
+    "words": "they who devote themselves to the work in hand with all their might discharge it completely, so far as they are concerned, even if nothing results from it, and they have their reward perfected.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 4:5",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.4.5.L1.question",
+   "at": "OLY 4:5",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 5: one question",
+   "text": [
+    "What small thing is yours to do today, whether or not anything comes of it?"
+   ],
+   "refs": [
+    "OLY 4:5"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.5.L2.steps",
+   "at": "OLY 4:5",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 5: errands for the Church",
+   "text": [
+    "A letter that has been about sorrow ends in business. He needs her."
+   ],
+   "items": [
+    {
+     "at": "OLY 4:5",
+     "text": "Maruthas the bishop: she is not to stop caring for him, for the sake of “the affairs in Persia”. She is to learn what has been done there and whether St. John’s two letters reached him, and to “make friends with him as far as it is possible”."
+    },
+    {
+     "at": "OLY 4:5",
+     "text": "Whatever others do, she is to do her own part: “For your reward will thus be perfected.”"
+    },
+    {
+     "at": "OLY 4:5",
+     "text": "The Goths: Unilas, whom he had ordained and sent to them, “has been laid to rest, after achieving many great exploits”. Their king asks for another bishop."
+    },
+    {
+     "at": "OLY 4:5",
+     "text": "He fears a bad choice. So she is to have the matter put off until after the winter, and to send Moduarius to him “quietly and secretly”, if it can be done."
+    },
+    {
+     "at": "OLY 4:5",
+     "text": "Why try, if it may fail? The widow with “two mites” gave more than all the rest."
+    },
+    {
+     "at": "OLY 4:5",
+     "text": "Hilarius the bishop has asked for letters. She is to see that they reach him safely."
+    }
+   ],
+   "refs": [
+    "OLY 4:5"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.5.L2.questions",
+   "at": "OLY 4:5",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 5: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "What does it tell you about Olympias, that he puts these matters in her hands?"
+    },
+    {
+     "text": "He has just told her that her sorrow grieves him. Why might he go straight on to give her so much to do?"
+    }
+   ],
+   "refs": [
+    "OLY 4:5"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.4.5.L3.widow",
+   "at": "OLY 4:5",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 5: the widow’s two mites, in the Gospel",
+   "text": [
+    "He tells the story in a sentence. Here it is in St. Mark:",
+    {
+     "quote": {
+      "who": "St. Mark",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "MRK 12:42-44",
+      "words": "And there came a certain poor widow, and she threw in two mites, which make a farthing. And he called unto him his disciples, and saith unto them, Verily I say unto you, That this poor widow hath cast more in, than all they which have cast into the treasury: For all they did cast in of their abundance; but she of her want did cast in all that she had, even all her living."
+     }
+    },
+    "In the Gospel it is about money. He carries it over to work:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "4:5",
+      "words": "For that which takes place in the case of money, and actually occurred in the case of the widow in the gospel, also holds good in the case of practical affairs.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 4:5",
+      "own": true
+     }
+    },
+    "The Lord measured the gift by what the widow had left, and not by what it came to. He measures work in the same way: by whether it had one’s whole strength, and not by what came of it. It answers the grief with which the letter began, that she had tried to move him from Cucusus and failed."
+   ],
+   "refs": [
+    "OLY 4:5",
+    "OLY 4:1",
+    "MRK 12:42-44"
+   ],
+   "anchored": false,
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 4, he applies the widow’s two mites to work that may have no result. How did the Fathers explain the widow’s offering?"
+   ],
+   "sources": [
+    "kjv"
+   ]
+  },
+  {
+   "id": "OLY.4.5.L4.maruthas",
+   "at": "OLY 4:5",
+   "level": 4,
+   "kind": "background",
+   "title": "Paragraph 5: Maruthas, and “these men”",
+   "text": [
+    "The translator, Stephens, tells who Maruthas was, and why St. John speaks of lifting him “out of the pit”:",
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Notes on the Letters to Olympias",
+      "place": "4:5",
+      "words": "Maruthas was Bishop of Martyropolis in Persia. He had taken part in one of the synods at Constantinople which condemned Chrysostom",
+      "source": "stephens",
+      "at": "Notes on the Letters to Olympias 4:5"
+     }
+    },
+    "He had since been in Persia, Stephens writes, and had come back to Constantinople. The historian Socrates names his see differently:",
+    {
+     "quote": {
+      "who": "Socrates",
+      "work": "Church History",
+      "place": "6.15",
+      "words": "But Maruthas bishop of Mesopotamia",
+      "source": "socrates-exile",
+      "at": "Church History 6.15"
+     }
+    },
+    "Those who, in St. John’s words, “have no right to appoint” a bishop for the Goths are, Stephens says:",
+    {
+     "quote": {
+      "who": "W. R. W. Stephens",
+      "work": "Notes on the Letters to Olympias",
+      "place": "4:5",
+      "words": "the party at Constantinople hostile to Chrysostom",
+      "source": "stephens",
+      "at": "Notes on the Letters to Olympias 4:5"
+     }
+    },
+    "What came of these errands, the letters do not tell."
+   ],
+   "refs": [
+    "OLY 4:5"
+   ],
+   "anchored": false,
+   "sources": [
+    "stephens",
+    "socrates-exile"
+   ]
+  },
+  {
+   "id": "OLY.5.L1.reflection",
+   "at": "OLY 5",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Letter 5: a sentence to begin with",
+   "text": [
+    "This is the shortest of the five letters, and the gladdest. She has come through trial after trial, and he cannot keep back his joy. He is alone and far away, and her courage is his comfort. The one who set out to console is here consoled."
+   ],
+   "refs": [
+    "OLY 5:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "5:1",
+    "words": "For these reasons I also rejoice and leap for joy, and derive the greatest consolation of this my solitude from a consideration of thy fortitude.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 5:1",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.5.L1.question",
+   "at": "OLY 5",
+   "level": 1,
+   "kind": "question",
+   "title": "Letter 5: one question",
+   "text": [
+    "Whose courage has been a comfort to you?"
+   ],
+   "refs": [
+    "OLY 5:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.5.L2.written",
+   "at": "OLY 5",
+   "level": 2,
+   "kind": "note",
+   "title": "Letter 5: what she seems to have written, and where he is",
+   "text": [
+    "From his answer, she had asked after his health: “you also wish to be informed concerning my bodily health”. He keeps the answer to the last lines.",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "5:1",
+      "words": "I have been relieved for the present from the infirmity which was lately oppressing me, and am now in a more comfortable condition",
+      "source": "chrysostom-olympias",
+      "at": "OLY 5:1",
+      "own": true
+     }
+    },
+    "He fears only the return of winter. As for the Isaurians, “we now enjoy great security”.",
+    "Of her, the letter shows that trials have come one upon another, and that enemies surround her: “innumerable wolves”. It does not say what the trials were."
+   ],
+   "refs": [
+    "OLY 5:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.5.L3.beside",
+   "at": "OLY 5",
+   "level": 3,
+   "kind": "note",
+   "title": "Letter 5: beside letter 2",
+   "text": [
+    "One picture stands in both letters: gold in the fire. In letter 2 it is offered to a woman worn down by illness:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "2:3",
+      "words": "in proportion as the gold is heated does it become purified",
+      "source": "chrysostom-olympias",
+      "at": "OLY 2:3",
+      "own": true
+     }
+    },
+    "In letter 5 he writes as one who has seen it come true in her:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "5:1",
+      "words": "And as the fire makes the piece of gold, when it is applied to it, of better proof: so also affliction when it visits golden characters renders them purer and more proven.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 5:1",
+      "own": true
+     }
+    },
+    "Which letter was written first, the letters do not say. But read in the book’s order, the five letters end where he wished her to be. The first begins with “the wound of thy despondency”. The last ends its counsel with “Rejoice therefore and be glad”."
+   ],
+   "refs": [
+    "OLY 5:1",
+    "OLY 2:3",
+    "OLY 1:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.5.1.L1.reflection",
+   "at": "OLY 5:1",
+   "level": 1,
+   "kind": "reflection",
+   "title": "Paragraph 1: a sentence to begin with",
+   "text": [
+    "He does not only promise her a reward later. He points to what she has already: cheerfulness, courage, patience, calm sailing with the sea raging round. These, he says, are given in the midst of the struggle, before it is over. They can be looked for now."
+   ],
+   "refs": [
+    "OLY 5:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "5:1",
+    "words": "These are the prizes of affliction even in this world before the kingdom of heaven is won.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 5:1",
+    "own": true
+   }
+  },
+  {
+   "id": "OLY.5.1.L1.question",
+   "at": "OLY 5:1",
+   "level": 1,
+   "kind": "question",
+   "title": "Paragraph 1: one question",
+   "text": [
+    "He lists gifts that come in the midst of trouble and not after it. Which of them have you been given?"
+   ],
+   "refs": [
+    "OLY 5:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.5.1.L2.steps",
+   "at": "OLY 5:1",
+   "level": 2,
+   "kind": "outline",
+   "title": "Paragraph 1: gold in the fire",
+   "text": [
+    "A letter of one paragraph. It moves from what affliction does, to his joy, to hers."
+   ],
+   "items": [
+    {
+     "at": "OLY 5:1",
+     "text": "Nothing strange has happened to her. Trials have braced “the sinews of your soul”, as is natural."
+    },
+    {
+     "at": "OLY 5:1",
+     "text": "The picture: fire proves gold, and affliction makes “golden characters” purer. St. Paul is his witness."
+    },
+    {
+     "at": "OLY 5:1",
+     "text": "So he rejoices and leaps for joy, and her fortitude is the consolation of his solitude."
+    },
+    {
+     "at": "OLY 5:1",
+     "text": "He prays that the temptations may cease and that no more may come, as the Lord bids; and if they come, he has “good confidence concerning thy golden soul”."
+    },
+    {
+     "at": "OLY 5:1",
+     "text": "What can her enemies threaten? Loss of goods: she counts them as dust. Exile: she already lives in great cities as if they were empty. Death: she has long been ready. This is courage under persecution, such as the martyrs had."
+    },
+    {
+     "at": "OLY 5:1",
+     "text": "The reason: by “always walking in the narrow and strait path” she has trained for the contest already."
+    },
+    {
+     "at": "OLY 5:1",
+     "text": "The prizes are given even now: “the cheerfulness, the courage, the endurance, the patience”."
+    },
+    {
+     "at": "OLY 5:1",
+     "text": "So: “Rejoice therefore and be glad”. She is to grieve only for those who do the wrong."
+    },
+    {
+     "at": "OLY 5:1",
+     "text": "Last, his health: better for the present."
+    }
+   ],
+   "refs": [
+    "OLY 5:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.5.1.L2.questions",
+   "at": "OLY 5:1",
+   "level": 2,
+   "kind": "questions",
+   "title": "Paragraph 1: questions for study",
+   "text": [],
+   "items": [
+    {
+     "text": "What, in his account, trained her for this contest before it came?"
+    },
+    {
+     "text": "He prays that temptations may not come, and is confident if they do. How do the two go together?"
+    }
+   ],
+   "refs": [
+    "OLY 5:1"
+   ],
+   "anchored": false
+  },
+  {
+   "id": "OLY.5.1.L3.scripture",
+   "at": "OLY 5:1",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 1: three places of Scripture, beside the Bible",
+   "text": [
+    "He quotes St. Paul by name:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "5:1",
+      "words": "“affliction worketh patience, and patience probation.”",
+      "source": "chrysostom-olympias",
+      "at": "OLY 5:1",
+      "own": true,
+      "voice": ""
+     }
+    },
+    "The King James Bible has other words for the same steps, and goes two steps further than he quotes, to hope and to love:",
+    {
+     "quote": {
+      "who": "St. Paul",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "ROM 5:3-5",
+      "words": "And not only so, but we glory in tribulations also: knowing that tribulation worketh patience; And patience, experience; and experience, hope: And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us."
+     }
+    },
+    "He says that to pray against temptation is “the Lord’s precept”:",
+    {
+     "quote": {
+      "who": "The Lord, in St. Matthew",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "MAT 26:41",
+      "words": "Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak."
+     }
+    },
+    "And the “narrow and strait path” is the Lord’s word also:",
+    {
+     "quote": {
+      "who": "The Lord, in St. Matthew",
+      "work": "King James Bible",
+      "bible": "kjv",
+      "at": "MAT 7:14",
+      "words": "Because strait is the gate, and narrow is the way, which leadeth unto life, and few there be that find it."
+     }
+    },
+    "Read together, they give the shape of the letter: a narrow way, a prayer not to be tried beyond strength, and at the end hope that “maketh not ashamed”."
+   ],
+   "refs": [
+    "OLY 5:1"
+   ],
+   "anchored": false,
+   "sources": [
+    "kjv"
+   ]
+  },
+  {
+   "id": "OLY.5.1.L3.grieve",
+   "at": "OLY 5:1",
+   "level": 3,
+   "kind": "note",
+   "title": "Paragraph 1: whom to grieve for",
+   "text": [
+    "The letter’s last counsel turns grief round.",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "Letters to Olympias",
+      "place": "5:1",
+      "words": "and bewail those only who do these things, and grieve for them.",
+      "source": "chrysostom-olympias",
+      "at": "OLY 5:1",
+      "own": true
+     }
+    },
+    "This is the teaching of the treatise he sent her with letter 2. There he puts it in one line:",
+    {
+     "quote": {
+      "who": "St. John Chrysostom",
+      "work": "No One Can Harm the Man Who Does Not Injure Himself",
+      "place": "section 4",
+      "words": "For I did not say that no one injures, but that no one is injured.",
+      "source": "no-one-can-harm",
+      "at": "No One Can Harm 4"
+     }
+    },
+    "The one who does wrong is the one harmed. It is the same thought with which the first letter begins, that only one thing is “really terrible”, and that is sin. So she may be glad for herself and for those who suffered, and keep her tears for their persecutors. He leaves her no one to hate."
+   ],
+   "refs": [
+    "OLY 5:1",
+    "OLY 1:1"
+   ],
+   "anchored": false,
+   "sources": [
+    "no-one-can-harm"
+   ]
+  },
+  {
+   "id": "OLY.5.1.L3.questions",
+   "at": "OLY 5:1",
+   "level": 3,
+   "kind": "questions",
+   "title": "Paragraph 1: harder questions",
+   "text": [],
+   "items": [
+    {
+     "text": "He says affliction does this “when it lays hold of a brave and noble soul”. What does that leave unsaid about other souls, and how does the treatise’s line about injury help?"
+    },
+    {
+     "text": "He calls those who died “in prison, and chains, and torment” blessed. On what ground can a Christian say so?"
+    },
+    {
+     "text": "Joy is commanded here: “Rejoice”. Can joy be commanded? What has he given her to make it possible?"
+    }
+   ],
+   "refs": [
+    "OLY 5:1"
+   ],
+   "anchored": false,
+   "ask": [
+    "In the Letters to Olympias by St. John Chrysostom, letter 5, he says the prizes of affliction are given even in this world, before the kingdom of heaven is won. What did the Fathers teach about joy in the midst of suffering?"
+   ]
+  },
+  {
+   "id": "OLY.5.1.L4.trials",
+   "at": "OLY 5:1",
+   "level": 4,
+   "kind": "background",
+   "title": "Paragraph 1: the trials of his friends",
+   "text": [
+    "The letter speaks of wolves, of threats, and of people who died in prison and chains. It does not say who. The historian Sozomen tells what was done to St. John’s friends after he was sent away:",
+    {
+     "quote": {
+      "who": "Sozomen",
+      "work": "Ecclesiastical History",
+      "place": "8.22",
+      "words": "Those citizens who were suspected of attachment to John were sought out and cast into prison, and compelled to pronounce anathema against him.",
+      "source": "sozomen",
+      "at": "Ecclesiastical History 8.22"
+     }
+    },
+    "Olympias herself was brought before the prefect and fined. Sozomen gives her answer, which is quoted in the level 4 help on who she was. Whether these are the very trials this letter means, the letter does not say."
+   ],
+   "refs": [
+    "OLY 5:1"
+   ],
+   "anchored": false,
+   "sources": [
+    "sozomen"
+   ]
+  }
+ ]
+}
