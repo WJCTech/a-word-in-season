@@ -4,43 +4,10 @@
  "name": "Plain words",
  "by": "Written by AI",
  "label": "Written by AI.",
- "checked": "",
- "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it. The 24 newest entries are not yet checked by a person.",
+ "checked": "Checked by WJCTech.",
+ "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book.",
- "version": "2026-12-30.9",
- "waiting": {
-  "ids": [
-   "magi",
-   "emmanuel",
-   "nativity",
-   "holy-innocents",
-   "nazarene",
-   "temptation",
-   "galilee",
-   "beatitudes",
-   "law-prophets",
-   "alms",
-   "lords-prayer",
-   "mammon",
-   "centurion",
-   "bridegroom",
-   "tares",
-   "tetrarch",
-   "church",
-   "keys",
-   "guardian-angel",
-   "talent",
-   "phylacteries",
-   "proselyte",
-   "pilate",
-   "gethsemane"
-  ],
-  "version": "2026-12-30.5",
-  "checked": "Checked by WJCTech.",
-  "works": [
-   "catena-matthew"
-  ]
- },
+ "version": "2026-12-30.10",
  "works": {
   "chrysostom": {
    "cite": "St. John Chrysostom, Homilies on the Gospel of Saint Matthew (Nicene and Post-Nicene Fathers, first series, vol. 10, 1888)",
