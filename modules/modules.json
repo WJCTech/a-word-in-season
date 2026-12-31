@@ -51,6 +51,16 @@
       "size": 592901
     },
     {
+      "id": "enoch",
+      "file": "enoch.json",
+      "module": "book",
+      "name": "The Book of Enoch",
+      "by": "Translated by R. H. Charles",
+      "about": "An ancient book that stands apart from the Bible, in 108 chapters. Translated from the Ethiopic by R. H. Charles, 1917.",
+      "version": "2026-12-31.1",
+      "size": 238994
+    },
+    {
       "id": "matthew-helps",
       "file": "matthew-helps.json",
       "module": "helps",

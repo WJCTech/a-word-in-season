@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31.10",
+  "updated": "2026-12-31.11",
   "shelves": [
     {
       "id": "psalms-kjv",
@@ -62,14 +62,6 @@
       "name": "The Apocrypha",
       "description": "King James Version. The books printed between the Testaments in the Bible of 1611.",
       "file": "apocrypha-kjv.json",
-      "on": true,
-      "updated": "2026-12-30.1"
-    },
-    {
-      "id": "enoch",
-      "name": "The Book of Enoch",
-      "description": "Translated from the Ethiopic by R. H. Charles, 1917.",
-      "file": "enoch.json",
       "on": true,
       "updated": "2026-12-30.1"
     }
