@@ -12,7 +12,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Helps for reading The Life of St. Antony at four levels. Written by AI, not by St. Athanasius; where a help rests on his words, or on another book, those words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-31. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
- "version": "2026-12-31.2",
+ "version": "2026-12-31.3",
  "levels": [
   {
    "n": 1,
@@ -60,6 +60,9 @@
   "jerome-lives": {
    "cite": "St. Jerome, Lives of Illustrious Men, translated by Ernest Cushing Richardson (Nicene and Post-Nicene Fathers, second series, vol. 3, 1892)",
    "copy": "https://ccel.org/ccel/schaff/npnf203"
+  },
+  "sayings-desert-fathers": {
+   "cite": "The Paradise or Garden of the Holy Fathers, translated from the Syriac by E. A. Wallis Budge, vol. 2 (London, 1907)"
   },
   "socrates": {
    "cite": "Socrates, Church History, revised by A. C. Zenos (Nicene and Post-Nicene Fathers, second series, vol. 2, 1890)",
@@ -511,6 +514,82 @@
    "terms": [
     "discernment",
     "arians"
+   ]
+  },
+  {
+   "id": "ANT.L3.sayings",
+   "at": "ANT",
+   "level": 3,
+   "kind": "note",
+   "title": "His sayings, in The Sayings of the Desert Fathers",
+   "text": [
+    "The Sayings of the Desert Fathers, which this app also offers, keeps short words of his under the name Abba Anthony. They were handed down among the monks, apart from this Life, and that book does not say who first wrote them down.",
+    "One of them is also in the Life, in chapter 85, where a commander presses him to stay in the city:",
+    {
+     "quote": {
+      "who": "St. Athanasius",
+      "work": "The Life of St. Antony",
+      "place": "85",
+      "words": "Fishes, if they remain long on dry land, die. And so monks lose their strength if they loiter among you and spend their time with you. Wherefore as fish must hurry to the sea, so must we hasten to the mountain.",
+      "source": "athanasius-antony",
+      "at": "ANT 85",
+      "own": true,
+      "voice": "St. Antony"
+     }
+    },
+    "The Sayings give it so:",
+    {
+     "quote": {
+      "who": "The Paradise of the Fathers",
+      "work": "The Sayings of the Desert Fathers",
+      "place": "1:20",
+      "words": "As a fish when it is lifted up out of the water dieth, even so doth the monk who tarrieth outside his cell.",
+      "source": "sayings-desert-fathers",
+      "at": "SAY 1:20",
+      "voice": "Abba Anthony"
+     }
+    },
+    "Some places to begin:"
+   ],
+   "items": [
+    {
+     "at": "SAY 1:20",
+     "text": "The fish out of water. Compare chapter 85 of the Life."
+    },
+    {
+     "at": "SAY 1:46",
+     "text": "The three wars that the desert spares a man, and the one that is left."
+    },
+    {
+     "at": "SAY 1:54",
+     "text": "The cell as a furnace, and as a pillar of cloud."
+    },
+    {
+     "at": "SAY 15:2",
+     "text": "He is sent to learn from a tailor in Alexandria."
+    },
+    {
+     "at": "SAY 15:3",
+     "text": "He is told of a physician in a city who is his equal."
+    },
+    {
+     "at": "SAY 23:663",
+     "text": "Later monks ask what the saying about the fish meant."
+    }
+   ],
+   "refs": [
+    "ANT 85",
+    "SAY 1:20",
+    "SAY 1:46",
+    "SAY 1:54",
+    "SAY 15:2",
+    "SAY 15:3",
+    "SAY 23:663"
+   ],
+   "anchored": false,
+   "check": "That the Abba Anthony of the Sayings is St. Antony of this Life is taken from the likeness of what is told of him in both; no book quoted here says it in so many words.",
+   "sources": [
+    "sayings-desert-fathers"
    ]
   },
   {
