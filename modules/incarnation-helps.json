@@ -9,10 +9,10 @@
  },
  "by": "Written by AI",
  "label": "Written by AI.",
- "checked": "",
- "about": "Helps for reading On the Incarnation at four levels. The whole work, its seven parts and 57 chapters. Written by AI, not by St. Athanasius; where a help rests on his words, or on another book, those words are shown with it. Not yet checked by a person.",
+ "checked": "Checked by WJCTech.",
+ "about": "Helps for reading On the Incarnation at four levels. The whole work, its seven parts and 57 chapters. Written by AI, not by St. Athanasius; where a help rests on his words, or on another book, those words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
- "version": "2026-12-30.4",
+ "version": "2026-12-30.5",
  "levels": [
   {
    "n": 1,
