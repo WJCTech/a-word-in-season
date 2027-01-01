@@ -5,9 +5,9 @@
  "by": "Written by AI",
  "label": "Written by AI.",
  "checked": "Checked by WJCTech.",
- "about": "Short, plain explanations of words met in the study helps and of words heard in an Orthodox church. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
+ "about": "Short, plain explanations of words met in the study helps, heard in an Orthodox church, or read in the Bible. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book.",
- "version": "2027-01-01.7",
+ "version": "2027-01-01.11",
  "works": {
   "chrysostom": {
    "cite": "St. John Chrysostom, Homilies on the Gospel of Saint Matthew (Nicene and Post-Nicene Fathers, first series, vol. 10, 1888)",
@@ -104,6 +104,15 @@
    "cite": "Isabel Florence Hapgood, Service Book of the Holy Orthodox-Catholic Apostolic Church, revised edition (New York, Association Press, 1922; first printed 1906)",
    "copy": "https://archive.org/details/cu31924029363128",
    "note": "It gives the Russian use of its day, in English. Customs differ from one parish to another."
+  },
+  "wright": {
+   "cite": "William Aldis Wright, The Bible Word-Book: A Glossary of Archaic Words and Phrases in the Authorised Version of the Bible and the Book of Common Prayer, second edition (London, Macmillan, 1884)",
+   "copy": "https://archive.org/details/biblewordbookglo00eastiala",
+   "note": "A dictionary of old English words. It is used only for what a word meant in 1611."
+  },
+  "chrysostom-on-john": {
+   "cite": "St. John Chrysostom, Homilies on the Gospel of St. John, edited by Philip Schaff (Nicene and Post-Nicene Fathers, first series, vol. 14, New York, 1889)",
+   "copy": "https://ccel.org/ccel/schaff/npnf114"
   }
  },
  "entries": [
@@ -1206,8 +1215,7 @@
    "also": [
     "Sanhedrin",
     "council",
-    "chief priests",
-    "high priest"
+    "chief priests"
    ],
    "text": [
     "The chief court of the Jews in Jerusalem: chief priests, elders and scribes (Mark 14:53-55; Mark 15:1). The high priest stood at its head. Joseph of Arimathaea was a member, and had not agreed to what was done to the Lord (Luke 23:50-51).",
@@ -1535,8 +1543,7 @@
    "id": "alms",
    "term": "Almsgiving",
    "also": [
-    "alms",
-    "charity"
+    "alms"
    ],
    "orthodox": true,
    "text": [
@@ -3345,7 +3352,8 @@
    "also": [
     "to be offended",
     "stumble",
-    "stumbling-block"
+    "stumbling-block",
+    "offend"
    ],
    "text": [
     "In older English Bibles, and in the Letters to Olympias, not made angry but made to stumble: to lose heart or faith because of something one sees. St. John Chrysostom asks how many were offended when they saw the Lord bound and mocked."
@@ -5889,6 +5897,2066 @@
    ],
    "ask": [
     "Where do the words Glory to God for all things come from, and why do Orthodox Christians say them in times of suffering? Please say what St. John Chrysostom himself wrote about giving thanks, and which ancient source tells of his last words."
+   ]
+  },
+  {
+   "id": "cherubim",
+   "term": "Cherubim",
+   "also": [
+    "cherub",
+    "cherubims",
+    "cherubs"
+   ],
+   "group": "Heavenly beings",
+   "text": [
+    "Heavenly beings whom Scripture shows about the throne of God. Cherubim is the Hebrew plural of cherub; the King James Bible writes “cherubims”. They keep the way to the tree of life, two of gold overshadowed the mercy seat, and Ezekiel saw them beneath the throne. They are not the winged infants of later painting. St. Cyril of Jerusalem says that since we cannot understand even the throne, we cannot search out the God who sits on it."
+   ],
+   "refs": [
+    "GEN 3:24",
+    "EXO 25:18-22",
+    "PSA 80:1",
+    "EZK 10:1-2",
+    "EZK 10:20",
+    "CYR 9:3"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "9:3",
+    "words": "But if we cannot understand the throne, which he has described, how shall we be able to comprehend Him who sitteth thereon, the Invisible and Ineffable God?",
+    "source": "cyril-catechetical",
+    "at": "CYR 9:3"
+   },
+   "check": "That cherubim is a Hebrew plural, and what is said of later painting, is common knowledge and is not from a book held here.",
+   "search": [
+    "cherubim in the Bible meaning"
+   ],
+   "video": [
+    "cherubim in the Bible explained"
+   ],
+   "ask": [
+    "What are the cherubim in the Bible, and where does Scripture speak of them? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about them."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 9 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310109.htm"
+    }
+   ]
+  },
+  {
+   "id": "seraphim",
+   "term": "Seraphim",
+   "also": [
+    "seraph",
+    "seraphims",
+    "six-winged"
+   ],
+   "group": "Heavenly beings",
+   "text": [
+    "Heavenly beings whom the prophet Isaiah saw standing above the throne of God, each with six wings, crying one to another, “Holy, holy, holy”. Seraphim is the Hebrew plural of seraph; the King James Bible writes “seraphims”. One of them touched the prophet’s lips with a live coal from the altar, and his sin was taken away. St. Cyril of Jerusalem tells how the Church names them at the Liturgy and sings their hymn."
+   ],
+   "refs": [
+    "ISA 6:1-3",
+    "ISA 6:6-7",
+    "CYR 23:6"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "23:6",
+    "words": "We make mention also of the Seraphim, whom Esaias in the Holy Spirit saw standing around the throne of God, and with two of their wings veiling their face, and with twain their feet, while with twain they did fly, crying Holy, Holy, Holy, is the Lord of Sabaoth",
+    "source": "cyril-catechetical",
+    "at": "CYR 23:6"
+   },
+   "check": "That seraphim is a Hebrew plural is common knowledge and is not from a book held here. The hymn has an entry of its own, Holy, Holy, Holy.",
+   "search": [
+    "seraphim in the Bible Isaiah 6 meaning"
+   ],
+   "video": [
+    "seraphim Isaiah 6 explained"
+   ],
+   "ask": [
+    "What are the seraphim whom the prophet Isaiah saw, and why does the Orthodox Church sing their hymn at the Liturgy? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about them."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 23 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310123.htm"
+    }
+   ]
+  },
+  {
+   "id": "angel",
+   "term": "Angel",
+   "also": [
+    "angels",
+    "archangel",
+    "archangels",
+    "angel of the Lord",
+    "ministering spirits"
+   ],
+   "group": "Heavenly beings",
+   "text": [
+    "The word means a messenger. The angels are spirits whom God made. They do his commandments, and Scripture calls them “ministering spirits”, sent to serve those who shall be heirs of salvation. An archangel is a chief angel; Scripture calls Michael “the archangel”. St. Cyril of Jerusalem points out that in the Gospels the angels wait on Christ as servants wait on their Lord."
+   ],
+   "refs": [
+    "PSA 103:20",
+    "HEB 1:14",
+    "JUD 1:9",
+    "1TH 4:16",
+    "MAT 4:11",
+    "CYR 10:10"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "10:10",
+    "words": "Of Angels He is Lord, as thou hast it in the Gospels, Then the Devil departed from Him, and the Angels came and ministered unto Him; for the Scripture saith not, they succoured Him, but they ministered unto Him, that is, like servants.",
+    "source": "cyril-catechetical",
+    "at": "CYR 10:10"
+   },
+   "check": "That the word means a messenger, and that an archangel is a chief angel, is common knowledge and is not from a book held here. The guardian angel has an entry of its own.",
+   "search": [
+    "angels in the Bible what are they"
+   ],
+   "video": [
+    "angels and archangels explained Orthodox"
+   ],
+   "ask": [
+    "What does the Bible say that angels and archangels are, and what do they do? Please say what the ancient Fathers, such as St. Cyril of Jerusalem and St. John of Damascus, said about them."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 10 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310110.htm"
+    },
+    {
+     "label": "St. John of Damascus, Exposition of the Orthodox Faith, book 2 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/33042.htm"
+    }
+   ]
+  },
+  {
+   "id": "satan",
+   "term": "Satan",
+   "also": [
+    "the adversary",
+    "the tempter",
+    "the accuser",
+    "the evil one",
+    "that old serpent"
+   ],
+   "group": "Heavenly beings",
+   "text": [
+    "A Hebrew word that means the adversary. Scripture uses it as a name of the devil: he stands against Job, he tempts the Lord in the wilderness, and the Lord says, “I beheld Satan as lightning fall from heaven”. St. Cyril of Jerusalem teaches that he was created good, an archangel, and became a devil of his own free will; and that he prompts to sin, but cannot master anyone who does not consent."
+   ],
+   "refs": [
+    "JOB 1:6",
+    "MRK 1:13",
+    "LUK 10:18",
+    "REV 12:9",
+    "1PE 5:8",
+    "CYR 2:3",
+    "CYR 2:4"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "2:4",
+    "words": "but having been created good, he has of his own free will become a devil, and received that name from his action. For being an Archangel he was afterwards called a devil from his slandering: from being a good servant of God he has become rightly named Satan; for “Satan” is interpreted the adversary",
+    "source": "cyril-catechetical",
+    "at": "CYR 2:4"
+   },
+   "search": [
+    "Satan meaning adversary in the Bible"
+   ],
+   "video": [
+    "who is Satan in the Bible explained Orthodox"
+   ],
+   "ask": [
+    "Who is Satan in the Bible, and what does the name mean? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about how he fell, and what power they said he has over people."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 2 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310102.htm"
+    }
+   ]
+  },
+  {
+   "id": "michael",
+   "term": "Michael",
+   "also": [
+    "St. Michael",
+    "Michael the archangel"
+   ],
+   "group": "Heavenly beings",
+   "text": [
+    "The archangel whom Scripture shows as a captain of the angels. In Daniel he is “the great prince which standeth for the children of thy people”. Jude calls him “the archangel”. In the Revelation he and his angels fight against the dragon, who is cast out. St. Cyril of Jerusalem names him with Gabriel, to say that even the greatest of the angels have need of the Holy Ghost."
+   ],
+   "refs": [
+    "DAN 12:1",
+    "JUD 1:9",
+    "REV 12:7-9",
+    "CYR 16:23"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "16:23",
+    "words": "of Him Michael and Gabriel have need among Angels. Nought of things created is equal in honour to Him",
+    "source": "cyril-catechetical",
+    "at": "CYR 16:23"
+   },
+   "search": [
+    "Michael the archangel in the Bible"
+   ],
+   "video": [
+    "Archangel Michael Orthodox explained"
+   ],
+   "ask": [
+    "Who is Michael the archangel, and where does the Bible speak of him? Please say what the ancient Fathers said about him, and name the works."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 16 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310116.htm"
+    }
+   ]
+  },
+  {
+   "id": "gabriel",
+   "term": "Gabriel",
+   "also": [
+    "St. Gabriel",
+    "the angel Gabriel"
+   ],
+   "group": "Heavenly beings",
+   "text": [
+    "The angel who brings great tidings. He explained to Daniel what he had seen. He told Zacharias in the temple that John would be born, and said of himself, “I am Gabriel, that stand in the presence of God”. Then he was sent to Nazareth, to the Virgin Mary. St. Cyril of Jerusalem calls him an archangel, and says here that he served the Lord at his coming as a servant serves his master."
+   ],
+   "refs": [
+    "DAN 9:21",
+    "LUK 1:19",
+    "LUK 1:26",
+    "CYR 10:10",
+    "CYR 10:19"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "10:10",
+    "words": "When He was about to be born of a Virgin, Gabriel was then His servant, having received His service as a peculiar dignity",
+    "source": "cyril-catechetical",
+    "at": "CYR 10:10"
+   },
+   "search": [
+    "the angel Gabriel in the Bible"
+   ],
+   "video": [
+    "Archangel Gabriel Orthodox explained"
+   ],
+   "ask": [
+    "Who is the angel Gabriel, and what messages does he bring in the Bible? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about him."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 10 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310110.htm"
+    }
+   ]
+  },
+  {
+   "id": "heavenly-host",
+   "term": "Heavenly host",
+   "also": [
+    "host",
+    "hosts",
+    "Lord of hosts",
+    "host of heaven",
+    "army of heaven"
+   ],
+   "group": "Heavenly beings",
+   "text": [
+    "A host is an army. The heavenly host is the whole company of the angels: a prophet saw “all the host of heaven standing by” the throne of God, and a multitude of them praised God before the shepherds when Christ was born. So “The LORD of hosts” is the Lord of the armies of heaven. St. Cyril of Jerusalem says that in the Liturgy we join in the hymn of those hosts."
+   ],
+   "refs": [
+    "1KI 22:19",
+    "LUK 2:13",
+    "PSA 24:10",
+    "CYR 23:6"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "23:6",
+    "words": "that so we may be partakers with the hosts of the world above in their Hymn of praise",
+    "source": "cyril-catechetical",
+    "at": "CYR 23:6"
+   },
+   "check": "That a host is an army is common knowledge and is not from a book held here. In some places “the host of heaven” means the stars.",
+   "search": [
+    "heavenly host and Lord of hosts meaning in the Bible"
+   ],
+   "video": [
+    "Lord of hosts meaning explained"
+   ],
+   "ask": [
+    "What does the Bible mean by the heavenly host, and by the name the LORD of hosts? Please show from Scripture where the words mean angels and where they mean the stars."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 23 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310123.htm"
+    }
+   ]
+  },
+  {
+   "id": "principalities",
+   "term": "Principalities and powers",
+   "also": [
+    "thrones",
+    "dominions",
+    "authorities",
+    "ranks of angels",
+    "nine orders of angels"
+   ],
+   "group": "Heavenly beings",
+   "text": [
+    "Names that St. Paul gives to ranks of the unseen powers. All were made by Christ and for him: “thrones, or dominions, or principalities, or powers”. Some rebelled, so that he also speaks of wrestling “against principalities, against powers”. St. John of Damascus hands on a list of nine names, in three groups: Seraphim, Cherubim, Thrones; Dominions, Powers, Authorities; Rulers, Archangels, Angels. He says that only God knows whether they differ in their being."
+   ],
+   "refs": [
+    "COL 1:16",
+    "EPH 1:20-21",
+    "EPH 6:12",
+    "ROM 8:38"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John of Damascus",
+    "work": "An Exact Exposition of the Orthodox Faith",
+    "place": "2.3",
+    "words": "Whether they are equals in essence or differ from one another we know not. God, their Creator, Who knoweth all things, alone knoweth.",
+    "source": "damascene-faith",
+    "at": "Orthodox Faith 2.3"
+   },
+   "check": "St. John gives the nine names as the teaching of Dionysius the Areopagite. The book he names is now commonly held to be by a later writer.",
+   "search": [
+    "principalities and powers meaning Ephesians 6:12"
+   ],
+   "video": [
+    "nine ranks of angels Orthodox explained"
+   ],
+   "ask": [
+    "What does St. Paul mean by principalities and powers, thrones and dominions? Please say what the ancient Fathers, such as St. John of Damascus, said about the ranks of the angels."
+   ],
+   "links": [
+    {
+     "label": "St. John of Damascus, Exposition of the Orthodox Faith, book 2 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/33042.htm"
+    }
+   ]
+  },
+  {
+   "id": "beelzebub",
+   "term": "Beelzebub",
+   "also": [
+    "Baal-zebub",
+    "Beelzebul",
+    "prince of the devils"
+   ],
+   "group": "Heavenly beings",
+   "text": [
+    "A name for the chief of the devils. It comes from Baal-zebub, the god of Ekron, a city of the Philistines, to whom a king of Israel sent to ask whether he would recover. When the Lord cast out devils, the Pharisees said that he did it by Beelzebub, “the prince of the devils”. He warned his disciples that they would be called such names too. St. Jerome explains what the name means."
+   ],
+   "refs": [
+    "2KI 1:2",
+    "MAT 10:25",
+    "MAT 12:24"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Jerome",
+    "name": "Jerome",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 10:24-25",
+    "words": "Beelzebub is the idol of Accaron who is called in the book of Kings, the God of flies",
+    "source": "catena-matthew",
+    "at": "MAT 10:24-25"
+   },
+   "check": "Accaron is St. Jerome’s spelling of Ekron. That Ekron was a city of the Philistines is common knowledge and is not from a book held here.",
+   "search": [
+    "Beelzebub meaning in the Bible"
+   ],
+   "video": [
+    "Beelzebub lord of the flies Bible explained"
+   ],
+   "ask": [
+    "Who or what is Beelzebub in the Bible, and where does the name come from? Please say what the ancient Fathers, such as St. Jerome, said about it."
+   ]
+  },
+  {
+   "id": "tabernacle",
+   "term": "Tabernacle",
+   "also": [
+    "the tent of meeting",
+    "tabernacle of the congregation",
+    "tent of the congregation"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "The tent of worship that Moses made in the wilderness at God’s command, after the pattern shown him on the mount. A veil divided the holy place from the most holy, where the ark stood, and the glory of the Lord filled it. Israel carried it from camp to camp, and it was brought up to the Temple that Solomon built. St. John of Damascus calls it an image of heavenly things."
+   ],
+   "refs": [
+    "EXO 25:8-9",
+    "EXO 26:33",
+    "EXO 40:34",
+    "1KI 8:4",
+    "HEB 8:5",
+    "REV 21:3"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John of Damascus",
+    "work": "An Exact Exposition of the Orthodox Faith",
+    "place": "4.16",
+    "words": "Why was it that the Mosaic people honoured on all hands the tabernacle which bore an image and type of heavenly things, or rather of the whole creation?",
+    "source": "damascene-faith",
+    "at": "Orthodox Faith 4.16"
+   },
+   "search": [
+    "the tabernacle of Moses explained"
+   ],
+   "video": [
+    "the tabernacle of Moses explained"
+   ],
+   "ask": [
+    "What was the tabernacle that Moses made, how was it laid out, and what did it mean? Please say what the ancient Fathers, such as St. John of Damascus, said that it was an image of."
+   ],
+   "links": [
+    {
+     "label": "St. John of Damascus, Exposition of the Orthodox Faith, book 4 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/33044.htm"
+    }
+   ]
+  },
+  {
+   "id": "ark-of-the-covenant",
+   "term": "Ark of the covenant",
+   "also": [
+    "the ark",
+    "ark of the testimony",
+    "ark of the Lord",
+    "ark of God",
+    "mercy seat"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "A chest of wood overlaid with gold, made at God’s command to hold the testimony, the tables of the Law. Its cover of pure gold was the mercy seat, with a cherub of gold at each end, and God said, “there I will meet with thee”. It stood in the most holy place. It is not the ark of Noah, which was a ship. St. John of Damascus points to its cherubim as images that God himself commanded."
+   ],
+   "refs": [
+    "EXO 25:10-11",
+    "EXO 25:16-17",
+    "EXO 25:18-22",
+    "1KI 8:6",
+    "HEB 9:2-5",
+    "GEN 6:14"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John of Damascus",
+    "work": "An Exact Exposition of the Orthodox Faith",
+    "place": "4.16",
+    "words": "The Cherubim, too, which o’ershadow the mercy seat, are they not the work of men’s hands?",
+    "source": "damascene-faith",
+    "at": "Orthodox Faith 4.16"
+   },
+   "check": "That the testimony is the tables of the Law is from Hebrews 9:4, which calls them “the tables of the covenant”.",
+   "search": [
+    "ark of the covenant and mercy seat explained"
+   ],
+   "video": [
+    "ark of the covenant explained"
+   ],
+   "ask": [
+    "What was the ark of the covenant, what was the mercy seat upon it, and where did it stand? Please say what the ancient Fathers, such as St. John of Damascus, said about it."
+   ],
+   "links": [
+    {
+     "label": "St. John of Damascus, Exposition of the Orthodox Faith, book 4 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/33044.htm"
+    }
+   ]
+  },
+  {
+   "id": "veil",
+   "term": "Veil of the temple",
+   "also": [
+    "vail",
+    "the veil",
+    "the second veil",
+    "curtain of the temple"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "The curtain that hung before the most holy place, in the tabernacle and afterwards in the Temple; the King James Bible also spells it “vail”. Only the high priest passed it, once every year. When the Lord died, “the veil of the temple was rent in twain from the top to the bottom”. The Epistle to the Hebrews speaks of a new way into the holiest “through the veil, that is to say, his flesh”. St. Cyril of Jerusalem joins the two."
+   ],
+   "refs": [
+    "EXO 26:33",
+    "LEV 16:2",
+    "HEB 9:7",
+    "MAT 27:51",
+    "HEB 10:19-20",
+    "CYR 13:32"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "13:32",
+    "words": "And because His flesh, this veil, was dishonoured, therefore the typical veil of the temple was rent asunder",
+    "source": "cyril-catechetical",
+    "at": "CYR 13:32"
+   },
+   "search": [
+    "veil of the temple torn meaning"
+   ],
+   "video": [
+    "why the veil of the temple was torn explained"
+   ],
+   "ask": [
+    "What was the veil of the temple, and what does it mean that it was torn in two when Christ died? Please say what the ancient Fathers, such as St. Cyril of Jerusalem and St. John Chrysostom, said about it."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 13 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310113.htm"
+    }
+   ]
+  },
+  {
+   "id": "holy-of-holies",
+   "term": "Holy of holies",
+   "also": [
+    "the most holy place",
+    "the Holiest of all",
+    "the holiest",
+    "the oracle of the house"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "The inmost room of the tabernacle, and afterwards of the Temple, where the ark of the covenant stood behind the veil. The King James Bible does not use this name; it says “the most holy” place, or “the Holiest of all”. Only the high priest went in, “once every year”. St. John Chrysostom says that when Christ died the way was opened into the true one, which is heaven."
+   ],
+   "refs": [
+    "EXO 26:33",
+    "1KI 8:6",
+    "HEB 9:2-5",
+    "HEB 9:7"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Matthew",
+    "place": "Homily 88",
+    "words": "showing that what were unapproachable are now to be entered, and that Heaven shall be opened; and the work removed to the true Holy of Holies",
+    "source": "chrysostom",
+    "at": "Homily 88"
+   },
+   "search": [
+    "holy of holies in the Temple meaning"
+   ],
+   "video": [
+    "the holy of holies in the Temple explained"
+   ],
+   "ask": [
+    "What was the holy of holies in the tabernacle and the Temple, who could enter it, and when? Please say what the Epistle to the Hebrews and the ancient Fathers, such as St. John Chrysostom, said that it meant."
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 88 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200188.htm"
+    }
+   ]
+  },
+  {
+   "id": "high-priest",
+   "term": "High priest",
+   "also": [
+    "the high priest",
+    "chief priest",
+    "Aaron"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "The head of the priests of Israel. Aaron, the brother of Moses, was the first. He alone went into the most holy place, once a year, with blood that he offered for himself and for the people. In the Gospels the high priest presides over the council that condemns the Lord. The Epistle to the Hebrews calls Christ himself “a great high priest”, and St. Cyril of Jerusalem teaches the same."
+   ],
+   "refs": [
+    "EXO 28:1",
+    "LEV 21:10",
+    "MAT 26:57",
+    "HEB 4:14",
+    "HEB 9:7",
+    "CYR 10:11"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "10:11",
+    "words": "For Christ is a High Priest like Aaron; since He glorified not Himself to be made a High Priest, but He that spake unto Him, Thou art a Priest for ever after the order of Melchizedek",
+    "source": "cyril-catechetical",
+    "at": "CYR 10:11"
+   },
+   "check": "That the high priest presided over the council is common knowledge and is not from a book held here. The council has an entry of its own.",
+   "search": [
+    "high priest in the Old Testament and Hebrews"
+   ],
+   "video": [
+    "Jesus our great high priest Hebrews explained"
+   ],
+   "ask": [
+    "What did the high priest of Israel do, and why does the Epistle to the Hebrews call Christ a great high priest? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about it."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 10 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310110.htm"
+    }
+   ]
+  },
+  {
+   "id": "levite",
+   "term": "Levite",
+   "also": [
+    "Levites",
+    "tribe of Levi",
+    "Levitical"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "A man of the tribe of Levi, which God set apart to serve at the tabernacle and then at the Temple. The Levites carried the ark and helped the priests, who were the sons of Aaron, of the same tribe. They were given no land of their own like the other tribes, and lived on the tithes. In the Lord’s parable a Levite passes by the wounded man. St. John Chrysostom holds up to his own people how Israel kept them."
+   ],
+   "refs": [
+    "NUM 3:6-9",
+    "NUM 18:21",
+    "DEU 10:8",
+    "LUK 10:32"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Matthew",
+    "place": "Homily 85",
+    "words": "Consider that the Jews used to feed eight thousand Levites, and together with the Levites, widows also and orphans",
+    "source": "chrysostom",
+    "at": "Homily 85"
+   },
+   "search": [
+    "Levites in the Bible who were they"
+   ],
+   "video": [
+    "priests and Levites explained Bible"
+   ],
+   "ask": [
+    "Who were the Levites in the Bible, what was their work, and how did they differ from the priests? Please name the places in Scripture."
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 85 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200185.htm"
+    }
+   ]
+  },
+  {
+   "id": "burnt-offering",
+   "term": "Burnt offering",
+   "also": [
+    "burnt offerings",
+    "burnt sacrifice",
+    "whole burnt offering",
+    "holocaust"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "A sacrifice of which the whole was burned on the altar, so that nothing was eaten. One was offered for the people every morning and every evening. Josephus, a Jewish historian and himself a priest, explains the name.",
+    {
+     "quote": {
+      "who": "Josephus",
+      "work": "Antiquities of the Jews",
+      "place": "3.9.1",
+      "words": "In the one case, what is slain is burnt, as a whole burnt-offering, whence that name is given to it",
+      "source": "josephus",
+      "at": "Antiquities 3.9.1"
+     }
+    },
+    "The psalms and the prophets say that God does not want the offering without the heart: “The sacrifices of God are a broken spirit”."
+   ],
+   "refs": [
+    "LEV 1:9",
+    "EXO 29:38-39",
+    "PSA 51:16-17"
+   ],
+   "anchored": false,
+   "check": "That Josephus was a priest is common knowledge and is not from a book held here.",
+   "search": [
+    "burnt offering in the Old Testament meaning"
+   ],
+   "video": [
+    "Old Testament sacrifices explained"
+   ],
+   "ask": [
+    "What was a burnt offering in the Old Testament, and how did it differ from the other sacrifices? Please say what the ancient Fathers said about why God gave these sacrifices, and name the works."
+   ],
+   "links": [
+    {
+     "label": "Josephus, complete works (ccel.org)",
+     "url": "https://ccel.org/ccel/josephus/complete"
+    }
+   ]
+  },
+  {
+   "id": "sin-offering",
+   "term": "Sin offering",
+   "also": [
+    "offering for sin",
+    "sacrifice for sin",
+    "trespass offering"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "A sacrifice offered when someone had sinned, above all when he had sinned without knowing it. Which beast was brought depended on who had sinned: a priest, a ruler, or one of the common people. Isaiah says of the suffering Servant that his soul is made “an offering for sin”, and St. Cyril of Jerusalem calls Christ the Sheep who is sacrificed for sinners."
+   ],
+   "refs": [
+    "LEV 4:3",
+    "LEV 4:22-23",
+    "LEV 4:27-29",
+    "ISA 53:10",
+    "CYR 10:5"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "10:5",
+    "words": "to those who have sins He becomes a Sheep, that He may be sacrificed for them",
+    "source": "cyril-catechetical",
+    "at": "CYR 10:5"
+   },
+   "search": [
+    "sin offering in Leviticus meaning"
+   ],
+   "video": [
+    "sin offering Leviticus 4 explained"
+   ],
+   "ask": [
+    "What was the sin offering in the Old Testament, when was it brought, and how does the New Testament speak of Christ in its words? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about it."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 10 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310110.htm"
+    }
+   ]
+  },
+  {
+   "id": "firstfruits",
+   "term": "Firstfruits",
+   "also": [
+    "first fruits",
+    "first-fruits",
+    "first of the harvest"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "The first of the harvest, brought to God before the rest was used, as a thanksgiving for the whole. A sheaf of it was given to the priest. The New Testament uses the word for the first of many: Christ risen from the dead is “the firstfruits of them that slept”, because others will rise after him. In the same way St. Cyril of Jerusalem calls St. Stephen the first of the martyrs."
+   ],
+   "refs": [
+    "EXO 23:19",
+    "LEV 23:10",
+    "1CO 15:20",
+    "CYR 17:24"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "17:24",
+    "words": "Stephen, rightly so named, the first-fruits of the Martyrs",
+    "source": "cyril-catechetical",
+    "at": "CYR 17:24"
+   },
+   "check": "That it was a thanksgiving for the whole is the AI’s explanation.",
+   "search": [
+    "firstfruits meaning in the Bible"
+   ],
+   "video": [
+    "Christ the firstfruits 1 Corinthians 15 explained"
+   ],
+   "ask": [
+    "What were the firstfruits in the law of Moses, and why does St. Paul call the risen Christ the firstfruits of them that slept? Please say what the ancient Fathers said about it, and name the works."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 17 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310117.htm"
+    }
+   ]
+  },
+  {
+   "id": "tithe",
+   "term": "Tithe",
+   "also": [
+    "tithes",
+    "tithing",
+    "tenth",
+    "tenth part"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "A tenth. The law of Moses gave the tenth part of the harvest to God, and by it the Levites lived. The Lord rebukes men who “pay tithe of mint and anise and cummin” and leave out “judgment, mercy, and faith”. He does not blame the tithe: these things they ought to have done, he says, and not left the others undone. St. Jerome explains what the tithe was for."
+   ],
+   "refs": [
+    "LEV 27:30",
+    "NUM 18:21",
+    "MAL 3:10",
+    "MAT 23:23"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Jerome",
+    "name": "Jerome",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Matthew 23:23-24",
+    "words": "The Lord had commanded, that for the maintenance of the Priests and Levites, whose portion was the Lord, tithes of every thing should be offered in the temple.",
+    "source": "catena-matthew",
+    "at": "MAT 23:23-24"
+   },
+   "sources": [
+    "wright"
+   ],
+   "check": "That to tithe is to give a tenth is from Wright’s Bible Word-Book, which is named as the source. How much anyone should give to the Church now is not said here.",
+   "search": [
+    "tithe meaning in the Bible"
+   ],
+   "video": [
+    "tithe Old Testament explained"
+   ],
+   "ask": [
+    "What was the tithe in the law of Moses, and what did Christ say about it to the Pharisees? Please say what the ancient Fathers said about tithes and about giving, and name the works."
+   ]
+  },
+  {
+   "id": "manna",
+   "term": "Manna",
+   "also": [
+    "bread from heaven",
+    "bread of heaven",
+    "angels’ food"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "The food God gave to Israel in the wilderness for forty years. It lay on the ground in the morning, small and white, and tasted of honey. The people said, “It is manna: for they wist not what it was”. In St. John’s Gospel the crowd asks the Lord for such a sign. He answers that the true bread from heaven is he who “giveth life unto the world”. St. John Chrysostom explains the word true."
+   ],
+   "refs": [
+    "EXO 16:14-15",
+    "EXO 16:31",
+    "EXO 16:35",
+    "JHN 6:31-33"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on John",
+    "place": "Homily 45",
+    "words": "And He calleth that other the “true bread,” not because the miracle of the manna was false, but because it was a type, and not the very truth",
+    "source": "chrysostom-on-john",
+    "at": "Homily 45"
+   },
+   "check": "By “a type” St. John means a likeness given beforehand of what was to come.",
+   "search": [
+    "manna in the wilderness and the bread of life John 6"
+   ],
+   "video": [
+    "manna and the bread of life explained"
+   ],
+   "ask": [
+    "What was the manna in the wilderness, and what does Christ say about it in the sixth chapter of John? Please say what the ancient Fathers, such as St. John Chrysostom, said about it."
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 45 on John (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/240145.htm"
+    }
+   ]
+  },
+  {
+   "id": "shewbread",
+   "term": "Shewbread",
+   "also": [
+    "showbread",
+    "shew-bread",
+    "hallowed bread",
+    "bread of the Presence"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "Twelve loaves set on a table in the holy place, before God. Fresh loaves were brought every Sabbath, and the priests ate the old ones. David once ate them when he was in need, as Theophylact tells below, and the Lord recalled it when his disciples were blamed for plucking corn on the Sabbath.",
+    {
+     "quote": {
+      "who": "Josephus",
+      "work": "Antiquities of the Jews",
+      "place": "3.10.7",
+      "words": "there they remained till another sabbath, and then other loaves were brought in their stead, while the loaves were given to the priests for their food",
+      "source": "josephus",
+      "at": "Antiquities 3.10.7"
+     }
+    }
+   ],
+   "refs": [
+    "EXO 25:30",
+    "LEV 24:5-9",
+    "1SA 21:6",
+    "MRK 2:26"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "Theophylact",
+    "name": "Theophylact",
+    "via": "catena",
+    "work": "Catena Aurea",
+    "place": "on Mark 2:23-28",
+    "words": "went to the Chief Priest, and ate the shew-bread, and took away the sword of Goliath, which things had been offered to the Lord",
+    "source": "catena",
+    "at": "MRK 2:23-28"
+   },
+   "search": [
+    "shewbread in the tabernacle meaning"
+   ],
+   "video": [
+    "shewbread table in the tabernacle explained"
+   ],
+   "ask": [
+    "What was the shewbread in the tabernacle and the Temple, and why did Christ speak of David eating it? Please say what the ancient Fathers said about that place, and name the works."
+   ],
+   "links": [
+    {
+     "label": "Josephus, complete works (ccel.org)",
+     "url": "https://ccel.org/ccel/josephus/complete"
+    }
+   ]
+  },
+  {
+   "id": "leaven",
+   "term": "Leaven",
+   "also": [
+    "leavened",
+    "unleavened",
+    "unleavened bread",
+    "yeast"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "Old dough, or yeast, that makes new dough rise. At the Passover Israel put it out of their houses for seven days and ate unleavened bread. Scripture uses it as a picture of what is small and spreads. It can be evil, like “the leaven of the Pharisees and of the Sadducees”, which was their teaching; or good, as when the kingdom of heaven is like leaven hid in meal. St. John Chrysostom explains the good leaven."
+   ],
+   "refs": [
+    "EXO 12:15",
+    "MAT 13:33",
+    "MAT 16:6",
+    "MAT 16:12",
+    "1CO 5:7-8"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Matthew",
+    "place": "Homily 46",
+    "words": "though it be buried, yet is not destroyed, but by little and little transmutes all into its own condition",
+    "source": "chrysostom",
+    "at": "Homily 46"
+   },
+   "check": "That leaven is old dough or yeast, which makes dough rise, is common knowledge and is not from a book held here.",
+   "search": [
+    "leaven meaning in the Bible"
+   ],
+   "video": [
+    "parable of the leaven explained"
+   ],
+   "ask": [
+    "What is leaven in the Bible, and why is it sometimes a picture of evil and sometimes of the kingdom of heaven? Please say what the ancient Fathers, such as St. John Chrysostom, said about the parable."
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 46 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200146.htm"
+    }
+   ]
+  },
+  {
+   "id": "day-of-atonement",
+   "term": "Day of Atonement",
+   "also": [
+    "atonement",
+    "scapegoat",
+    "Yom Kippur",
+    "day of expiation"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "One day in the year, kept with fasting, when the high priest went into the most holy place with blood, for his own sins and the sins of all the people. Two goats were taken. One was sacrificed. The other was the scapegoat.",
+    {
+     "quote": {
+      "who": "Josephus",
+      "work": "Antiquities of the Jews",
+      "place": "3.10.3",
+      "words": "the one of which is sent alive out of the limits of the camp into the wilderness for the scapegoat, and to be an expiation for the sins of the whole multitude",
+      "source": "josephus",
+      "at": "Antiquities 3.10.3"
+     }
+    },
+    "The Epistle to the Hebrews says that Christ went in once for all, by his own blood. St. John Chrysostom sees in the blood of that old worship a likeness of his."
+   ],
+   "refs": [
+    "LEV 16:10",
+    "LEV 16:34",
+    "LEV 23:27",
+    "HEB 9:7",
+    "HEB 9:11-12"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on John",
+    "place": "Homily 46",
+    "words": "This blood sanctified the golden altar; without it the high priest dared not enter into the secret place",
+    "source": "chrysostom-on-john",
+    "at": "Homily 46"
+   },
+   "check": "That “afflict your souls” in Leviticus means fasting is from Josephus, in the same chapter.",
+   "search": [
+    "Day of Atonement Leviticus 16 scapegoat meaning"
+   ],
+   "video": [
+    "Day of Atonement and the scapegoat explained"
+   ],
+   "ask": [
+    "What happened on the Day of Atonement in Leviticus, and what was the scapegoat? Please say how the Epistle to the Hebrews reads it, and what the ancient Fathers said about it."
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 46 on John (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/240146.htm"
+    },
+    {
+     "label": "Josephus, complete works (ccel.org)",
+     "url": "https://ccel.org/ccel/josephus/complete"
+    }
+   ]
+  },
+  {
+   "id": "feast-of-tabernacles",
+   "term": "Feast of Tabernacles",
+   "also": [
+    "feast of booths",
+    "tabernacles",
+    "Sukkot",
+    "feast of ingathering"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "An autumn feast, kept for seven days and then one more, when Israel lived in booths made of branches, to remember how God brought them out of Egypt. It was one of the three feasts for which they went up to Jerusalem.",
+    {
+     "quote": {
+      "who": "Josephus",
+      "work": "Antiquities of the Jews",
+      "place": "3.10.4",
+      "words": "we should then carry in our hands a branch of myrtle, and willow, and a bough of the palm-tree, with the addition of the pome citron",
+      "source": "josephus",
+      "at": "Antiquities 3.10.4"
+     }
+    },
+    "The Lord went up to it, and on the last day he stood and cried, “If any man thirst, let him come unto me, and drink.”"
+   ],
+   "refs": [
+    "LEV 23:34-36",
+    "LEV 23:40",
+    "LEV 23:42-43",
+    "DEU 16:16",
+    "JHN 7:2",
+    "JHN 7:37"
+   ],
+   "anchored": false,
+   "sources": [
+    "wright"
+   ],
+   "search": [
+    "feast of tabernacles meaning John 7"
+   ],
+   "video": [
+    "feast of tabernacles in the Bible explained"
+   ],
+   "ask": [
+    "What was the feast of tabernacles, how was it kept, and what did Christ say at it in the seventh chapter of John? Please name your sources."
+   ],
+   "links": [
+    {
+     "label": "Josephus, complete works (ccel.org)",
+     "url": "https://ccel.org/ccel/josephus/complete"
+    }
+   ]
+  },
+  {
+   "id": "jubilee",
+   "term": "Jubilee",
+   "also": [
+    "jubile",
+    "year of jubilee",
+    "fiftieth year"
+   ],
+   "group": "The worship of Israel",
+   "text": [
+    "The fiftieth year, after seven times seven years. Land that had been sold went back to the family it came from, and Israelites who had become servants went free. The King James Bible spells it “jubile”.",
+    {
+     "quote": {
+      "who": "Josephus",
+      "work": "Antiquities of the Jews",
+      "place": "3.12.3",
+      "words": "that fiftieth year is called by the Hebrews The Jubilee, wherein debtors are freed from their debts, and slaves are set at liberty",
+      "source": "josephus",
+      "at": "Antiquities 3.12.3"
+     }
+    },
+    "Isaiah speaks of a time “to proclaim liberty to the captives”. The Lord read those words in the synagogue at Nazareth, and said that they were fulfilled that day."
+   ],
+   "refs": [
+    "LEV 25:10",
+    "ISA 61:1-2",
+    "LUK 4:18-21"
+   ],
+   "anchored": false,
+   "check": "That Isaiah’s words look back to the jubilee is often said; the entry sets them side by side and does not claim it.",
+   "search": [
+    "year of jubilee in Leviticus 25 meaning"
+   ],
+   "video": [
+    "year of jubilee in the Bible explained"
+   ],
+   "ask": [
+    "What was the year of jubilee in the law of Moses, and how do Christians connect it with the words Christ read at Nazareth? Please name your sources."
+   ],
+   "links": [
+    {
+     "label": "Josephus, complete works (ccel.org)",
+     "url": "https://ccel.org/ccel/josephus/complete"
+    }
+   ]
+  },
+  {
+   "id": "quick",
+   "term": "Quick",
+   "also": [
+    "quicken",
+    "quickened",
+    "quickeneth",
+    "quickening",
+    "the quick and the dead"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "In the King James Bible quick means living, and not fast. By “the quick and the dead” is meant the living and the dead, and when the word of God is called “quick, and powerful”, it is called alive. To quicken is to give life: “quicken thou me according to thy word”. Older English service books keep the word in the Creed. St. Cyril’s English translator keeps it too, and sets beside it St. Paul’s “the dead and living”."
+   ],
+   "refs": [
+    "2TI 4:1",
+    "ACT 10:42",
+    "HEB 4:12",
+    "PSA 119:25",
+    "JHN 5:21",
+    "CYR 15:26"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "15:26",
+    "words": "For He doth reign for ever, who shall be judge of quick and dead, because for quick and dead He died. And as Paul says, For to this end Christ both died and lived again, that He might be Lord both of the dead and living",
+    "source": "cyril-catechetical",
+    "at": "CYR 15:26"
+   },
+   "sources": [
+    "wright",
+    "hapgood"
+   ],
+   "check": "That quick meant living in the English of 1611 is from Wright’s Bible Word-Book, which is named as the source. The Creed with this word is in Hapgood’s Service Book, and stands in the guide.",
+   "search": [
+    "quick and the dead meaning King James Bible"
+   ],
+   "video": [
+    "the quick and the dead meaning"
+   ],
+   "ask": [
+    "In the King James Bible and in the Creed, what do the words the quick and the dead mean, and what does quicken mean? Please give other places in that Bible where the word is used so."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 15 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310115.htm"
+    },
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
+   ]
+  },
+  {
+   "id": "charity",
+   "term": "Charity",
+   "also": [
+    "love",
+    "charitable",
+    "charitably"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "In the King James Bible charity means love: the love of God and of one’s neighbour, and not only gifts to the poor. It stands in some places for the same Greek word that is given as love in others. So St. Paul’s chapter on charity is his chapter on love: “the greatest of these is charity”. St. John Chrysostom’s English translators use the word so, where he calls charity the mother of all good things."
+   ],
+   "refs": [
+    "1CO 13:4",
+    "1CO 13:13",
+    "COL 3:14",
+    "1PE 4:8",
+    "1JN 4:8"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Matthew",
+    "place": "Homily 19",
+    "words": "And by this He at once takes away hatred, and quells pride, and casts out envy, and brings in the mother of all good things, even charity",
+    "source": "chrysostom",
+    "at": "Homily 19"
+   },
+   "sources": [
+    "wright"
+   ],
+   "check": "That charity means love, which is the meaning of the Greek, is from Wright’s Bible Word-Book, which is named as the source. That love elsewhere stands for the same Greek word is common knowledge and is not from a book held here.",
+   "search": [
+    "charity meaning love King James Bible 1 Corinthians 13"
+   ],
+   "video": [
+    "1 Corinthians 13 charity meaning love"
+   ],
+   "ask": [
+    "Why does the King James Bible say charity in the thirteenth chapter of First Corinthians where other Bibles say love, and what did the word mean then? Please say what St. John Chrysostom said about that chapter."
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 19 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200119.htm"
+    },
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
+   ]
+  },
+  {
+   "id": "suffer",
+   "term": "Suffer",
+   "also": [
+    "suffered",
+    "suffereth",
+    "suffer it to be so",
+    "suffer the little children"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "In the King James Bible to suffer often means to allow, as well as to bear pain. “Suffer the little children to come unto me” means let them come. “Suffer it to be so now” means let it be so now. When the Spirit “suffered them not”, he did not permit them. Which sense is meant must be told from the place. St. Cyril’s English translator uses the word in the same way."
+   ],
+   "refs": [
+    "MRK 10:14",
+    "MAT 3:15",
+    "ACT 16:7",
+    "1CO 10:13",
+    "CYR 11:20"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "11:20",
+    "words": "Suffer none to speak of a beginning of the Son in time",
+    "source": "cyril-catechetical",
+    "at": "CYR 11:20"
+   },
+   "check": "That suffer meant allow in the English of 1611 is common knowledge and is not from a book held here.",
+   "search": [
+    "suffer the little children meaning of suffer King James Bible"
+   ],
+   "video": [
+    "suffer the little children meaning"
+   ],
+   "ask": [
+    "In the King James Bible, what does the word suffer mean in the saying Suffer the little children to come unto me? Please give other places in that Bible where it means to allow, and some where it means to bear pain."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 11 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310111.htm"
+    }
+   ]
+  },
+  {
+   "id": "conversation",
+   "term": "Conversation",
+   "also": [
+    "manner of life",
+    "conduct",
+    "behaviour"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "In the King James Bible conversation means a way of living, and not talk. To be “holy in all manner of conversation” is to be holy in everything you do. St. Paul uses the word of how he lived before he believed. In one place, “our conversation is in heaven”, the Greek word means citizenship. St. John Chrysostom’s English translators use the word in the old way: we are to live on earth the life of those above."
+   ],
+   "refs": [
+    "1PE 1:15",
+    "GAL 1:13",
+    "PHP 1:27",
+    "PHP 3:20"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Matthew",
+    "place": "Homily 19",
+    "words": "so long to be earnest in showing forth the same conversation as those above",
+    "source": "chrysostom",
+    "at": "Homily 19"
+   },
+   "sources": [
+    "wright"
+   ],
+   "check": "What the word meant, and the Greek of Philippians 3:20, are from Wright’s Bible Word-Book, which is named as the source.",
+   "search": [
+    "conversation meaning King James Bible conduct"
+   ],
+   "video": [
+    "conversation in the King James Bible meaning"
+   ],
+   "ask": [
+    "In the King James Bible, what does the word conversation mean, as in the saying Be ye holy in all manner of conversation? Please give other places in that Bible where the word is used so."
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 19 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200119.htm"
+    },
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
+   ]
+  },
+  {
+   "id": "prevent",
+   "term": "Prevent",
+   "also": [
+    "prevented",
+    "preventest",
+    "go before"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "In the King James Bible to prevent means to go before, or to come first, and not to stop something. “I prevented the dawning of the morning” means: I was up before the dawn. “The God of my mercy shall prevent me” means that his mercy will come to meet me. St. Cyril’s English translator uses it so, where he says that the Lord’s kindness went before us and gave us repentance at baptism."
+   ],
+   "refs": [
+    "PSA 119:147",
+    "PSA 59:10",
+    "MAT 17:25",
+    "1TH 4:15",
+    "CYR 4:32"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "4:32",
+    "words": "the Lord, preventing us according to His loving-kindness, has granted repentance at Baptism",
+    "source": "cyril-catechetical",
+    "at": "CYR 4:32"
+   },
+   "sources": [
+    "wright"
+   ],
+   "check": "That prevent meant to go before is from Wright’s Bible Word-Book, which is named as the source.",
+   "search": [
+    "prevent meaning go before King James Bible"
+   ],
+   "video": [
+    "old words in the King James Bible explained"
+   ],
+   "ask": [
+    "In the King James Bible, what does the word prevent mean, as in the saying I prevented the dawning of the morning? Please give other places in that Bible where the word is used so."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 4 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310104.htm"
+    },
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
+   ]
+  },
+  {
+   "id": "ghost",
+   "term": "Ghost",
+   "also": [
+    "give up the ghost",
+    "gave up the ghost",
+    "yielded up the ghost"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "In the King James Bible ghost means spirit, and has nothing to do with the haunting of houses. The Holy Ghost is the Holy Spirit; the two names mean the same. To give up the ghost is to breathe one’s last: it is said of Abraham, and of the Lord on the cross. St. Cyril’s English translator uses the same words, and St. Cyril teaches that the Lord died because he was willing."
+   ],
+   "refs": [
+    "GEN 25:8",
+    "MRK 15:37",
+    "MAT 28:19",
+    "CYR 13:33"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "13:33",
+    "words": "And wouldest thou know that He laid not down His life by violence, nor yielded up the ghost against His will?",
+    "source": "cyril-catechetical",
+    "at": "CYR 13:33"
+   },
+   "sources": [
+    "wright"
+   ],
+   "check": "What ghost meant, and that it is now kept almost wholly for one Spirit, are from Wright’s Bible Word-Book, which is named as the source. The Holy Ghost has an entry of its own.",
+   "search": [
+    "ghost meaning spirit King James Bible Holy Ghost"
+   ],
+   "video": [
+    "Holy Ghost and Holy Spirit same meaning"
+   ],
+   "ask": [
+    "In the King James Bible, what does the word ghost mean, in the name Holy Ghost and in the words gave up the ghost? Please give places where each is found."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 13 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310113.htm"
+    },
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
+   ]
+  },
+  {
+   "id": "meat",
+   "term": "Meat",
+   "also": [
+    "meats",
+    "meat offering",
+    "sit at meat"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "In the King James Bible meat means food of any kind, and never only flesh. God gives herbs and fruit to man “for meat”. The meat offering was made of flour and oil, with no flesh in it. To sit “at meat” is to sit at table. So when the Lord says, “My meat is to do the will of him that sent me”, he means his food. St. John Chrysostom’s translators set drink and meat side by side."
+   ],
+   "refs": [
+    "GEN 1:29",
+    "LEV 2:1",
+    "MAT 3:4",
+    "MAT 9:10",
+    "JHN 4:34"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Matthew",
+    "place": "Homily 2",
+    "words": "thou wouldest not prefer either drink or meat to this history",
+    "source": "chrysostom",
+    "at": "Homily 2"
+   },
+   "sources": [
+    "wright"
+   ],
+   "check": "That meat meant food, and that no place in this Bible uses it for flesh alone, are from Wright’s Bible Word-Book, which is named as the source.",
+   "search": [
+    "meat meaning food King James Bible meat offering"
+   ],
+   "video": [
+    "old words in the King James Bible explained"
+   ],
+   "ask": [
+    "In the King James Bible, what does the word meat mean, and what was the meat offering? Please give other places in that Bible where the word is used so."
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 2 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200102.htm"
+    },
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
+   ]
+  },
+  {
+   "id": "let",
+   "term": "Let",
+   "also": [
+    "letteth",
+    "hinder",
+    "was let hitherto"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "Let had two meanings in old English, and they were opposites. Most often in the King James Bible it means to allow, as it does now. In a few places it means to hinder. “I will work, and who shall let it?” means: who will hold me back? St. Paul had often meant to come to Rome, “but was let hitherto”: until then he had been hindered. The place itself must show which is meant."
+   ],
+   "refs": [
+    "ISA 43:13",
+    "ROM 1:13",
+    "2TH 2:7"
+   ],
+   "anchored": false,
+   "sources": [
+    "wright"
+   ],
+   "check": "That let could mean to hinder is from Wright’s Bible Word-Book, which is named as the source.",
+   "search": [
+    "let meaning hinder King James Bible"
+   ],
+   "video": [
+    "old words in the King James Bible explained"
+   ],
+   "ask": [
+    "In the King James Bible, where does the word let mean to hinder and not to allow, as in Romans 1:13? Please say how a reader can tell which is meant."
+   ],
+   "links": [
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
+   ]
+  },
+  {
+   "id": "peculiar",
+   "term": "Peculiar",
+   "also": [
+    "peculiar people",
+    "peculiar treasure"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "In the King James Bible peculiar means one’s own, and not strange. The “peculiar people” are a people that belongs to God in a special way: it is said of Israel, and then of the Church. St. Cyril’s English translator uses the word so, where he says that Catholic is the Church’s own name."
+   ],
+   "refs": [
+    "DEU 14:2",
+    "TIT 2:14",
+    "1PE 2:9",
+    "CYR 18:26"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "18:26",
+    "words": "For this is the peculiar name of this Holy Church, the mother of us all",
+    "source": "cyril-catechetical",
+    "at": "CYR 18:26"
+   },
+   "sources": [
+    "wright"
+   ],
+   "check": "That peculiar meant one’s own is from Wright’s Bible Word-Book, which is named as the source.",
+   "search": [
+    "peculiar people meaning 1 Peter 2:9 King James Bible"
+   ],
+   "video": [
+    "a peculiar people 1 Peter 2:9 explained"
+   ],
+   "ask": [
+    "In the King James Bible, what does it mean to be a peculiar people, as in 1 Peter 2:9 and Deuteronomy 14:2? Please give other places in that Bible where the word is used so."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 18 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310118.htm"
+    },
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
+   ]
+  },
+  {
+   "id": "begat",
+   "term": "Begat",
+   "also": [
+    "beget",
+    "begotten",
+    "only begotten",
+    "begetteth"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "To beget is to be the father of someone; begat is the old past tense. The long lists in Genesis and Matthew use it: “Abraham begat Isaac”. The Church uses the same word, with care, of God the Father and his Son. The Son is “the only begotten of the Father”: he is from the Father, and there was never a time when he was not. St. Cyril of Jerusalem uses the word of them both, where he says how the Father and the Son know each other."
+   ],
+   "refs": [
+    "MAT 1:2",
+    "PSA 2:7",
+    "JHN 1:14",
+    "1JN 5:1",
+    "CYR 4:7",
+    "CYR 6:6"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "6:6",
+    "words": "He, who was begotten knoweth Him who begat; and He Who begat knoweth Him who is begotten",
+    "source": "cyril-catechetical",
+    "at": "CYR 6:6"
+   },
+   "check": "That begat is an old past tense is common knowledge and is not from a book held here. That the Son was before all ages is St. Cyril’s teaching in 4:7.",
+   "search": [
+    "only begotten Son meaning begotten not made"
+   ],
+   "video": [
+    "begotten not made Creed explained Orthodox"
+   ],
+   "ask": [
+    "What does the word begat mean in the Bible, and what does the Creed mean when it calls the Son begotten, not made? Please say what the ancient Fathers, such as St. Cyril of Jerusalem and St. Athanasius, said about it."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 6 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310106.htm"
+    },
+    {
+     "label": "St. Cyril, Catechetical Lecture 4 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310104.htm"
+    }
+   ]
+  },
+  {
+   "id": "verily",
+   "term": "Verily",
+   "also": [
+    "truly",
+    "verily, verily",
+    "in very deed"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "Truly. The Lord often begins with it: “verily I say unto you”. In St. John’s Gospel he says it twice, “Verily, verily”, when he is about to say something of great weight. In the Gospels it stands for the Hebrew word Amen, which the Church still says at the end of a prayer. St. Cyril’s English translator uses it as a common word, where he speaks of King Hezekiah."
+   ],
+   "refs": [
+    "MAT 5:18",
+    "JHN 3:3",
+    "CYR 2:15"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "2:15",
+    "words": "A great thing verily was this, but still small in comparison with what remains to be told",
+    "source": "cyril-catechetical",
+    "at": "CYR 2:15"
+   },
+   "sources": [
+    "wright"
+   ],
+   "check": "That verily stands for Amen in the New Testament is from Wright’s Bible Word-Book, which is named as the source. Amen has an entry of its own.",
+   "search": [
+    "verily verily I say unto you meaning Amen"
+   ],
+   "video": [
+    "verily verily I say unto you meaning"
+   ],
+   "ask": [
+    "What does the word verily mean in the King James Bible, and what word did Christ use? Please say why St. John gives it twice, and what the ancient Fathers said about it."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 2 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310102.htm"
+    },
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
+   ]
+  },
+  {
+   "id": "thee-and-thou",
+   "term": "Thee and thou",
+   "also": [
+    "thy",
+    "thine",
+    "ye and you"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "Thou, thee, thy and thine are used when one person is spoken to; ye, you and your when there are more than one. The old words show what “you” now hides. To Nicodemus the Lord says, “Marvel not that I said unto thee, Ye must be born again”: he is speaking to one man, about everyone. To St. Peter he says, “Satan hath desired to have you”, meaning all the disciples; then, “I have prayed for thee”, meaning Peter. God too is called thou, as any one person was."
+   ],
+   "refs": [
+    "JHN 3:7",
+    "LUK 22:31-32",
+    "MAT 6:9"
+   ],
+   "anchored": false,
+   "sources": [
+    "kjv"
+   ],
+   "check": "How these words are used is shown by the verses named. That they are not a special form for speaking to God is common knowledge and is not from a book held here.",
+   "search": [
+    "thee thou ye you meaning King James Bible singular plural"
+   ],
+   "video": [
+    "thee thou ye King James Bible explained"
+   ],
+   "ask": [
+    "In the King James Bible, what is the difference between thou and ye, and between thee and you? Please show some places where it changes how a verse is understood."
+   ]
+  },
+  {
+   "id": "careful",
+   "term": "Careful",
+   "also": [
+    "carefulness",
+    "full of care"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "In the King James Bible careful most often means anxious: full of cares. “Be careful for nothing” does not mean that we may be careless. It means: do not be anxious about anything, but tell God what you need. The Lord says gently to Martha that she is “careful and troubled about many things”. Jeremiah says that the man who trusts in the LORD is like a tree by the water, that is not “careful in the year of drought”."
+   ],
+   "refs": [
+    "PHP 4:6",
+    "LUK 10:41",
+    "JER 17:7-8"
+   ],
+   "anchored": false,
+   "sources": [
+    "wright"
+   ],
+   "check": "That careful meant anxious is from Wright’s Bible Word-Book, which is named as the source.",
+   "search": [
+    "be careful for nothing meaning Philippians 4:6"
+   ],
+   "video": [
+    "Philippians 4:6 be careful for nothing explained"
+   ],
+   "ask": [
+    "In the King James Bible, what does St. Paul mean by Be careful for nothing in Philippians 4:6? Please say what the ancient Fathers, such as St. John Chrysostom, said about that verse."
+   ],
+   "links": [
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
+   ]
+  },
+  {
+   "id": "by-and-by",
+   "term": "By and by",
+   "also": [
+    "immediately",
+    "at once",
+    "presently"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "In the King James Bible by and by means at once, and not after a while. The daughter of Herodias asks for the head of John the Baptist “by and by”: she wants it there and then. In the parable of the sower the man with no root is offended by and by, as soon as trouble comes. When the Lord speaks of wars and says that “the end is not by and by”, he means that it will not follow at once."
+   ],
+   "refs": [
+    "MRK 6:25",
+    "MAT 13:21",
+    "LUK 21:9"
+   ],
+   "anchored": false,
+   "sources": [
+    "wright"
+   ],
+   "check": "That by and by meant immediately is from Wright’s Bible Word-Book, which is named as the source.",
+   "search": [
+    "by and by meaning immediately King James Bible"
+   ],
+   "video": [
+    "old words in the King James Bible explained"
+   ],
+   "ask": [
+    "In the King James Bible, what do the words by and by mean in Mark 6:25 and Luke 21:9? Please name other old words of time that are easily misread."
+   ],
+   "links": [
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
+   ]
+  },
+  {
+   "id": "bowels",
+   "term": "Bowels",
+   "also": [
+    "bowels of mercies",
+    "bowels of compassion",
+    "tender mercies"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "In the King James Bible the bowels are often spoken of as we speak of the heart: the place where pity and love are felt. To put on “bowels of mercies” is to have a tender and merciful heart, and to shut up one’s bowels against a brother in need is to feel nothing for him. St. Paul longs for his people “in the bowels of Jesus Christ”. St. John Chrysostom’s English translators speak so of the Lord himself, when he heals the man with the withered hand."
+   ],
+   "refs": [
+    "PHP 1:8",
+    "COL 3:12",
+    "1JN 3:17",
+    "MAT 12:10-13"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Matthew",
+    "place": "Homily 40",
+    "words": "See the tender bowels of the Lord. “He set him in the midst,” that by the sight He might subdue them",
+    "source": "chrysostom",
+    "at": "Homily 40"
+   },
+   "sources": [
+    "wright"
+   ],
+   "check": "That the word meant compassion is from Wright’s Bible Word-Book, which is named as the source.",
+   "search": [
+    "bowels of mercies meaning King James Bible"
+   ],
+   "video": [
+    "old words in the King James Bible explained"
+   ],
+   "ask": [
+    "In the King James Bible, what does St. Paul mean by bowels of mercies, and why does he speak of the bowels where we would say the heart? Please give other places in that Bible where the word is used so."
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 40 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200140.htm"
+    },
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
+   ]
+  },
+  {
+   "id": "divers",
+   "term": "Divers",
+   "also": [
+    "diverse",
+    "various",
+    "sundry"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "In the King James Bible divers means various, or several, and has nothing to do with diving. The Lord healed people “sick of divers diseases”: of many kinds. God spoke of old “in divers manners”, in different ways. It is the same word as diverse. St. Cyril’s English translator uses it in the same way."
+   ],
+   "refs": [
+    "MRK 1:34",
+    "HEB 1:1",
+    "CYR 4:6"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "4:6",
+    "words": "many have gone astray in divers ways from the One God",
+    "source": "cyril-catechetical",
+    "at": "CYR 4:6"
+   },
+   "sources": [
+    "wright"
+   ],
+   "check": "That divers meant different or various is from Wright’s Bible Word-Book, which is named as the source.",
+   "search": [
+    "divers meaning various King James Bible"
+   ],
+   "video": [
+    "old words in the King James Bible explained"
+   ],
+   "ask": [
+    "In the King James Bible, what does the word divers mean, as in divers diseases and divers manners? Please give other places in that Bible where the word is used so."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 4 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310104.htm"
+    },
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
+   ]
+  },
+  {
+   "id": "wist-and-wot",
+   "term": "Wist and wot",
+   "also": [
+    "wist",
+    "wot",
+    "wotteth",
+    "wit"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "Old forms of a verb that means to know. Wot is know, and wist is knew. The Lord asks, “wist ye not that I must be about my Father’s business?” He means: did you not know? When St. Peter spoke on the mountain, “he wist not what to say”: he did not know. St. Paul asks, “Wot ye not what the scripture saith of Elias?” The same verb is left in the words “to wit”, which mean namely."
+   ],
+   "refs": [
+    "LUK 2:49",
+    "MRK 9:6",
+    "ROM 11:2",
+    "ROM 8:23"
+   ],
+   "anchored": false,
+   "sources": [
+    "wright"
+   ],
+   "check": "What wist and wot mean is from Wright’s Bible Word-Book, which is named as the source.",
+   "search": [
+    "wist and wot meaning know King James Bible"
+   ],
+   "video": [
+    "old words in the King James Bible explained"
+   ],
+   "ask": [
+    "In the King James Bible, what do the words wist and wot mean, as in Wist ye not that I must be about my Father’s business? Please give other places in that Bible where the word is used so."
+   ],
+   "links": [
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
+   ]
+  },
+  {
+   "id": "virtue",
+   "term": "Virtue",
+   "also": [
+    "power",
+    "virtue had gone out of him"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "In the Gospels of the King James Bible virtue means power. When a sick woman touched his garment the Lord knew “that virtue had gone out of him”, and the crowd sought to touch him, “for there went virtue out of him, and healed them all”. In the letters of the apostles it has its present meaning, goodness. St. Cyril’s English translator uses the old sense of the bones of Elisha, which raised a dead man."
+   ],
+   "refs": [
+    "MRK 5:30",
+    "LUK 6:19",
+    "PHP 4:8",
+    "2KI 13:21",
+    "CYR 18:16"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "18:16",
+    "words": "a virtue resides in the body of the saints, because of the righteous soul which has for so many years dwelt in it, and used it as its minister",
+    "source": "cyril-catechetical",
+    "at": "CYR 18:16"
+   },
+   "sources": [
+    "wright"
+   ],
+   "check": "That virtue meant might or power is from Wright’s Bible Word-Book, which is named as the source.",
+   "search": [
+    "virtue had gone out of him meaning power"
+   ],
+   "video": [
+    "Mark 5:30 virtue gone out of him explained"
+   ],
+   "ask": [
+    "In the King James Bible, what does it mean that virtue had gone out of him in Mark 5:30? Please say what the ancient Fathers said about the woman who touched his garment, and name the works."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 18 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310118.htm"
+    },
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
+   ]
+  },
+  {
+   "id": "corn",
+   "term": "Corn",
+   "also": [
+    "grain",
+    "ears of corn",
+    "corn of wheat"
+   ],
+   "group": "Old words of the King James Bible",
+   "text": [
+    "In the King James Bible corn means grain, such as wheat and barley. It never means the maize that Americans call corn, which came from the New World. The disciples plucked “the ears of corn”, which were ears of grain. One “corn of wheat” is a single grain: it falls into the ground and dies, and bears much fruit. St. Cyril of Jerusalem takes the same picture for the rising of the dead."
+   ],
+   "refs": [
+    "GEN 41:49",
+    "MRK 2:23",
+    "JHN 12:24",
+    "CYR 4:30"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "4:30",
+    "words": "He who raises the corn, which is sown for our sakes, as year by year it dies,—will He have difficulty in raising us up",
+    "source": "cyril-catechetical",
+    "at": "CYR 4:30"
+   },
+   "sources": [
+    "wright"
+   ],
+   "check": "That a corn is a grain is from Wright’s Bible Word-Book, which is named as the source. What is said of maize is common knowledge and is not from a book held here.",
+   "search": [
+    "corn meaning grain King James Bible"
+   ],
+   "video": [
+    "corn of wheat John 12:24 explained"
+   ],
+   "ask": [
+    "In the King James Bible, what does the word corn mean, and what does Christ mean by a corn of wheat in John 12:24? Please say what the ancient Fathers said about that picture, and name the works."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 4 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310104.htm"
+    },
+    {
+     "label": "Wright, The Bible Word-Book (archive.org)",
+     "url": "https://archive.org/details/biblewordbookglo00eastiala"
+    }
    ]
   }
  ]

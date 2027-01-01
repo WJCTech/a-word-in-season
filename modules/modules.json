@@ -106,9 +106,9 @@
       "module": "dictionary",
       "name": "Plain words",
       "by": "Written by AI",
-      "about": "Short, plain explanations of words met in the study helps and of words heard in an Orthodox church. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
-      "version": "2027-01-01.7",
-      "size": 205092
+      "about": "Short, plain explanations of words met in the study helps, heard in an Orthodox church, or read in the Bible. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
+      "version": "2027-01-01.11",
+      "size": 279285
     },
     {
       "id": "acts-helps",
