@@ -1,0 +1,1553 @@
+{
+ "module": "guide",
+ "id": "guide",
+ "name": "New to the Orthodox Church?",
+ "by": "A short guide",
+ "label": "Written by AI.",
+ "checked": "Checked by WJCTech.",
+ "about": "A short guide for someone who is not Orthodox, or is only asking: what to expect at a first visit, why there are icons, and how to begin. It explains and does not argue. Written by AI; where a section rests on a Father, his words are shown with it.",
+ "source": "Written by AI. The words quoted are from the public-domain translations named with them, and the King James Bible.",
+ "version": "2027-01-01.5",
+ "opened": "2027-01-01",
+ "works": {
+  "apostolic-constitutions": {
+   "cite": "Constitutions of the Holy Apostles, edited by James Donaldson (Ante-Nicene Fathers, vol. 7, Buffalo, 1886)",
+   "copy": "https://ccel.org/ccel/schaff/anf07"
+  },
+  "athanasius-antony": {
+   "cite": "St. Athanasius, Life of Antony, translated by H. Ellershaw (Nicene and Post-Nicene Fathers, second series, vol. 4, 1892)",
+   "copy": "https://ccel.org/ccel/schaff/npnf204"
+  },
+  "athanasius-incarnation": {
+   "cite": "St. Athanasius, On the Incarnation of the Word, translated by Archibald Robertson (Nicene and Post-Nicene Fathers, second series, vol. 4, 1892)",
+   "copy": "https://ccel.org/ccel/schaff/npnf204"
+  },
+  "councils-icons": {
+   "cite": "The Seven Ecumenical Councils, edited by Henry R. Percival (Nicene and Post-Nicene Fathers, second series, vol. 14, New York, 1900)",
+   "copy": "https://ccel.org/ccel/schaff/npnf214"
+  },
+  "cyril-catechetical": {
+   "cite": "St. Cyril of Jerusalem, Catechetical Lectures, translated by R. W. Church and revised by Edwin Hamilton Gifford (Nicene and Post-Nicene Fathers, second series, vol. 7, New York, 1894)",
+   "copy": "https://ccel.org/ccel/schaff/npnf207"
+  },
+  "damascene-faith": {
+   "cite": "St. John of Damascus, An Exact Exposition of the Orthodox Faith, translated by S. D. F. Salmond (Nicene and Post-Nicene Fathers, second series, vol. 9, New York, 1899)",
+   "copy": "https://ccel.org/ccel/schaff/npnf209"
+  },
+  "damascene-images": {
+   "cite": "St. John of Damascus, On Holy Images, followed by three sermons on the Assumption, translated by Mary H. Allies (London, Thomas Baker, 1898)",
+   "copy": "https://www.gutenberg.org/ebooks/49917"
+  },
+  "didache": {
+   "cite": "The Teaching of the Twelve Apostles, translated by Isaac H. Hall and John T. Napier (Ante-Nicene Fathers, vol. 7, Buffalo, 1886)",
+   "copy": "https://ccel.org/ccel/schaff/anf07"
+  },
+  "hapgood": {
+   "cite": "Isabel Florence Hapgood, Service Book of the Holy Orthodox-Catholic Apostolic Church, revised edition (New York, Association Press, 1922; first printed 1906)",
+   "copy": "https://archive.org/details/cu31924029363128",
+   "note": "It gives the Russian use of its day, in English. Customs differ from one parish to another."
+  }
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "title": "What the Orthodox Church is",
+   "sections": [
+    {
+     "id": "G.1.apostles",
+     "title": "The Church of the apostles",
+     "text": [
+      "The Orthodox Church does not trace herself to a founder later than the apostles. She understands herself to be the Church that began at Jerusalem on the day of Pentecost and has gone on without a break since: the same faith, and the same worship at its heart, handed from one generation to the next.",
+      "The book of Acts says of the first Christians that they “continued stedfastly in the apostles’ doctrine and fellowship, and in breaking of bread, and in prayers.” Those four things are still what an Orthodox parish is for. It was at Antioch that “the disciples were called Christians first”, and there is an Orthodox Church of Antioch to this day.",
+      "Orthodox means right belief, and right worship. It is not the name of a nation or of a style. It is the Church’s own word for keeping what she was given."
+     ],
+     "refs": [
+      "ACT 2:1-4",
+      "ACT 2:42",
+      "ACT 11:26"
+     ],
+     "anchored": false,
+     "check": "How the Orthodox Church understands herself, and that the Church of Antioch continues, is common knowledge, and not from a book held here. It is given as her own understanding and is not argued.",
+     "terms": [
+      "church",
+      "apostle",
+      "pentecost",
+      "orthodox"
+     ],
+     "search": [
+      "what is the Orthodox Church"
+     ],
+     "video": [
+      "what is the Orthodox Church introduction"
+     ],
+     "ask": [
+      "What does the Orthodox Church say about her own beginning, and how does she connect herself with the Church of the apostles in the book of Acts? Please explain it plainly for someone who is new to it."
+     ]
+    },
+    {
+     "id": "G.1.catholic",
+     "title": "One, holy, catholic and apostolic",
+     "text": [
+      "The Creed calls the Church one, holy, catholic and apostolic. One, because Christ has one Body. Holy, because God dwells in her, and not because her members are without sin. Apostolic, because she holds what the apostles taught, and her bishops were ordained by bishops before them, back to the apostles.",
+      "Catholic is an old word that means whole. It is older than any of the divisions among Christians, and Orthodox Christians still say it of the Church at every Liturgy. St. Cyril of Jerusalem explained the word to those who were preparing for baptism in the fourth century."
+     ],
+     "refs": [
+      "EPH 4:4-6",
+      "1TI 3:15",
+      "CYR 18:23"
+     ],
+     "anchored": true,
+     "anchor": {
+      "who": "St. Cyril of Jerusalem",
+      "work": "Catechetical Lectures",
+      "place": "18:23",
+      "words": "It is called Catholic then because it extends over all the world, from one end of the earth to the other; and because it teaches universally and completely one and all the doctrines which ought to come to men’s knowledge, concerning things both visible and invisible, heavenly and earthly",
+      "source": "cyril-catechetical",
+      "at": "CYR 18:23"
+     },
+     "check": "What is said of the bishops is common knowledge, and not from a book held here.",
+     "terms": [
+      "catholic",
+      "church",
+      "creed",
+      "bishop"
+     ],
+     "search": [
+      "one holy catholic and apostolic Church Orthodox meaning"
+     ],
+     "video": [
+      "the four marks of the Church Orthodox explained"
+     ],
+     "ask": [
+      "What does the Orthodox Church mean when she calls the Church one, holy, catholic and apostolic? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about the word catholic."
+     ],
+     "links": [
+      {
+       "label": "St. Cyril, Catechetical Lecture 18 (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/310118.htm"
+      }
+     ]
+    },
+    {
+     "id": "G.1.councils",
+     "title": "The councils",
+     "text": [
+      "When a question arose that touched the faith itself, the bishops met to settle it together, as the apostles had met at Jerusalem and written, “it seemed good to the Holy Ghost, and to us”. Seven of these meetings are called the Ecumenical Councils. The first was at Nicaea in the year 325, and the seventh at Nicaea again in 787.",
+      "The Orthodox Church does not think of the councils as adding to the faith. When someone taught otherwise, they said, in words chosen with great care, what had been believed from the beginning. The first two gave the Church the Creed. The seventh upheld the icons, and its bishops said of their own work:",
+      {
+       "quote": {
+        "who": "The Seventh Ecumenical Council",
+        "work": "The Decree",
+        "place": "",
+        "words": "To make our confession short, we keep unchanged all the ecclesiastical traditions handed down to us, whether in writing or verbally",
+        "source": "councils-icons",
+        "at": "Seventh Ecumenical Council, Decree"
+       }
+      },
+      "That is how the Orthodox Church still regards what the councils settled: as kept, and not as invented."
+     ],
+     "refs": [
+      "ACT 15:6",
+      "ACT 15:28"
+     ],
+     "anchored": false,
+     "sources": [
+      "councils-icons"
+     ],
+     "check": "The number and the years of the councils, and that the first two gave the Creed, is common knowledge, and not from a book held here.",
+     "terms": [
+      "council",
+      "creed",
+      "icon",
+      "bishop"
+     ],
+     "search": [
+      "the seven ecumenical councils Orthodox"
+     ],
+     "video": [
+      "the seven ecumenical councils explained Orthodox"
+     ],
+     "ask": [
+      "What were the seven Ecumenical Councils, and how does the Orthodox Church understand their authority? Please give the year and the chief question of each, and say where the ancient sources can be read."
+     ],
+     "links": [
+      {
+       "label": "The Council of Nicaea, 325 (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/3801.htm"
+      },
+      {
+       "label": "The Seventh Ecumenical Council (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/3819.htm"
+      }
+     ]
+    },
+    {
+     "id": "G.1.east-west",
+     "title": "East and West",
+     "text": [
+      "For about a thousand years the Christians of the Greek-speaking East and of the Latin-speaking West were one Church, though they lived far apart. Over several centuries they drew apart, and the break between them is commonly dated to the year 1054.",
+      "This guide does not tell that story, and it judges no one in it. It is enough to know that the Orthodox Church is the Church of the East as it went on: the ancient churches of Constantinople, Alexandria, Antioch and Jerusalem, and the churches that grew from them among the Slavs, in Romania, in Georgia and elsewhere.",
+      "If you come from another Christian tradition you will find much that you know: the Scriptures, the Creed, the Lord’s Prayer, the great feasts. You will also find things that are strange to you. Both are worth bringing to a priest, who will not be surprised by your questions."
+     ],
+     "refs": [],
+     "anchored": false,
+     "check": "The year 1054 and the list of churches is common knowledge, and not from a book held here. Nothing is said of the causes, by design.",
+     "terms": [
+      "patriarch",
+      "creed",
+      "lords-prayer"
+     ],
+     "search": [
+      "history of the Orthodox Church"
+     ],
+     "video": [
+      "history of the Orthodox Church overview"
+     ],
+     "ask": [
+      "How did the Christian East and West come to be divided, and what is the year 1054 remembered for? Please tell it fairly, as each side tells it, and name sources from more than one tradition, Orthodox included."
+     ]
+    },
+    {
+     "id": "G.1.america",
+     "title": "How she came to America",
+     "text": [
+      "The Orthodox Church came to America by two roads. In 1794 monks from Russia landed at Kodiak, in Alaska, and preached among the native peoples there, and Orthodox Christians have been in America ever since. Then, from the late nineteenth century, people came from Greece, from the Middle East, from Russia and Ukraine, from Serbia, Romania, Bulgaria, Albania and other lands, and built churches where they settled.",
+      "That is why Orthodox parishes in America carry different names and answer to different bishops. They are one Church: one faith, one Liturgy, and Communion shared among them. The Lord told his apostles to “teach all nations”, and each of these peoples brought the same Church in its own language. Today many parishes serve mostly or wholly in English, and many of their people were not born Orthodox.",
+      "Chapter 6 shows how to find the parishes near you."
+     ],
+     "refs": [
+      "MAT 28:19-20"
+     ],
+     "anchored": false,
+     "check": "The mission of 1794, the later comings, and what is said of parishes today is common knowledge, and not from a book held here.",
+     "terms": [
+      "liturgy",
+      "bishop",
+      "monk"
+     ],
+     "search": [
+      "history of the Orthodox Church in America",
+      "Orthodox mission to Alaska 1794"
+     ],
+     "video": [
+      "Orthodox Christianity in America history"
+     ],
+     "ask": [
+      "How did the Orthodox Church come to North America, from the mission to Alaska in 1794 to the present, and why are there several Orthodox churches there under different names? Please name your sources."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "What she believes",
+   "sections": [
+    {
+     "id": "G.2.creed",
+     "title": "The Creed",
+     "text": [
+      "The Orthodox Church says what she believes in one short text, the Creed. It was set forth by the councils of 325 and 381, and she keeps it as it was set forth. It is said or sung at every Divine Liturgy, and at every baptism, where a godparent says it for an infant.",
+      "Here it is as an old English service book gives it for the Liturgy.",
+      {
+       "quote": {
+        "who": "Isabel Hapgood",
+        "work": "Service Book of the Holy Orthodox-Catholic Apostolic Church",
+        "place": "",
+        "words": "I believe in one God the Father Almighty, Maker of heaven and earth, And of all things visible and invisible: And in one Lord Jesus Christ, Son of God, the only-begotten. Begotten of his Father before all worlds; Light of Light, Very God of very God, Begotten, not made; Being of one Essence with the Father; By whom all things were made; Who, for us men, and for our salvation, came down from heaven, And was incarnate by the Holy Ghost of the Virgin Mary, And was made man. And was crucified also for us under Pontius Pilate, and suffered and was buried. And the third day he rose again, according to the Scriptures. And ascended into heaven, And sitteth on the right hand of the Father. And he shall come again with glory to judge both the quick and the dead; Whose kingdom shall have no end.",
+        "source": "hapgood",
+        "at": "The Divine Liturgy, the Creed"
+       }
+      },
+      {
+       "quote": {
+        "who": "Isabel Hapgood",
+        "work": "Service Book of the Holy Orthodox-Catholic Apostolic Church",
+        "place": "",
+        "words": "And in the Holy Ghost, the Lord, Giver of Life, Who proceedeth from the Father, Who with the Father and the Son together is worshipped and glorified, Who spake by the Prophets. In one Holy Catholic and Apostolic Church. I acknowledge one Baptism for the remission of sins. I look for the Resurrection of the dead, And the Life of the world to come. Amen.",
+        "source": "hapgood",
+        "at": "The Divine Liturgy, the Creed"
+       }
+      },
+      "St. Cyril of Jerusalem, handing a creed to those who were preparing for baptism, told them what a creed is, and why they should learn it by heart."
+     ],
+     "refs": [
+      "CYR 5:12"
+     ],
+     "anchored": true,
+     "anchor": {
+      "who": "St. Cyril of Jerusalem",
+      "work": "Catechetical Lectures",
+      "place": "5:12",
+      "words": "For since all cannot read the Scriptures, some being hindered as to the knowledge of them by want of learning, and others by a want of leisure, in order that the soul may not perish from ignorance, we comprise the whole doctrine of the Faith in a few lines.",
+      "source": "cyril-catechetical",
+      "at": "CYR 5:12"
+     },
+     "sources": [
+      "hapgood"
+     ],
+     "check": "That the Creed is said at every Liturgy and at baptism is what is commonly done now. No book held here says it. The creed St. Cyril handed on was that of Jerusalem, an earlier one, and its wording differs from this.",
+     "terms": [
+      "creed",
+      "council",
+      "liturgy",
+      "baptism",
+      "godparent"
+     ],
+     "search": [
+      "Nicene Creed Orthodox explained"
+     ],
+     "video": [
+      "Nicene Creed sung in an Orthodox church"
+     ],
+     "ask": [
+      "What is the Nicene Creed, how did the councils of 325 and 381 come to set it forth, and how does the Orthodox Church use it today? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about learning a creed."
+     ],
+     "links": [
+      {
+       "label": "Hapgood, Service Book (archive.org)",
+       "url": "https://archive.org/details/cu31924029363128"
+      },
+      {
+       "label": "The Council of Nicaea, 325 (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/3801.htm"
+      }
+     ]
+    },
+    {
+     "id": "G.2.trinity",
+     "title": "One God: the Father, the Son and the Holy Spirit",
+     "text": [
+      "Christians believe in one God. The Orthodox Church confesses that this one God is the Father, the Son and the Holy Spirit: not three gods, and not one who only appears in three ways, but three who are one in being. She calls this the Holy Trinity. The Lord sent his apostles to baptize “in the name of the Father, and of the Son, and of the Holy Ghost”: one name, and three who are named.",
+      "She does not claim to explain it. She received it, she worships, and she guards the words that keep it from being made smaller. Nearly every Orthodox prayer begins or ends with the three names, and you will hear them many times in any service.",
+      "St. John of Damascus says that it is the same God in both Testaments."
+     ],
+     "refs": [
+      "MAT 28:19",
+      "2CO 13:14"
+     ],
+     "anchored": true,
+     "anchor": {
+      "who": "St. John of Damascus",
+      "work": "An Exact Exposition of the Orthodox Faith",
+      "place": "4.17",
+      "words": "It is one and the same God Whom both the Old and the New Testament proclaim, Who is praised and glorified in the Trinity",
+      "source": "damascene-faith",
+      "at": "Orthodox Faith 4.17"
+     },
+     "terms": [
+      "trinity",
+      "holy-spirit"
+     ],
+     "search": [
+      "the Holy Trinity Orthodox teaching"
+     ],
+     "video": [
+      "the Holy Trinity explained Orthodox"
+     ],
+     "ask": [
+      "How does the Orthodox Church teach that God is one and yet Father, Son and Holy Spirit? Please say what the ancient Fathers, such as St. John of Damascus and St. Basil, said, and explain it plainly for a beginner."
+     ],
+     "links": [
+      {
+       "label": "St. John of Damascus, Exposition of the Orthodox Faith, book 4 (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/33044.htm"
+      }
+     ]
+    },
+    {
+     "id": "G.2.incarnation",
+     "title": "God became man",
+     "text": [
+      "At the centre of the faith is a person. The Son of God, who is God before all ages, became a man, born of the Virgin Mary: Jesus Christ, truly God and truly man. St. John writes, “the Word was made flesh, and dwelt among us”. He taught and healed, was crucified, died and was buried, and on the third day rose from the dead in the body.",
+      "Why did he do it? The Orthodox answer is that he came not only to forgive but to heal and to raise. He took what is ours, even death, to give us what is his. St. Peter speaks of our becoming “partakers of the divine nature”. St. Athanasius put it in a sentence that has been repeated ever since.",
+      "That sentence does not mean that a human being becomes God by nature. It means a real sharing in God’s own life, by his gift."
+     ],
+     "refs": [
+      "JHN 1:14",
+      "2PE 1:4",
+      "1CO 15:20",
+      "INC 54"
+     ],
+     "anchored": true,
+     "anchor": {
+      "who": "St. Athanasius",
+      "work": "On the Incarnation",
+      "place": "54",
+      "words": "For He was made man that we might be made God; and He manifested Himself by a body that we might receive the idea of the unseen Father; and He endured the insolence of men that we might inherit immortality.",
+      "source": "athanasius-incarnation",
+      "at": "INC 54"
+     },
+     "terms": [
+      "incarnation",
+      "word",
+      "deification",
+      "resurrection",
+      "mother-of-god"
+     ],
+     "search": [
+      "why did God become man Orthodox"
+     ],
+     "video": [
+      "On the Incarnation St. Athanasius explained"
+     ],
+     "ask": [
+      "Why, in Orthodox teaching, did the Son of God become man, and what did St. Athanasius mean in On the Incarnation when he said that he was made man that we might be made God? Please explain it plainly."
+     ]
+    },
+    {
+     "id": "G.2.scripture",
+     "title": "Scripture, and what was handed down",
+     "text": [
+      "The Bible is the Church’s book. It is read at every service, the Psalms most of all, and the book of the Gospels lies on the altar and is carried in honour among the people. St. Cyril told his hearers to accept nothing about the faith without the Scriptures, even from him.",
+      "The Orthodox Church also holds that the apostles handed on more than writings: a way of worship, of baptizing, of praying, and of reading the Scriptures themselves. St. Paul writes, “hold the traditions which ye have been taught, whether by word, or our epistle”. She does not set this against Scripture. She receives both together, as one gift kept in one life, and she reads the Bible with those who have preached on it from the beginning.",
+      "Her Old Testament follows the ancient translation called the Septuagint, and so it has some books that many English Bibles print apart or leave out."
+     ],
+     "refs": [
+      "2TH 2:15",
+      "2TI 3:16",
+      "CYR 4:17"
+     ],
+     "anchored": true,
+     "anchor": {
+      "who": "St. Cyril of Jerusalem",
+      "work": "Catechetical Lectures",
+      "place": "4:17",
+      "words": "For concerning the divine and holy mysteries of the Faith, not even a casual statement must be delivered without the Holy Scriptures",
+      "source": "cyril-catechetical",
+      "at": "CYR 4:17"
+     },
+     "check": "What is said of the book of the Gospels and of the Old Testament is common knowledge, and not from a book held here.",
+     "terms": [
+      "tradition",
+      "fathers",
+      "septuagint",
+      "gospel"
+     ],
+     "search": [
+      "Scripture and Tradition in the Orthodox Church"
+     ],
+     "video": [
+      "how Orthodox Christians read the Bible"
+     ],
+     "ask": [
+      "How does the Orthodox Church understand the Bible and holy Tradition together? Please say what the ancient Fathers, such as St. Cyril of Jerusalem and St. Basil, said about Scripture and about what was handed down unwritten."
+     ]
+    },
+    {
+     "id": "G.2.church",
+     "title": "The Church, and the life to come",
+     "text": [
+      "This faith is not held alone. A person enters the Church by baptism, is anointed with chrism, and is fed at the Liturgy. The Church calls these acts Mysteries, because in them God does more than is seen. Those who have died in Christ are still members of the same Church: Orthodox Christians ask the saints for their prayers, as they would ask a friend, and they pray for their own dead.",
+      "And the Church looks forward. The Creed ends with the resurrection of the dead and the life of the world to come. The Christian hope is not to escape the body or the world, but to see both raised and made new when Christ comes again. St. John of Damascus says why Christians do not speak of the dead as others do."
+     ],
+     "refs": [
+      "1CO 15:20",
+      "1TH 4:13-14",
+      "REV 21:5"
+     ],
+     "anchored": true,
+     "anchor": {
+      "who": "St. John of Damascus",
+      "work": "An Exact Exposition of the Orthodox Faith",
+      "place": "4.15",
+      "words": "For from the time when He that is Himself life and the Author of life was reckoned among the dead, we do not call those dead who have fallen asleep in the hope of the resurrection and in faith on Him.",
+      "source": "damascene-faith",
+      "at": "Orthodox Faith 4.15"
+     },
+     "terms": [
+      "mystery",
+      "baptism",
+      "chrism",
+      "prayers-of-the-saints",
+      "prayer-for-the-departed",
+      "falling-asleep",
+      "second-coming"
+     ],
+     "search": [
+      "Orthodox teaching on the resurrection of the dead"
+     ],
+     "video": [
+      "the sacraments of the Orthodox Church explained"
+     ],
+     "ask": [
+      "What does the Orthodox Church teach about the Mysteries, about the saints and the departed, and about the resurrection of the dead? Please say what the ancient Fathers, such as St. John of Damascus, said about those who have fallen asleep."
+     ],
+     "links": [
+      {
+       "label": "St. John of Damascus, Exposition of the Orthodox Faith, book 4 (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/33044.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "What to expect at a first visit",
+   "sections": [
+    {
+     "id": "G.3.welcome",
+     "title": "You may simply come",
+     "text": [
+      "Anyone may come into an Orthodox church and be present at a service. You do not need to be invited, to know what to do, or to believe already. When Nathanael doubted, Philip did not argue with him. He said, “Come and see.”",
+      "It helps to tell someone that you are new: the priest, if you have written to him beforehand, or whoever greets you at the door. Then stand where you are comfortable, a little way back, and watch and listen. Nobody expects a visitor to do what the others do.",
+      "Customs differ from one parish to another. What follows is what you are likely to meet, not a rule."
+     ],
+     "refs": [
+      "JHN 1:46",
+      "PSA 122:1"
+     ],
+     "anchored": false,
+     "check": "That anyone may come, and the advice to say that you are new, is what is commonly done now. No book held here says it.",
+     "terms": [],
+     "search": [
+      "visiting an Orthodox church for the first time"
+     ],
+     "video": [
+      "first visit to an Orthodox church what to expect"
+     ],
+     "ask": [
+      "I am not Orthodox and I would like to visit an Orthodox church for the first time. What should I know before I go, and what will not be expected of me? Please keep to what is common to Orthodox parishes, and say where customs differ."
+     ]
+    },
+    {
+     "id": "G.3.senses",
+     "title": "What you will see and hear",
+     "text": [
+      "Nearly all of the service is sung or chanted, by the priest, the deacon, the singers and the people in turn. There is incense. There are candles and lamps, and icons on the walls and on the screen before the altar. People make the sign of the cross, bow, light candles and kiss the icons.",
+      "It can seem a great deal at first. The reason for it is simple, and St. John of Damascus gives it: we are soul and body, and so we pray with both."
+     ],
+     "refs": [
+      "PSA 141:2",
+      "PSA 96:9"
+     ],
+     "anchored": true,
+     "anchor": {
+      "who": "St. John of Damascus",
+      "work": "An Exact Exposition of the Orthodox Faith",
+      "place": "4.12",
+      "words": "But seeing that we are composed of a visible and an invisible nature, that is to say, of a nature partly of spirit and partly of sense, we render also a twofold worship to the Creator; just as we sing both with our spirit and our bodily lips, and are baptized with both water and Spirit, and are united with the Lord in a twofold manner, being sharers in the mysteries and in the grace of the Spirit.",
+      "source": "damascene-faith",
+      "at": "Orthodox Faith 4.12"
+     },
+     "check": "What is seen and heard in church is what is commonly done now. No book held here says it.",
+     "terms": [
+      "incense",
+      "candles",
+      "icon",
+      "iconostasis",
+      "sign-of-cross",
+      "lord-have-mercy"
+     ],
+     "search": [
+      "why Orthodox worship uses incense candles and icons"
+     ],
+     "video": [
+      "Orthodox Divine Liturgy"
+     ],
+     "ask": [
+      "Why is Orthodox worship sung, and why does it use incense, candles, icons and bodily gestures such as the sign of the cross? Please say what the ancient Fathers, such as St. John of Damascus, said about praying with the body as well as the soul."
+     ],
+     "links": [
+      {
+       "label": "St. John of Damascus, Exposition of the Orthodox Faith, book 4 (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/33044.htm"
+      }
+     ]
+    },
+    {
+     "id": "G.3.standing",
+     "title": "Standing, sitting, and how long",
+     "text": [
+      "In many Orthodox churches people stand for most of the service. There are usually seats as well, and anyone who needs to sit should sit. On Sundays the people stand to pray, and do not kneel: the Council of Nicaea laid that down in the year 325, because Sunday is the day of the Resurrection.",
+      "The Sunday Liturgy often lasts an hour and a half, and sometimes more. People come and go quietly, and nobody minds a visitor who arrives late or slips out. Children are there throughout, and they are not expected to be silent. The Lord said, “Suffer the little children to come unto me”.",
+      "Dress as you would for something that matters to you. If you wonder about a custom of the parish, such as what to wear, ask."
+     ],
+     "refs": [
+      "MRK 10:14",
+      "PSA 95:6"
+     ],
+     "anchored": false,
+     "sources": [
+      "councils-icons"
+     ],
+     "check": "That there are seats, how long the Liturgy lasts, and what is said of children and of dress is what is commonly done now. No book held here says it. That Sunday is kept so because it is the day of the Resurrection is the common explanation; the canon itself gives no reason.",
+     "terms": [
+      "prostrations",
+      "liturgy",
+      "first-day"
+     ],
+     "search": [
+      "how long is an Orthodox Divine Liturgy standing or sitting"
+     ],
+     "video": [
+      "Orthodox church etiquette for visitors"
+     ],
+     "ask": [
+      "In Orthodox churches, why do people stand for much of the service, and why is kneeling not the custom on Sundays? Please say what the Council of Nicaea and the ancient Fathers said about it."
+     ],
+     "links": [
+      {
+       "label": "The Council of Nicaea, 325 (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/3801.htm"
+      }
+     ]
+    },
+    {
+     "id": "G.3.communion",
+     "title": "Holy Communion, and the blessed bread",
+     "text": [
+      "Near the end of the Liturgy the priest comes out with the chalice, and people go forward to receive Holy Communion. In the Orthodox Church Communion is given to Orthodox Christians who have prepared themselves for it. If you are not Orthodox, stay where you are. No one will think the less of you, and it is not a judgment on you or on your faith.",
+      "The reason is what Communion is held to be. St. Paul writes, “we being many are one bread, and one body”: to receive is to be one body with those who receive. St. Cyril of Jerusalem explained Communion only to those who had already been baptized, and tells them why he had waited.",
+      "At the end of the service blessed bread is given out, and in many parishes it is offered to everyone. You may take it. It is not Communion. An old service book tells how the custom began.",
+      {
+       "quote": {
+        "who": "Isabel Hapgood",
+        "work": "Service Book of the Holy Orthodox-Catholic Apostolic Church",
+        "place": "",
+        "words": "it was given to Christians in place of the Holy Gifts (as its name indicates), when they came fasting to the Liturgy, but had not prepared themselves, by reason of human frailty, to receive the holy Sacrament.",
+        "source": "hapgood",
+        "at": "Appendix B, IV (24)"
+       }
+      },
+      "Ask the priest of the parish. He is the one to say."
+     ],
+     "refs": [
+      "1CO 10:16-17",
+      "CYR 19:1"
+     ],
+     "anchored": true,
+     "anchor": {
+      "who": "St. Cyril of Jerusalem",
+      "work": "Catechetical Lectures",
+      "place": "19:1",
+      "words": "especially as ye have been made fit to receive the more sacred Mysteries, after having been found worthy of divine and life-giving Baptism.",
+      "source": "cyril-catechetical",
+      "at": "CYR 19:1"
+     },
+     "sources": [
+      "hapgood"
+     ],
+     "check": "Who receives Communion, and that the blessed bread is offered to visitors in many parishes, is what is commonly done now. No book held here says it. “The more sacred Mysteries” are, in these lectures, chrism and Holy Communion.",
+     "terms": [
+      "eucharist",
+      "chalice",
+      "antidoron",
+      "confession"
+     ],
+     "search": [
+      "why Orthodox Communion is for Orthodox Christians",
+      "antidoron blessed bread for visitors"
+     ],
+     "video": [
+      "receiving Communion in the Orthodox Church explained"
+     ],
+     "ask": [
+      "Why does the Orthodox Church give Holy Communion only to Orthodox Christians who have prepared, and what is the blessed bread that visitors may be offered? Please explain it gently for someone who is not Orthodox, and say what the ancient Fathers, such as St. Cyril of Jerusalem, said about who received."
+     ],
+     "links": [
+      {
+       "label": "St. Cyril, Catechetical Lecture 19 (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/310119.htm"
+      },
+      {
+       "label": "Hapgood, Service Book (archive.org)",
+       "url": "https://archive.org/details/cu31924029363128"
+      }
+     ]
+    },
+    {
+     "id": "G.3.after",
+     "title": "Afterwards",
+     "text": [
+      "Many parishes share coffee or a meal after the Liturgy, and a visitor is welcome at it. It is the easiest place to say who you are and to ask what you did not understand.",
+      "Come more than once. A first visit is mostly strangeness; the second and third are when the service begins to be heard. If questions stay with you, ask the priest for a time to talk. Many parishes also have a class for those who are asking.",
+      "There is no hurry, and nothing is asked of you for having come."
+     ],
+     "refs": [
+      "JHN 1:38-39"
+     ],
+     "anchored": false,
+     "check": "All of this is what is commonly done now. No book held here says it.",
+     "terms": [],
+     "search": [
+      "Orthodox inquirers class"
+     ],
+     "video": [
+      "what to do after visiting an Orthodox church"
+     ],
+     "ask": [
+      "After a first visit to an Orthodox church, what are sensible next steps for someone who is only inquiring? Please keep to what is common to Orthodox parishes, and do not press me toward a decision."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Icons",
+   "sections": [
+    {
+     "id": "G.4.why",
+     "title": "Why they are there",
+     "text": [
+      "An icon is a picture of Christ, of his Mother, of an angel or a saint, or of something told in the Gospel. Orthodox churches are full of them, and most Orthodox homes have some.",
+      "They are there to be looked at in prayer, and to tell the Gospel to the eyes as the reading tells it to the ears. St. John of Damascus, who wrote the chief defence of icons, puts it in one line about those who cannot read. The Seventh Ecumenical Council gives a second reason: seeing them again and again turns the heart toward those whom they show.",
+      {
+       "quote": {
+        "who": "The Seventh Ecumenical Council",
+        "work": "The Decree",
+        "place": "",
+        "words": "For by so much more frequently as they are seen in artistic representation, by so much more readily are men lifted up to the memory of their prototypes, and to a longing after them",
+        "source": "councils-icons",
+        "at": "Seventh Ecumenical Council, Decree"
+       }
+      }
+     ],
+     "refs": [
+      "HEB 12:1"
+     ],
+     "anchored": true,
+     "anchor": {
+      "who": "St. John of Damascus",
+      "work": "On Holy Images",
+      "place": "part 1",
+      "words": "The image is a memorial, just what words are to a listening ear. What a book is to the literate, that an image is to the illiterate. The image speaks to the sight as words to the ear; it brings us understanding.",
+      "source": "damascene-images",
+      "at": "On Holy Images 1"
+     },
+     "sources": [
+      "councils-icons"
+     ],
+     "check": "That most Orthodox homes have icons is what is commonly done now. No book held here says it.",
+     "terms": [
+      "icon",
+      "iconostasis"
+     ],
+     "search": [
+      "why Orthodox churches have icons"
+     ],
+     "video": [
+      "Orthodox icons explained for beginners"
+     ],
+     "ask": [
+      "Why are Orthodox churches and homes full of icons, and what are they for? Please say what the ancient Fathers, such as St. John of Damascus, and the Seventh Ecumenical Council said about it."
+     ],
+     "links": [
+      {
+       "label": "St. John of Damascus, On Holy Images (gutenberg.org)",
+       "url": "https://www.gutenberg.org/ebooks/49917"
+      },
+      {
+       "label": "The Seventh Ecumenical Council (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/3819.htm"
+      }
+     ]
+    },
+    {
+     "id": "G.4.commandment",
+     "title": "The commandment about images",
+     "text": [
+      "Many visitors think at once of the commandment: “Thou shalt not make unto thee any graven image”. The Orthodox Church reads it with the words that follow, “Thou shalt not bow down thyself to them, nor serve them”, as forbidding idols, that is, images worshipped as gods. The same God told Moses to make two cherubim of gold for the ark.",
+      "She also gives a reason why no picture of God was made of old. Moses reminds the people that at Horeb they “saw no manner of similitude”. But St. John writes, “No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him.” God the Word became man and was seen. On that St. John of Damascus rests the whole matter.",
+      "Christians have read the commandment in more than one way. This is how the Orthodox Church reads it."
+     ],
+     "refs": [
+      "EXO 20:4-5",
+      "EXO 25:18-20",
+      "DEU 4:15-16",
+      "JHN 1:18",
+      "JHN 1:14"
+     ],
+     "anchored": true,
+     "anchor": {
+      "who": "St. John of Damascus",
+      "work": "On Holy Images",
+      "place": "part 1",
+      "words": "Of old, God the incorporeal and uncircumscribed was never depicted. Now, however, when God is seen clothed in flesh, and conversing with men, I make an image of the God whom I see.",
+      "source": "damascene-images",
+      "at": "On Holy Images 1"
+     },
+     "terms": [
+      "icon",
+      "incarnation",
+      "image-of-god"
+     ],
+     "search": [
+      "Orthodox answer to the second commandment and icons"
+     ],
+     "video": [
+      "icons and the second commandment Orthodox explained"
+     ],
+     "ask": [
+      "How does the Orthodox Church read the commandment against graven images, and why does she say that icons do not break it? Please say what the ancient Fathers, such as St. John of Damascus, said, and say fairly how other Christians have read the commandment."
+     ],
+     "links": [
+      {
+       "label": "St. John of Damascus, On Holy Images (gutenberg.org)",
+       "url": "https://www.gutenberg.org/ebooks/49917"
+      }
+     ]
+    },
+    {
+     "id": "G.4.honour",
+     "title": "What is done before them",
+     "text": [
+      "You will see people bow before an icon, kiss it, and set a candle in front of it. This is honour, and the Orthodox Church keeps it apart from the worship that is given to God alone. The honour is not for the wood and the paint. It goes to the one who is shown, as a kiss given to a photograph is not meant for the paper.",
+      "St. John of Damascus says this of the matter an icon is made of. The Seventh Ecumenical Council, in the year 787, says where the honour goes.",
+      {
+       "quote": {
+        "who": "The Seventh Ecumenical Council",
+        "work": "The Decree",
+        "place": "",
+        "words": "For the honour which is paid to the image passes on to that which the image represents, and he who reveres the image reveres in it the subject represented.",
+        "source": "councils-icons",
+        "at": "Seventh Ecumenical Council, Decree"
+       }
+      },
+      "As a visitor you need do none of this. To stand and look is enough."
+     ],
+     "refs": [
+      "GEN 23:7"
+     ],
+     "anchored": true,
+     "anchor": {
+      "who": "St. John of Damascus",
+      "work": "On Holy Images",
+      "place": "part 1",
+      "words": "I do not worship matter, I worship the God of matter, who became matter for my sake, and deigned to inhabit matter, who worked out my salvation through matter.",
+      "source": "damascene-images",
+      "at": "On Holy Images 1"
+     },
+     "sources": [
+      "councils-icons"
+     ],
+     "check": "The photograph is the AI’s comparison. The year of the Council is common knowledge; it is not given in the passage held here.",
+     "terms": [
+      "veneration",
+      "icon",
+      "candles"
+     ],
+     "search": [
+      "veneration of icons is not worship Orthodox"
+     ],
+     "video": [
+      "how Orthodox Christians venerate icons"
+     ],
+     "ask": [
+      "How does the Orthodox Church tell the honour given to icons apart from the worship of God? Please say what the ancient Fathers, such as St. John of Damascus and St. Basil, and the Seventh Ecumenical Council said about it."
+     ],
+     "links": [
+      {
+       "label": "St. John of Damascus, On Holy Images (gutenberg.org)",
+       "url": "https://www.gutenberg.org/ebooks/49917"
+      },
+      {
+       "label": "The Seventh Ecumenical Council (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/3819.htm"
+      }
+     ]
+    },
+    {
+     "id": "G.4.who",
+     "title": "Whom they show",
+     "text": [
+      "On the screen before the altar, the icon of Christ stands to the right of the middle doors and the icon of his Mother to the left. Around them are angels, apostles, prophets and saints, and scenes of the Gospel. An old service book says that the screen shows those who dwell in heaven, and it names them.",
+      {
+       "quote": {
+        "who": "Isabel Hapgood",
+        "work": "Service Book of the Holy Orthodox-Catholic Apostolic Church",
+        "place": "",
+        "words": "of the Lord God magnified in the Trinity; of the most holy Birth-giver of our Lord; of the Holy Angels, Prophets and Apostles, and other Saints of God; and presentments of sacred events which have happened for our salvation.",
+        "source": "hapgood",
+        "at": "Symbolism of the Church, the interior"
+       }
+      },
+      "So a church full of icons is a church full of people. The letter to the Hebrews speaks of “so great a cloud of witnesses” around those who run the race. The icons are the Church’s way of keeping those witnesses in sight."
+     ],
+     "refs": [
+      "HEB 12:1",
+      "REV 7:9"
+     ],
+     "anchored": false,
+     "sources": [
+      "hapgood"
+     ],
+     "check": "That the icons keep the witnesses of Hebrews in sight is the AI’s way of putting it, and is not from a book held here.",
+     "terms": [
+      "iconostasis",
+      "prayers-of-the-saints",
+      "mother-of-god"
+     ],
+     "search": [
+      "icons on an Orthodox iconostasis who is shown"
+     ],
+     "video": [
+      "Orthodox iconostasis explained"
+     ],
+     "ask": [
+      "Which icons are usually on the iconostasis of an Orthodox church, and why are the saints shown in church at all? Please say what the ancient Fathers said about the saints as present with the Church at prayer."
+     ],
+     "links": [
+      {
+       "label": "Hapgood, Service Book (archive.org)",
+       "url": "https://archive.org/details/cu31924029363128"
+      }
+     ]
+    },
+    {
+     "id": "G.4.see",
+     "title": "Where to see them",
+     "text": [
+      "This app shows no icons, and draws none. That is a rule its maker has kept from the start: a picture made for prayer should be a real one, rightly made, and not something drawn by a program.",
+      "The best place to see icons is a church. Ask, and someone will gladly tell you who is who. Until then, the Search and Watch buttons below lead out to pictures and to people explaining them. Nobody here has checked what you will find there."
+     ],
+     "refs": [],
+     "anchored": false,
+     "check": "The reason given for the app’s rule is the AI’s wording of it.",
+     "terms": [
+      "icon"
+     ],
+     "search": [
+      "Orthodox icon of Christ Pantocrator Sinai",
+      "Orthodox icon of the Resurrection"
+     ],
+     "video": [
+      "how to read an Orthodox icon"
+     ],
+     "ask": [
+      "What should a newcomer look for in an Orthodox icon, for example an icon of Christ or of the Resurrection? Please explain the common features plainly, and name the icons you describe so that I can find them."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The year and the home",
+   "sections": [
+    {
+     "id": "G.5.pascha",
+     "title": "Pascha, the feast of feasts",
+     "text": [
+      "The Orthodox year turns on one night. Pascha is the feast of the Resurrection of Christ, and everything else in the year leads to it or flows from it. St. Paul writes, “Christ our passover is sacrificed for us: Therefore let us keep the feast”. An old service book sets it apart from every other feast in five words.",
+      {
+       "quote": {
+        "who": "Isabel Hapgood",
+        "work": "Service Book of the Holy Orthodox-Catholic Apostolic Church",
+        "place": "",
+        "words": "The Feast of Feasts, Easter.",
+        "source": "hapgood",
+        "at": "Feasts and Fasts, the Twelve"
+       }
+      },
+      "It is kept at midnight, with a procession, with light passed from candle to candle, and with the greeting that Christ is risen, given and answered again and again. The week before it, Holy Week, follows the Lord day by day to the Cross and the tomb. If you can come to only one service in the year, come to that one.",
+      "Its date is reckoned in the old way, and so it often falls on a different Sunday from the Easter printed on most calendars."
+     ],
+     "refs": [
+      "1CO 5:7-8",
+      "LUK 24:5-6"
+     ],
+     "anchored": false,
+     "sources": [
+      "hapgood"
+     ],
+     "check": "How Pascha is kept, and what is said of its date, is what is commonly done now. No book held here says it.",
+     "terms": [
+      "pascha",
+      "holy-week",
+      "bright-week",
+      "christ-is-risen",
+      "passover"
+     ],
+     "search": [
+      "Orthodox Pascha explained",
+      "why Orthodox Easter is on a different date"
+     ],
+     "video": [
+      "Orthodox Pascha midnight service"
+     ],
+     "ask": [
+      "What is Pascha in the Orthodox Church, how is it kept, and why does its date often differ from the Easter on most calendars? Please say what the ancient Fathers said about the feast."
+     ],
+     "links": [
+      {
+       "label": "Hapgood, Service Book (archive.org)",
+       "url": "https://archive.org/details/cu31924029363128"
+      }
+     ]
+    },
+    {
+     "id": "G.5.feasts",
+     "title": "The feasts",
+     "text": [
+      "Around Pascha stand twelve great feasts. Most keep an event in the life of the Lord: his birth, his baptism, his Transfiguration, his entry into Jerusalem, his Ascension, and the coming of the Holy Spirit at Pentecost. Others keep events in the life of his Mother, from her birth to her falling asleep. Every day of the year also remembers particular saints.",
+      "The feasts are more than remembered. The hymns speak of each as happening today, and the people are there to take part in it. A visitor who comes on a feast will find the church full and the service glad.",
+      "Not all Orthodox churches use the same calendar for the feasts that fall on fixed dates. Some keep the older calendar, which now runs thirteen days behind, so that their Christmas falls on January 7. Nearly all keep Pascha on the same day."
+     ],
+     "refs": [
+      "PSA 118:24"
+     ],
+     "anchored": false,
+     "sources": [
+      "hapgood"
+     ],
+     "check": "The feasts, and the thirteen days, are from Hapgood’s Service Book. That the hymns speak of a feast as today, and that nearly all keep Pascha together, is common knowledge, and not from a book held here.",
+     "terms": [
+      "great-feasts",
+      "church-calendar",
+      "nativity",
+      "theophany",
+      "transfiguration",
+      "ascension",
+      "pentecost",
+      "dormition"
+     ],
+     "search": [
+      "the twelve great feasts of the Orthodox Church"
+     ],
+     "video": [
+      "the twelve great feasts Orthodox explained"
+     ],
+     "ask": [
+      "What are the twelve great feasts of the Orthodox Church, and what does each one keep? Please also explain plainly why some Orthodox churches keep them thirteen days later than others."
+     ],
+     "links": [
+      {
+       "label": "Hapgood, Service Book (archive.org)",
+       "url": "https://archive.org/details/cu31924029363128"
+      }
+     ]
+    },
+    {
+     "id": "G.5.fasts",
+     "title": "The fasts",
+     "text": [
+      "The Church fasts before she feasts. There are four longer fasts in the year, the chief of them Great Lent before Pascha, and most Wednesdays and Fridays are fast days as well. To fast, in the Orthodox way, is mostly to go without certain foods, such as meat and dairy, and to eat more simply, while giving more time to prayer and more help to those in need.",
+      "The Wednesday and Friday fast is very old. A book of church order from the early centuries gives the reason for the two days.",
+      {
+       "quote": {
+        "who": "The Apostolic Constitutions",
+        "work": "",
+        "place": "7.23",
+        "words": "because on the fourth day the condemnation went out against the Lord, Judas then promising to betray Him for money; and you must fast on the day of the Preparation, because on that day the Lord suffered the death of the cross under Pontius Pilate.",
+        "source": "apostolic-constitutions",
+        "at": "Apostolic Constitutions 7.23"
+       }
+      },
+      "The Lord took it for granted that his disciples would fast, and told them how: not “of a sad countenance”, and not to be seen. Fasting is never a measure of one person against another. How much anyone fasts depends on health, age, work and household, and nobody begins with the whole of it.",
+      "Ask the priest of the parish. He is the one to say."
+     ],
+     "refs": [
+      "MAT 6:16-18",
+      "MRK 2:20"
+     ],
+     "anchored": false,
+     "sources": [
+      "apostolic-constitutions",
+      "hapgood"
+     ],
+     "check": "The four fasts and the fast days are from Hapgood’s Service Book. What fasting consists of is what is commonly done now. No book held here says it.",
+     "terms": [
+      "fasting",
+      "fast-days",
+      "forty-days",
+      "nativity-fast"
+     ],
+     "search": [
+      "Orthodox fasting for beginners"
+     ],
+     "video": [
+      "Orthodox fasting explained for beginners"
+     ],
+     "ask": [
+      "Why do Orthodox Christians fast, on which days and seasons, and how does a beginner start? Please say what the earliest Christian writings and the ancient Fathers said about fasting on Wednesdays and Fridays."
+     ],
+     "links": [
+      {
+       "label": "The Apostolic Constitutions, book 7 (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/07157.htm"
+      },
+      {
+       "label": "The Teaching of the Twelve Apostles (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/0714.htm"
+      }
+     ]
+    },
+    {
+     "id": "G.5.home",
+     "title": "Prayer at home",
+     "text": [
+      "An Orthodox home usually has a place for prayer: a shelf or a corner with an icon of Christ and one of his Mother, and perhaps a lamp or a candle. There the household prays, morning and evening, standing, and begins with the sign of the cross. The prayers are mostly given ones: the Lord’s Prayer, psalms, and short prayers that have been said for centuries. One of the earliest Christian books outside the New Testament gives the Lord’s Prayer and adds one line.",
+      {
+       "quote": {
+        "who": "The Teaching of the Twelve Apostles",
+        "work": "",
+        "place": "chapter 8",
+        "words": "Thrice in the day thus pray.",
+        "source": "didache",
+        "at": "Didache 8"
+       }
+      },
+      "The Lord said, “enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret”. St. Athanasius says of the young St. Antony that he took this to heart.",
+      "Anyone may begin today, with the Lord’s Prayer said slowly, morning and evening. More than that is best built up a little at a time, with someone to guide you.",
+      "Ask the priest of the parish. He is the one to say."
+     ],
+     "refs": [
+      "MAT 6:6",
+      "MAT 6:9-13",
+      "PSA 55:17",
+      "1TH 5:17",
+      "ANT 3"
+     ],
+     "anchored": true,
+     "anchor": {
+      "who": "St. Athanasius",
+      "work": "The Life of St. Antony",
+      "place": "3",
+      "words": "And he was constant in prayer, knowing that a man ought to pray in secret unceasingly.",
+      "source": "athanasius-antony",
+      "at": "ANT 3"
+     },
+     "sources": [
+      "didache"
+     ],
+     "check": "What an Orthodox home has, and how a household prays, is what is commonly done now. No book held here says it.",
+     "terms": [
+      "lords-prayer",
+      "icon",
+      "sign-of-cross",
+      "jesus-prayer",
+      "candles"
+     ],
+     "search": [
+      "Orthodox morning and evening prayers for beginners",
+      "Orthodox icon corner at home"
+     ],
+     "video": [
+      "how to begin praying at home Orthodox"
+     ],
+     "ask": [
+      "How do Orthodox Christians pray at home, and how should a beginner start? Please say what the earliest Christian writings, such as the Didache, and the ancient Fathers said about praying at set times of the day."
+     ],
+     "links": [
+      {
+       "label": "The Teaching of the Twelve Apostles (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/0714.htm"
+      },
+      {
+       "label": "St. Athanasius, The Life of St. Antony (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/2811.htm"
+      }
+     ]
+    },
+    {
+     "id": "G.5.sunday",
+     "title": "Sunday",
+     "text": [
+      "Every Sunday is a small Pascha. It is the day on which the Lord rose, the first day of the week, and from the beginning Christians met on it: “upon the first day of the week, when the disciples came together to break bread”, as Acts says. The Orthodox Church keeps it with the Divine Liturgy.",
+      "The Church’s day begins in the evening, so Sunday begins on Saturday night, and many parishes serve Vespers or a Vigil then. An old service book explains the reckoning.",
+      {
+       "quote": {
+        "who": "Isabel Hapgood",
+        "work": "Service Book of the Holy Orthodox-Catholic Apostolic Church",
+        "place": "",
+        "words": "The Holy Orthodox-Catholic Apostolic Church of the East reckons its day after the pattern of the Jewish Church, from sunset.",
+        "source": "hapgood",
+        "at": "Appendix B, I (1)"
+       }
+      },
+      "For a household, keeping Sunday is simple to say: be at the Liturgy, and let the rest of the day be different from the other six."
+     ],
+     "refs": [
+      "ACT 20:7",
+      "REV 1:10",
+      "GEN 1:5"
+     ],
+     "anchored": false,
+     "sources": [
+      "hapgood"
+     ],
+     "check": "That many parishes serve Vespers or a Vigil on Saturday night is what is commonly done now. No book held here says it.",
+     "terms": [
+      "first-day",
+      "liturgy",
+      "vespers",
+      "vigil",
+      "pascha"
+     ],
+     "search": [
+      "why Christians worship on Sunday the Lord’s day Orthodox"
+     ],
+     "video": [
+      "Orthodox Vespers service"
+     ],
+     "ask": [
+      "Why do Orthodox Christians keep Sunday as the day of the Resurrection, and why does the Church reckon the day from the evening before? Please say what the earliest Christian writings and the ancient Fathers said about the first day of the week."
+     ],
+     "links": [
+      {
+       "label": "Hapgood, Service Book (archive.org)",
+       "url": "https://archive.org/details/cu31924029363128"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Finding a parish, and how to begin",
+   "sections": [
+    {
+     "id": "G.6.names",
+     "title": "One Church under several names",
+     "text": [
+      "In America the Orthodox Church is one Church under several names. You will see parishes called Greek, Antiochian, Russian, Serbian, Romanian, Ukrainian, Bulgarian, Albanian or Georgian, and parishes of the Orthodox Church in America. The names tell where a parish’s first members, or its bishops, came from. They do not mark different beliefs. These churches hold one faith, serve the same Liturgy, and share Communion with one another. St. Paul’s words fit them: “One Lord, one faith, one baptism”.",
+      "You do not need to belong to a people to go to its parish. Many parishes serve in English, and most are used to visitors. Choose by what is near, and by where you are made welcome.",
+      "Which churches to name is not for this guide to judge. It follows one public list, that of the Assembly of Canonical Orthodox Bishops of the United States of America, as it stood on January 1, 2027. It says nothing of any church that is not on that list."
+     ],
+     "refs": [
+      "EPH 4:4-6"
+     ],
+     "anchored": false,
+     "check": "What the names mean, and that many parishes serve in English, is common knowledge, and not from a book held here.",
+     "terms": [
+      "liturgy",
+      "bishop",
+      "in-communion"
+     ],
+     "search": [
+      "Orthodox jurisdictions in America explained"
+     ],
+     "video": [
+      "why are there different Orthodox churches in America"
+     ],
+     "ask": [
+      "Why are there Orthodox parishes in America under several names, such as Greek, Antiochian and the Orthodox Church in America, and in what sense are they one Church? Please explain it plainly and name your sources."
+     ],
+     "links": [
+      {
+       "label": "The Assembly of Bishops: the churches on its list",
+       "url": "https://www.assemblyofbishops.org/directories/jurisdictions"
+      }
+     ]
+    },
+    {
+     "id": "G.6.find",
+     "title": "Finding the parishes near you",
+     "text": [
+      "Begin with the directory kept by the Assembly of Bishops, which covers all the churches on its list. It is the first button under Read below. Each church also keeps a site of its own, and most keep a list of their parishes; those follow, under the names the Assembly’s list gives them. The Georgian Apostolic Orthodox Church in North America has no site of its own on that list, and its parishes can be looked for in the Assembly’s directory.",
+      "Look at more than one parish if you can. A parish’s own site usually gives the times of its services, and often says which are in English. Sites go out of date. If in doubt, telephone.",
+      "Outside the United States, search for the Orthodox parishes of your own country or city."
+     ],
+     "refs": [],
+     "anchored": false,
+     "check": "The sites were opened to see that they are there; what each offers was not read through. Two of them, of the Greek Archdiocese and of the Romanian Metropolia, turn AI away, and were opened by a person.",
+     "terms": [],
+     "search": [
+      "Orthodox church near me",
+      "Orthodox parishes in my country"
+     ],
+     "video": [
+      "how to choose an Orthodox parish to visit"
+     ],
+     "ask": [
+      "How can someone who is not Orthodox find an Orthodox parish near them, and what should they look for on a parish’s site before a first visit? Please keep to what is common to Orthodox parishes."
+     ],
+     "links": [
+      {
+       "label": "The Assembly of Bishops: find a parish",
+       "url": "https://www.assemblyofbishops.org/directories/parishes/"
+      },
+      {
+       "label": "Greek Orthodox Archdiocese of America",
+       "url": "https://www.goarch.org/"
+      },
+      {
+       "label": "American Carpatho-Russian Orthodox Diocese of the USA",
+       "url": "https://www.acrod.org/"
+      },
+      {
+       "label": "American Carpatho-Russian Orthodox Diocese of the USA: parishes",
+       "url": "https://www.acrod.org/directories/search/"
+      },
+      {
+       "label": "Ukrainian Orthodox Church of the USA",
+       "url": "https://uocofusa.org/"
+      },
+      {
+       "label": "Ukrainian Orthodox Church of the USA: parishes",
+       "url": "https://uocofusa.org/directories_parishes"
+      },
+      {
+       "label": "Albanian Orthodox Diocese",
+       "url": "https://albaniandiocese-ep.org/"
+      },
+      {
+       "label": "Albanian Orthodox Diocese: parishes",
+       "url": "https://albaniandiocese-ep.org/who-we-are/parishes"
+      },
+      {
+       "label": "Antiochian Orthodox Christian Archdiocese of North America",
+       "url": "https://www.antiochian.org/"
+      },
+      {
+       "label": "The Moscow Patriarchal Parishes in the USA",
+       "url": "https://mospatusa.com/"
+      },
+      {
+       "label": "The Moscow Patriarchal Parishes in the USA: parishes",
+       "url": "https://mospatusa.com/parishdirectory.html"
+      },
+      {
+       "label": "Russian Orthodox Church Outside of Russia",
+       "url": "https://www.synod.com/synod/indexeng.htm"
+      },
+      {
+       "label": "Russian Orthodox Church Outside of Russia: parishes",
+       "url": "https://directory.synod.com/"
+      },
+      {
+       "label": "The Serbian Orthodox Church: its three dioceses",
+       "url": "https://www.serborth.org/"
+      },
+      {
+       "label": "The Serbian Orthodox Church: parishes",
+       "url": "https://www.serborth.org/parishes"
+      },
+      {
+       "label": "Romanian Orthodox Metropolia of the Americas",
+       "url": "https://mitropolia.us/en"
+      },
+      {
+       "label": "Bulgarian Eastern Orthodox Diocese of the USA, Canada, and Australia",
+       "url": "https://www.bulgariandiocese.org/"
+      },
+      {
+       "label": "Bulgarian Eastern Orthodox Diocese of the USA, Canada, and Australia: parishes",
+       "url": "https://www.bulgariandiocese.org/parishdirectory"
+      },
+      {
+       "label": "Orthodox Church in America",
+       "url": "https://www.oca.org/"
+      },
+      {
+       "label": "Orthodox Church in America: parishes",
+       "url": "https://www.oca.org/parishes"
+      }
+     ]
+    },
+    {
+     "id": "G.6.before",
+     "title": "Before you come",
+     "text": [
+      "It helps, though it is not required, to write to the priest or to telephone before your first visit. Say that you are not Orthodox, or that you are only asking, and that you would like to come. He can tell you which service to come to, and he may ask someone to look out for you.",
+      "Which service? The Divine Liturgy on Sunday morning is the heart of the week, and it is where most people begin. Vespers, on Saturday evening in many parishes, is shorter and quieter, and some find it an easier first step. Either is a good beginning.",
+      "Chapter 3 of this guide tells what you will meet when you arrive. The short of it: come as you are, stand or sit where you are comfortable, stay in your place when the others go up for Communion, and stay afterwards if you can."
+     ],
+     "refs": [],
+     "anchored": false,
+     "check": "All of this is what is commonly done now. No book held here says it.",
+     "terms": [
+      "liturgy",
+      "vespers"
+     ],
+     "search": [
+      "how to contact an Orthodox priest before visiting"
+     ],
+     "video": [
+      "visiting an Orthodox church for the first time"
+     ],
+     "ask": [
+      "I am not Orthodox and I would like to visit an Orthodox parish. How should I get in touch with the priest beforehand, and which service is best for a first visit? Please keep to what is common to Orthodox parishes."
+     ]
+    },
+    {
+     "id": "G.6.on",
+     "title": "Going on from there",
+     "text": [
+      "One visit shows very little. Come several times, on ordinary Sundays and, if you can, on a feast. Stay for the coffee or the meal afterwards, which is where a parish is met. Tell the priest what you are looking for, even if you are not sure yourself.",
+      "Many parishes have a class for people who are asking. Going to it commits you to nothing. A person who decides to prepare to enter the Church is called a catechumen, which means a learner, and is taught over months. So were those to whom St. Cyril gave the lectures that are in this app. He told them to take the teaching in order, as a house is built.",
+      "How and when a person is received is settled with the priest, one person at a time. Until then you are welcome at the services for as long as you like. Some people stand at the back of an Orthodox church for years, and are glad that they did.",
+      "Ask the priest of the parish. He is the one to say."
+     ],
+     "refs": [
+      "CYR 24:11"
+     ],
+     "anchored": true,
+     "anchor": {
+      "who": "St. Cyril of Jerusalem",
+      "work": "Catechetical Lectures",
+      "place": "24:11",
+      "words": "But stone must follow stone by course, and corner match with corner, and by our smoothing off inequalities the building must thus rise evenly.",
+      "source": "cyril-catechetical",
+      "at": "CYR 24:11"
+     },
+     "check": "What parishes offer, and how a person is received, is what is commonly done now. No book held here says it.",
+     "terms": [
+      "catechumen",
+      "catechesis",
+      "baptism",
+      "chrism"
+     ],
+     "search": [
+      "Orthodox inquirers class",
+      "becoming a catechumen in the Orthodox Church"
+     ],
+     "video": [
+      "how to become Orthodox what to expect"
+     ],
+     "ask": [
+      "What usually happens between a first visit to an Orthodox parish and being received into the Orthodox Church, and what is a catechumen? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said to those preparing for baptism, and do not press me toward a decision."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Going further",
+   "sections": [
+    {
+     "id": "G.7.cyril",
+     "title": "In this app: what was taught before baptism",
+     "text": [
+      "The best next book may already be on this device. St. Cyril of Jerusalem gave his Catechetical Lectures in the fourth century to people who were preparing for baptism at Pascha. Then, in the week after, he explained to them the baptism, the chrism and the Liturgy that they had just received. The lectures are the Church’s own course for beginners, given by a Father, and they go through a creed line by line.",
+      "They are offered in this app as a module, with study helps at four levels. Read the prologue first, which is his welcome; in this app it stands last in the list, as number 24. He is sometimes sharp with the errors of his day, and the helps say where, and why. At the end of the first eighteen lectures he tells his hearers what is still to come."
+     ],
+     "refs": [
+      "CYR 24:1",
+      "CYR 18:33"
+     ],
+     "anchored": true,
+     "anchor": {
+      "who": "St. Cyril of Jerusalem",
+      "work": "Catechetical Lectures",
+      "place": "18:33",
+      "words": "ye shall again be taught the reasons of every thing which has been done, and shall receive the proofs thereof from the Old and New Testaments",
+      "source": "cyril-catechetical",
+      "at": "CYR 18:33"
+     },
+     "check": "What is said of the module and its helps describes this app on the day it was written.",
+     "terms": [
+      "catechesis",
+      "enlightened",
+      "creed",
+      "pascha"
+     ],
+     "search": [
+      "Catechetical Lectures of St. Cyril of Jerusalem"
+     ],
+     "video": [
+      "St. Cyril of Jerusalem Catechetical Lectures introduction"
+     ],
+     "ask": [
+      "What are the Catechetical Lectures of St. Cyril of Jerusalem, to whom were they given, and why are they a good place for someone new to the Orthodox Church to begin? Please say what each group of lectures covers."
+     ],
+     "links": [
+      {
+       "label": "St. Cyril, Catechetical Lecture 18 (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/310118.htm"
+      },
+      {
+       "label": "St. Cyril, Catechetical Lecture 19 (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/310119.htm"
+      }
+     ]
+    },
+    {
+     "id": "G.7.athanasius",
+     "title": "In this app: why God became man, and the first monks",
+     "text": [
+      "Two more whole works are offered as modules. On the Incarnation, by St. Athanasius, is a short book on the centre of the faith: who Christ is, why he came, and what his death and his rising did. It was written for a friend, and it is one of the clearest things any Father wrote. He ends by saying what a reader needs in order to understand the Scriptures.",
+      "The Life of St. Antony, by the same writer, tells how a young man in Egypt heard the Gospel read in church and did what it said. It shows the faith lived. The Sayings of the Desert Fathers gathers the short counsels of the monks who came after him. All three have study helps written for this app."
+     ],
+     "refs": [
+      "INC 57",
+      "ANT 2"
+     ],
+     "anchored": true,
+     "anchor": {
+      "who": "St. Athanasius",
+      "work": "On the Incarnation",
+      "place": "57",
+      "words": "But for the searching of the Scriptures and true knowledge of them, an honourable life is needed, and a pure soul, and that virtue which is according to Christ",
+      "source": "athanasius-incarnation",
+      "at": "INC 57"
+     },
+     "check": "What is said of the modules and their helps describes this app on the day it was written.",
+     "terms": [
+      "incarnation",
+      "monk",
+      "fathers",
+      "abba"
+     ],
+     "search": [
+      "On the Incarnation St. Athanasius",
+      "Life of St. Antony by St. Athanasius"
+     ],
+     "video": [
+      "On the Incarnation by St. Athanasius introduction"
+     ],
+     "ask": [
+      "Why is On the Incarnation by St. Athanasius so often given to people who are new to the Orthodox faith, and what does the Life of St. Antony add to it? Please say briefly what each book covers."
+     ],
+     "links": [
+      {
+       "label": "St. Athanasius, The Life of St. Antony (newadvent.org)",
+       "url": "https://www.newadvent.org/fathers/2811.htm"
+      }
+     ]
+    },
+    {
+     "id": "G.7.gospels",
+     "title": "In this app: the Gospels, read with the Fathers",
+     "text": [
+      "If you would rather begin with Scripture, begin with a Gospel. The whole King James Bible is in this app. For Matthew, Mark and Acts there are study helps at four levels, and each help that rests on a Father shows his own words, so that you read the Gospel beside those who preached on it. Two whole sets of ancient homilies, on Matthew and on John, are offered as modules.",
+      "Words that you do not know are explained in Plain words, under Shelves, which has a part of its own for the words heard in an Orthodox church. St. John says why the Gospels were written: “that ye might believe that Jesus is the Christ, the Son of God; and that believing ye might have life through his name.”",
+      "Mark is the shortest Gospel, and a good one to read straight through."
+     ],
+     "refs": [
+      "JHN 20:31",
+      "MRK 1:1"
+     ],
+     "anchored": false,
+     "check": "It describes what this app offers on the day it was written.",
+     "terms": [
+      "gospel",
+      "fathers"
+     ],
+     "search": [
+      "how the Church Fathers read the Gospels"
+     ],
+     "video": [
+      "St. John Chrysostom homilies on Matthew introduction"
+     ],
+     "ask": [
+      "How did the ancient Fathers, such as St. John Chrysostom, preach on the Gospels, and how can someone new to the Orthodox Church read a Gospel with their help? Please name the homilies you mention."
+     ]
+    },
+    {
+     "id": "G.7.beyond",
+     "title": "Reading, watching and asking",
+     "text": [
+      "Beyond this app there is a great deal, of every quality. The buttons below start searches, and nobody here has checked what they find. A few plain suggestions may help. To learn what the services are like, watch a whole Divine Liturgy in English, from beginning to end, and not a short clip. To learn the history, read more than one account. When you ask an AI, ask it to name its sources, and set what it says beside the old writers quoted in this app.",
+      "Prefer what a parish or a bishop publishes to what a stranger posts. Be slow with anyone, on any side, who is mainly angry. The Orthodox faith is learned less from argument than from prayer and from people. So the best further step is not on a screen. It is the next service at the parish nearest you."
+     ],
+     "refs": [],
+     "anchored": false,
+     "check": "These suggestions are the AI’s own advice.",
+     "terms": [],
+     "search": [
+      "introduction to the Orthodox Church for beginners",
+      "history of the Orthodox Church"
+     ],
+     "video": [
+      "Orthodox Divine Liturgy in English complete",
+      "Orthodox Pascha midnight service"
+     ],
+     "ask": [
+      "Where should a beginner start in learning about the Orthodox Church: which ancient writings, in what order, and which can be read free in old English translations? Please name each book and its author."
+     ]
+    }
+   ]
+  }
+ ]
+}

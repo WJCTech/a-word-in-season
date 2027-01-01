@@ -189,6 +189,16 @@
       "about": "The Old Testament as the Greek-speaking Church has always read it: the Septuagint, in Sir Lancelot Brenton’s English translation. Read it by itself, or beside the King James. The Psalms are on their own shelf.",
       "version": "2026-12-31.1",
       "size": 3172414
+    },
+    {
+      "id": "guide",
+      "file": "guide.json",
+      "module": "guide",
+      "name": "New to the Orthodox Church?",
+      "by": "A short guide",
+      "about": "A short guide for someone who is not Orthodox, or is only asking: what to expect at a first visit, why there are icons, and how to begin. It explains and does not argue. Written by AI; where a section rests on a Father, his words are shown with it.",
+      "version": "2027-01-01.5",
+      "size": 73174
     }
   ],
   "kind": "a-word-in-season modules"
