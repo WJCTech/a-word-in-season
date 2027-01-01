@@ -169,6 +169,16 @@
       "about": "Helps for reading St. Cyril of Jerusalem’s Catechetical Lectures at four levels. Written by AI, not by the Fathers; where a help rests on his words, or on another book, those words are shown with it.",
       "version": "2026-12-31.3",
       "size": 595919
+    },
+    {
+      "id": "cross-references",
+      "file": "cross-references.json",
+      "module": "refs",
+      "name": "Cross-references",
+      "by": "The Treasury of Scripture Knowledge",
+      "about": "The other verses to compare with each verse of the Bible, from The Treasury of Scripture Knowledge, gathered by English Protestant editors in the 1830s. It is a list of places to look, not the Church’s interpretation; the Fathers are the guide to what the places mean.",
+      "version": "2026-12-31.1",
+      "size": 2037305
     }
   ],
   "kind": "a-word-in-season modules"
