@@ -5,9 +5,9 @@
  "by": "Written by AI",
  "label": "Written by AI.",
  "checked": "Checked by WJCTech.",
- "about": "Short, plain explanations of words met in the study helps. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
+ "about": "Short, plain explanations of words met in the study helps and of words heard in an Orthodox church. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book.",
- "version": "2026-12-31.11",
+ "version": "2027-01-01.7",
  "works": {
   "chrysostom": {
    "cite": "St. John Chrysostom, Homilies on the Gospel of Saint Matthew (Nicene and Post-Nicene Fathers, first series, vol. 10, 1888)",
@@ -75,6 +75,35 @@
   "cyril-catechetical": {
    "cite": "St. Cyril of Jerusalem, Catechetical Lectures, translated by R. W. Church and revised by Edwin Hamilton Gifford (Nicene and Post-Nicene Fathers, second series, vol. 7, New York, 1894)",
    "copy": "https://ccel.org/ccel/schaff/npnf207"
+  },
+  "damascene-faith": {
+   "cite": "St. John of Damascus, An Exact Exposition of the Orthodox Faith, translated by S. D. F. Salmond (Nicene and Post-Nicene Fathers, second series, vol. 9, New York, 1899)",
+   "copy": "https://ccel.org/ccel/schaff/npnf209"
+  },
+  "damascene-images": {
+   "cite": "St. John of Damascus, On Holy Images, followed by three sermons on the Assumption, translated by Mary H. Allies (London, Thomas Baker, 1898)",
+   "copy": "https://www.gutenberg.org/ebooks/49917"
+  },
+  "councils-icons": {
+   "cite": "The Seven Ecumenical Councils, edited by Henry R. Percival (Nicene and Post-Nicene Fathers, second series, vol. 14, New York, 1900)",
+   "copy": "https://ccel.org/ccel/schaff/npnf214"
+  },
+  "didache": {
+   "cite": "The Teaching of the Twelve Apostles, translated by Isaac H. Hall and John T. Napier (Ante-Nicene Fathers, vol. 7, Buffalo, 1886)",
+   "copy": "https://ccel.org/ccel/schaff/anf07"
+  },
+  "apostolic-constitutions": {
+   "cite": "Constitutions of the Holy Apostles, edited by James Donaldson (Ante-Nicene Fathers, vol. 7, Buffalo, 1886)",
+   "copy": "https://ccel.org/ccel/schaff/anf07"
+  },
+  "etheria-services": {
+   "cite": "The Pilgrimage of Etheria, translated by M. L. McClure and C. L. Feltoe (London, S.P.C.K., 1919)",
+   "copy": "https://www.ccel.org/m/mcclure/etheria/etheria.htm"
+  },
+  "hapgood": {
+   "cite": "Isabel Florence Hapgood, Service Book of the Holy Orthodox-Catholic Apostolic Church, revised edition (New York, Association Press, 1922; first printed 1906)",
+   "copy": "https://archive.org/details/cu31924029363128",
+   "note": "It gives the Russian use of its day, in English. Customs differ from one parish to another."
   }
  },
  "entries": [
@@ -532,7 +561,8 @@
    "term": "Mother of God",
    "also": [
     "Theotokos",
-    "the Virgin Mary"
+    "the Virgin Mary",
+    "Panagia"
    ],
    "orthodox": true,
    "text": [
@@ -3673,7 +3703,8 @@
    "term": "Chrism",
    "also": [
     "holy ointment",
-    "holy chrism"
+    "holy chrism",
+    "Chrismation"
    ],
    "text": [
     "A holy ointment, and the anointing with it. In Jerusalem in St. Cyril’s day it was given after baptism, on the forehead, the ears, the nostrils and the breast. He says that the name Christian belongs with it, since Christ means the Anointed."
@@ -3719,6 +3750,2146 @@
     "at": "CYR 23:8"
    },
    "check": "The word stands in the editor’s title of lecture 23, and not in the lecture itself."
+  },
+  {
+   "id": "pascha",
+   "term": "Pascha",
+   "also": [
+    "Easter",
+    "Holy Pascha",
+    "Paskha",
+    "the Feast of the Resurrection"
+   ],
+   "orthodox": true,
+   "group": "The year",
+   "text": [
+    "The Orthodox name for the feast of the Resurrection of Christ, which most English speakers call Easter. It is the Greek form of the Hebrew word for the Passover: the Lord suffered and rose at that feast, and St. Paul writes, “Christ our passover is sacrificed for us”. It is the chief feast of the year. In Jerusalem in St. Cyril’s day those who had been taught through the forty days were baptized at it."
+   ],
+   "refs": [
+    "1CO 5:7",
+    "CYR 18:32",
+    "CYR 18:33"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "18:32",
+    "words": "But now the holy day of the Passover is at hand, and ye, beloved in Christ, are to be enlightened by the Laver of regeneration",
+    "source": "cyril-catechetical",
+    "at": "CYR 18:32"
+   },
+   "check": "That Pascha is the Greek form of the Hebrew word, and the chief feast of the year, is common knowledge and is not from a book held here. In 18:33 the same translator writes “Easter”.",
+   "search": [
+    "Pascha Orthodox feast of the Resurrection meaning"
+   ],
+   "video": [
+    "Orthodox Pascha midnight service"
+   ],
+   "ask": [
+    "What is Pascha in the Orthodox Church, why is it called by the name of the Passover, and how does the Orthodox Church keep the night of the feast? Please say what the ancient Fathers, such as St. Cyril of Jerusalem and St. John Chrysostom, said about it."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 18 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310118.htm"
+    }
+   ]
+  },
+  {
+   "id": "bright-week",
+   "term": "Bright Week",
+   "also": [
+    "Easter week",
+    "Renewal Week",
+    "the week of Pascha"
+   ],
+   "orthodox": true,
+   "group": "The year",
+   "text": [
+    "The week that begins on the day of Pascha; Bright Week is the Orthodox name for it. In Jerusalem in St. Cyril’s day the newly baptized came to church on each day of it, beginning on the Monday, and were taught the meaning of what had been done to them. His last five lectures are that teaching."
+   ],
+   "refs": [
+    "CYR 18:33",
+    "CYR 19:1"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "18:33",
+    "words": "ye shall come on each successive day, beginning from the second day of the week, after the assembly into the Holy Place of the Resurrection, and there, if God permit, ye shall hear other Lectures",
+    "source": "cyril-catechetical",
+    "at": "CYR 18:33"
+   },
+   "check": "The name Bright Week is the Church’s present use and is not in the books held here. That lectures 19 to 23 are the ones promised in 18:33 is how the book itself presents them.",
+   "search": [
+    "Bright Week Orthodox Church"
+   ],
+   "video": [
+    "Orthodox Bright Week services"
+   ],
+   "ask": [
+    "In the Orthodox Church, what is Bright Week, the week after Pascha, and how is it kept differently from the rest of the year? Please say what the ancient Church did in that week, naming the Fathers you rely on."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 18 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310118.htm"
+    },
+    {
+     "label": "St. Cyril, Catechetical Lecture 19 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310119.htm"
+    }
+   ]
+  },
+  {
+   "id": "holy-week",
+   "term": "Holy Week",
+   "also": [
+    "Great Week",
+    "Passion Week",
+    "Great and Holy Week"
+   ],
+   "orthodox": true,
+   "group": "The year",
+   "text": [
+    "The week before Pascha, in which the Church follows the Lord day by day to his cross and his tomb. It was kept so in Jerusalem in the fourth century. A pilgrim named Etheria was there and wrote home about it, and she gives the name it had already, the Great Week. It is the most solemn week of the year, with services on every day of it.",
+    {
+     "quote": {
+      "who": "Etheria, a pilgrim",
+      "work": "The Pilgrimage of Etheria",
+      "place": "on the services at Jerusalem",
+      "words": "On the next day, that is, the Lord's Day, which begins the Paschal week, and which they call here the Great Week",
+      "source": "etheria-services",
+      "at": "Pilgrimage, Jerusalem 14"
+     }
+    }
+   ],
+   "refs": [
+    "JHN 12:12-13",
+    "MAT 26:1-2"
+   ],
+   "anchored": false,
+   "check": "That it is the most solemn week, with services every day, is the Church’s present use and is not from a book held here.",
+   "search": [
+    "Orthodox Holy Week services meaning of each day"
+   ],
+   "video": [
+    "Orthodox Holy Week services explained"
+   ],
+   "ask": [
+    "What is Holy Week in the Orthodox Church, and what does each day of it remember? Please say what is known of how it was kept in Jerusalem in the fourth century, and what the ancient Fathers, such as St. John Chrysostom, said about it."
+   ],
+   "links": [
+    {
+     "label": "The Pilgrimage of Etheria (ccel.org)",
+     "url": "https://www.ccel.org/m/mcclure/etheria/etheria.htm"
+    }
+   ]
+  },
+  {
+   "id": "great-feasts",
+   "term": "The Twelve Great Feasts",
+   "also": [
+    "great feasts",
+    "twelve feasts",
+    "feast days",
+    "feasts of the Lord"
+   ],
+   "orthodox": true,
+   "group": "The year",
+   "text": [
+    "The chief feasts of the year after Pascha, which is counted apart as the feast of feasts. Eight are of the Lord: his Nativity, Theophany, the Meeting in the Temple, Palm Sunday, the Ascension, Pentecost, the Transfiguration and the Exaltation of the Cross. Four are of the Mother of God: her Nativity, her Entry into the Temple, the Annunciation and the Dormition. The list is the one in Hapgood’s Service Book."
+   ],
+   "refs": [
+    "LUK 2:22-32",
+    "LUK 1:26-38",
+    "MAT 17:1-9"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "Hapgood calls Theophany the Manifestation of God, the Entry the Presentation in the Temple, and the Dormition the Falling-asleep. Some count the Meeting in the Temple among the feasts of the Mother of God; that is common knowledge and is not from a book held here.",
+   "search": [
+    "Twelve Great Feasts of the Orthodox Church list"
+   ],
+   "video": [
+    "Twelve Great Feasts Orthodox Church"
+   ],
+   "ask": [
+    "What are the Twelve Great Feasts of the Orthodox Church, and which event does each one keep? Please give the place in Scripture for each, and say plainly where a feast rests on the tradition of the Church and not on a passage of Scripture."
+   ],
+   "links": [
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "dormition",
+   "term": "The Dormition",
+   "also": [
+    "Dormition of the Mother of God",
+    "Assumption",
+    "the Falling-asleep of the Mother of God",
+    "Dormition fast"
+   ],
+   "orthodox": true,
+   "group": "The year",
+   "text": [
+    "The feast of the falling asleep, that is the death, of the Mother of God. It is kept on August 15, which is August 28 where the old calendar is used, and a fast of two weeks goes before it. In the West the day is called the Assumption. St. John of Damascus preached on it. He says what the Church keeps, and what she does not say."
+   ],
+   "refs": [
+    "LUK 1:46-49"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John of Damascus",
+    "work": "Sermons on the Assumption",
+    "place": "sermon 2",
+    "words": "Thus, recognising God’s Mother in this Virgin, we celebrate her falling asleep, not proclaiming her as God—far be from us these heathen fables—since we are announcing her death, but recognising her as the Mother of the Incarnate God.",
+    "source": "damascene-images",
+    "at": "Sermons on the Assumption 2"
+   },
+   "sources": [
+    "hapgood"
+   ],
+   "check": "The dates, the fast, and the Western name are from Hapgood’s Service Book.",
+   "search": [
+    "Dormition of the Theotokos Orthodox feast meaning"
+   ],
+   "video": [
+    "Orthodox feast of the Dormition explained"
+   ],
+   "ask": [
+    "What is the feast of the Dormition in the Orthodox Church, and what does the Church say happened to the Mother of God at the end of her life? Please say what the ancient Fathers, such as St. John of Damascus, said about it."
+   ],
+   "links": [
+    {
+     "label": "St. John of Damascus, On Holy Images, with his sermons on the Dormition (gutenberg.org)",
+     "url": "https://www.gutenberg.org/ebooks/49917"
+    },
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "nativity-fast",
+   "term": "The Nativity fast",
+   "also": [
+    "Advent",
+    "Christmas fast",
+    "fast before Christmas"
+   ],
+   "orthodox": true,
+   "group": "The year",
+   "text": [
+    "The forty days of fasting that prepare for the Nativity of Christ, as Great Lent prepares for Pascha. Hapgood’s Service Book compares it with Advent in the West. It begins on November 15, which is November 28 where the old calendar is used, and it lasts until the feast. How much a person should fast, and who should not, is a question for a priest."
+   ],
+   "refs": [
+    "LUK 2:1-20",
+    "MAT 9:15"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "That it is forty days is counted from the two dates. The last sentence is the Church’s present use and is not from a book held here.",
+   "search": [
+    "Nativity fast Orthodox Church forty days"
+   ],
+   "video": [
+    "Orthodox Nativity fast explained"
+   ],
+   "ask": [
+    "What is the Nativity fast in the Orthodox Church, how long does it last, and how is it different from Advent in the West? Please say what the ancient Fathers said about why Christians fast before a feast."
+   ],
+   "links": [
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "fast-days",
+   "term": "Wednesday and Friday",
+   "also": [
+    "fast days",
+    "weekly fast",
+    "Friday fast",
+    "fast-free weeks"
+   ],
+   "orthodox": true,
+   "group": "The year",
+   "text": [
+    "The two fast days of an ordinary week. The custom is among the oldest in the Church: the Teaching of the Twelve Apostles already tells Christians to keep it. Another early book, the Apostolic Constitutions, gives the reason, which is that the Lord was betrayed on the one day and crucified on the other. In some weeks of the year, such as Bright Week, there is no such fast.",
+    {
+     "quote": {
+      "who": "The Apostolic Constitutions",
+      "work": "",
+      "place": "7.23",
+      "words": "because on the fourth day the condemnation went out against the Lord, Judas then promising to betray Him for money; and you must fast on the day of the Preparation, because on that day the Lord suffered the death of the cross under Pontius Pilate.",
+      "source": "apostolic-constitutions",
+      "at": "Apostolic Constitutions 7.23"
+     }
+    }
+   ],
+   "refs": [
+    "MAT 26:14-16",
+    "MAT 9:15"
+   ],
+   "anchored": false,
+   "sources": [
+    "didache",
+    "apostolic-constitutions",
+    "hapgood"
+   ],
+   "check": "“The fourth day” is Wednesday, and “the day of the Preparation” is Friday. Neither book was written by the Apostles themselves. The weeks without a fast are from Hapgood’s Service Book.",
+   "search": [
+    "why Orthodox Christians fast on Wednesday and Friday"
+   ],
+   "video": [
+    "Orthodox fasting Wednesday and Friday explained"
+   ],
+   "ask": [
+    "Why do Orthodox Christians fast on Wednesdays and Fridays, and how old is the custom? Please say what the earliest Christian writings, such as the Didache, and the ancient Fathers said about it."
+   ],
+   "links": [
+    {
+     "label": "The Teaching of the Twelve Apostles (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/0714.htm"
+    },
+    {
+     "label": "The Apostolic Constitutions, book 7 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/07157.htm"
+    }
+   ]
+  },
+  {
+   "id": "church-calendar",
+   "term": "The old and the new calendar",
+   "also": [
+    "old calendar",
+    "new calendar",
+    "Julian calendar",
+    "Old Style",
+    "New Style"
+   ],
+   "orthodox": true,
+   "group": "The year",
+   "text": [
+    "Two ways of reckoning the date. The old calendar is the Julian; the new agrees with the one in common use. The Julian calendar is thirteen days behind, so a parish on the old calendar keeps December 25 on the day that others call January 7. Some Orthodox churches keep the fixed feasts by the one and some by the other. Nearly all of them keep Pascha on the same day."
+   ],
+   "refs": [
+    "GEN 1:14"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "The thirteen days are from Hapgood’s Service Book, which speaks of the years after 1901. That some churches now keep the new calendar, and that nearly all keep Pascha together, is the Church’s present use and is not from a book held here.",
+   "search": [
+    "Orthodox old calendar new calendar thirteen days"
+   ],
+   "video": [
+    "Orthodox old calendar and new calendar explained"
+   ],
+   "ask": [
+    "Why do some Orthodox churches keep Christmas on December 25 and others on January 7, and how is the date of Pascha set? Please explain the Julian and the revised calendars in the Orthodox Church fairly, without taking a side, and say when each came into use."
+   ],
+   "links": [
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "amen",
+   "term": "Amen",
+   "also": [
+    "So be it"
+   ],
+   "orthodox": true,
+   "group": "The services",
+   "text": [
+    "A Hebrew word that the Church keeps in every language. St. Cyril of Jerusalem gives its meaning as “So be it”. The people say it at the end of a prayer to make the prayer their own: he calls this setting one’s seal to what has been asked. St. Paul takes it for granted that the people answer so."
+   ],
+   "refs": [
+    "CYR 23:18",
+    "1CO 14:16",
+    "REV 3:14"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "23:18",
+    "words": "Then after completing the prayer thou sayest, Amen; by this Amen, which means “So be it,” setting thy seal to the petitions of the divinely-taught prayer",
+    "source": "cyril-catechetical",
+    "at": "CYR 23:18"
+   },
+   "check": "That the word is Hebrew is common knowledge and is not from a book held here.",
+   "search": [
+    "Amen meaning Hebrew word in Christian prayer"
+   ],
+   "video": [
+    "Amen meaning Orthodox"
+   ],
+   "ask": [
+    "What does the word Amen mean, and why do the people say it at the end of the prayers in the Orthodox Church? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about it."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 23 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310123.htm"
+    }
+   ]
+  },
+  {
+   "id": "holy-things-for-the-holy",
+   "term": "Holy things for the holy",
+   "also": [
+    "Holy things to holy men",
+    "the Holy Things are for the holy",
+    "One is Holy"
+   ],
+   "orthodox": true,
+   "group": "The services",
+   "text": [
+    "Words the priest says aloud at the Liturgy, just before Communion. The people answer, “One is Holy, One is the Lord, Jesus Christ.” St. Cyril of Jerusalem explains both sayings: the gifts are holy, and those who come have been made holy by the Holy Ghost; yet only One is holy by nature."
+   ],
+   "refs": [
+    "CYR 23:19",
+    "1PE 1:15-16"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "23:19",
+    "words": "For One is truly holy, by nature holy; we too are holy, but not by nature, only by participation, and discipline, and prayer",
+    "source": "cyril-catechetical",
+    "at": "CYR 23:19"
+   },
+   "check": "These are the words as St. Cyril’s English translator gives them. How they run in the service books used now is not in the books held here.",
+   "search": [
+    "Holy things for the holy Orthodox Liturgy meaning"
+   ],
+   "video": [
+    "Orthodox Divine Liturgy explained"
+   ],
+   "ask": [
+    "In the Orthodox Divine Liturgy, what do the words Holy things for the holy mean, and why do the people answer that One is Holy? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about them."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 23 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310123.htm"
+    }
+   ]
+  },
+  {
+   "id": "holy-holy-holy",
+   "term": "Holy, Holy, Holy",
+   "also": [
+    "the hymn of the Seraphim",
+    "Sanctus",
+    "Lord of Sabaoth"
+   ],
+   "orthodox": true,
+   "group": "The services",
+   "text": [
+    "The hymn of the Seraphim, whom Isaiah saw about the throne of God. The Church sings it at the Liturgy. St. Cyril of Jerusalem gives the reason: so that those on earth may join the hosts of heaven in their praise. “Sabaoth” is a Hebrew word for hosts, or armies."
+   ],
+   "refs": [
+    "ISA 6:1-3",
+    "REV 4:8",
+    "CYR 23:6"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "23:6",
+    "words": "For the reason of our reciting this confession of God, delivered down to us from the Seraphim, is this, that so we may be partakers with the hosts of the world above in their Hymn of praise",
+    "source": "cyril-catechetical",
+    "at": "CYR 23:6"
+   },
+   "check": "That “Sabaoth” means hosts is common knowledge and is not from a book held here. This is not the hymn “Holy God, Holy Mighty, Holy Immortal”, which has an entry of its own to come.",
+   "search": [
+    "Holy Holy Holy Lord of Sabaoth hymn of the Seraphim Liturgy"
+   ],
+   "video": [
+    "Orthodox Liturgy Holy Holy Holy hymn"
+   ],
+   "ask": [
+    "In the Orthodox Divine Liturgy, why is the hymn Holy, Holy, Holy, Lord of Sabaoth sung, and where does it come from in Scripture? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about it."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 23 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310123.htm"
+    }
+   ]
+  },
+  {
+   "id": "kiss-of-peace",
+   "term": "Kiss of peace",
+   "also": [
+    "holy kiss",
+    "the peace",
+    "Let us love one another"
+   ],
+   "orthodox": true,
+   "group": "The services",
+   "text": [
+    "A greeting given at the Liturgy before the gifts are offered. St. Paul writes, “Greet ye one another with an holy kiss”. St. Cyril of Jerusalem says that it is no common greeting: it is a sign that wrongs are forgiven and put out of mind, as the Lord commanded of anyone who brings a gift to the altar. How it is given now differs from one parish to another."
+   ],
+   "refs": [
+    "1CO 16:20",
+    "MAT 5:23-24",
+    "CYR 23:3"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "23:3",
+    "words": "The kiss therefore is the sign that our souls are mingled together, and banish all remembrance of wrongs",
+    "source": "cyril-catechetical",
+    "at": "CYR 23:3"
+   },
+   "check": "That the custom differs from parish to parish is the Church’s present use and is not from a book held here.",
+   "search": [
+    "kiss of peace Orthodox Liturgy meaning"
+   ],
+   "video": [
+    "Orthodox Liturgy kiss of peace"
+   ],
+   "ask": [
+    "In the Orthodox Divine Liturgy, what is the kiss of peace, and why is it given before the gifts are offered? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about it."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 23 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310123.htm"
+    }
+   ]
+  },
+  {
+   "id": "lift-up-your-hearts",
+   "term": "Lift up your hearts",
+   "also": [
+    "Sursum corda",
+    "Let us lift up our hearts",
+    "We lift them up unto the Lord"
+   ],
+   "orthodox": true,
+   "group": "The services",
+   "text": [
+    "Words that the priest calls out at the Liturgy, before the great prayer over the bread and wine. The people answer, “We lift them up unto the Lord”. St. Cyril of Jerusalem explains it as a request to put away every care for that hour. Scripture speaks in the same way: “Let us lift up our heart with our hands unto God in the heavens.”"
+   ],
+   "refs": [
+    "CYR 23:4",
+    "LAM 3:41"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "23:4",
+    "words": "In effect therefore the Priest bids all in that hour to dismiss all cares of this life, or household anxieties, and to have their heart in heaven with the merciful God.",
+    "source": "cyril-catechetical",
+    "at": "CYR 23:4"
+   },
+   "check": "These are the words as St. Cyril’s English translator gives them. How they run in the service books used now differs a little.",
+   "search": [
+    "Lift up your hearts Orthodox Liturgy meaning"
+   ],
+   "video": [
+    "Orthodox Divine Liturgy anaphora explained"
+   ],
+   "ask": [
+    "In the Orthodox Divine Liturgy, what does the priest mean by the words Lift up your hearts, and what part of the service do they begin? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about them."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 23 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310123.htm"
+    }
+   ]
+  },
+  {
+   "id": "vespers",
+   "term": "Vespers",
+   "also": [
+    "evening service",
+    "evening prayer",
+    "Great Vespers",
+    "Vigil service"
+   ],
+   "orthodox": true,
+   "group": "The services",
+   "text": [
+    "The evening service, with which the Church’s day begins. She counts the day from sunset, as Genesis does: “And the evening and the morning were the first day.” Psalms are sung, and the lamps are lit. The pilgrim Etheria saw it in Jerusalem in the fourth century. Many parishes serve it on Saturday evening, to begin the Sunday.",
+    {
+     "quote": {
+      "who": "Etheria, a pilgrim",
+      "work": "The Pilgrimage of Etheria",
+      "place": "on the services at Jerusalem",
+      "words": "Now at the tenth hour, which they call here licinicon, or as we say lucernare, all the people assemble at the Anastasis in the same manner, and all the candles and tapers are lit, making a very great light.",
+      "source": "etheria-services",
+      "at": "Pilgrimage, Jerusalem 3"
+     }
+    }
+   ],
+   "refs": [
+    "GEN 1:5",
+    "PSA 141:2"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "That the Church counts her day from sunset is from Hapgood’s Service Book. That many parishes serve Vespers on Saturday evening is the Church’s present use and is not from a book held here.",
+   "search": [
+    "Vespers Orthodox Church evening service meaning"
+   ],
+   "video": [
+    "Orthodox Great Vespers service"
+   ],
+   "ask": [
+    "What is Vespers in the Orthodox Church, why does the Church’s day begin in the evening, and what happens in the service? Please say what is known of the evening service in the ancient Church, naming your sources."
+   ],
+   "links": [
+    {
+     "label": "The Pilgrimage of Etheria (ccel.org)",
+     "url": "https://www.ccel.org/m/mcclure/etheria/etheria.htm"
+    },
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "matins",
+   "term": "Matins",
+   "also": [
+    "Orthros",
+    "morning service",
+    "morning prayer"
+   ],
+   "orthodox": true,
+   "group": "The services",
+   "text": [
+    "The morning service, called Orthros in Greek. It is made of psalms, hymns and prayers. Many parishes serve it before the Divine Liturgy, and others on the evening before, joined to Vespers. Hapgood’s Service Book says that when the priest comes out in it with incense and a light, this recalls the women who came to the Lord’s tomb before the dawn. In Jerusalem in the fourth century people gathered before daybreak at that tomb, in the church that Etheria calls the Anastasis.",
+    {
+     "quote": {
+      "who": "Etheria, a pilgrim",
+      "work": "The Pilgrimage of Etheria",
+      "place": "on the services at Jerusalem",
+      "words": "Every day before cockcrow all the doors of the Anastasis are opened, and all the monks and virgins, as they call them here, go thither, and not they alone, but lay people also, both men and women, who desire to begin their vigil early.",
+      "source": "etheria-services",
+      "at": "Pilgrimage, Jerusalem 1"
+     }
+    }
+   ],
+   "refs": [
+    "JHN 20:1",
+    "PSA 63:1"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "The first three sentences are the Church’s present use, and that the Anastasis stood over the Lord’s tomb is common knowledge; neither is from a book held here.",
+   "search": [
+    "Orthros Matins Orthodox Church meaning"
+   ],
+   "video": [
+    "Orthodox Orthros Matins service"
+   ],
+   "ask": [
+    "What is Matins, or Orthros, in the Orthodox Church, and how is it joined to the Divine Liturgy? Please say what is known of the morning service in the ancient Church, naming your sources."
+   ],
+   "links": [
+    {
+     "label": "The Pilgrimage of Etheria (ccel.org)",
+     "url": "https://www.ccel.org/m/mcclure/etheria/etheria.htm"
+    },
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "lord-have-mercy",
+   "term": "Lord, have mercy",
+   "also": [
+    "Kyrie eleison",
+    "Kyrie",
+    "litany",
+    "ektenia"
+   ],
+   "orthodox": true,
+   "group": "The services",
+   "text": [
+    "The prayer said most often in the services. The deacon or the priest names what is to be prayed for, and the people answer with these words. In Greek they are Kyrie eleison. Two blind men cried to Jesus in the same way: “Have mercy on us, O Lord”. Etheria heard children answer so in Jerusalem in the fourth century. Miserere Domine is the same prayer in her own Latin.",
+    {
+     "quote": {
+      "who": "Etheria, a pilgrim",
+      "work": "The Pilgrimage of Etheria",
+      "place": "on the services at Jerusalem",
+      "words": "And as the deacon pronounces each name the many little boys who are always standing by, answer with countless voices: Kyrie eleyson, or as we say Miserere Domine.",
+      "source": "etheria-services",
+      "at": "Pilgrimage, Jerusalem 3"
+     }
+    }
+   ],
+   "refs": [
+    "MAT 20:30-31",
+    "PSA 51:1"
+   ],
+   "anchored": false,
+   "check": "That it is the prayer said most often, and how it is said now, is the Church’s present use and is not from a book held here.",
+   "search": [
+    "Kyrie eleison Lord have mercy Orthodox meaning"
+   ],
+   "video": [
+    "Kyrie eleison Orthodox chant"
+   ],
+   "ask": [
+    "Why is Lord, have mercy said so many times in the services of the Orthodox Church, and what does mercy mean in that prayer? Please say what the ancient Fathers said about asking for mercy."
+   ],
+   "links": [
+    {
+     "label": "The Pilgrimage of Etheria (ccel.org)",
+     "url": "https://www.ccel.org/m/mcclure/etheria/etheria.htm"
+    }
+   ]
+  },
+  {
+   "id": "trisagion",
+   "term": "Holy God, Holy Mighty",
+   "also": [
+    "Trisagion",
+    "Thrice-Holy",
+    "Holy Immortal",
+    "Trisagion prayers"
+   ],
+   "orthodox": true,
+   "group": "The services",
+   "text": [
+    "The hymn “Holy God, Holy Mighty, Holy Immortal, have mercy on us”. Its Greek name, Trisagion, means thrice holy. It is sung at the Liturgy before the readings, and it stands at the beginning of many prayers. St. John of Damascus hands on the story that a boy in Constantinople was taught it by angels when the city was in danger, and that the people sang it and were saved."
+   ],
+   "refs": [
+    "ISA 6:3",
+    "REV 4:8"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John of Damascus",
+    "work": "An Exact Exposition of the Orthodox Faith",
+    "place": "3.10",
+    "words": "when once more he was restored to earth, he told what he had learned, and all the people sang the Hymn, and so the threatened calamity was averted.",
+    "source": "damascene-faith",
+    "at": "Orthodox Faith 3.10"
+   },
+   "check": "“Holy God, Holy Mighty, Holy Immortal, have mercy on us” is the hymn as it is sung in English now; the translator of St. John of Damascus words it a little differently. Where it is sung is the Church’s present use and is not from a book held here.",
+   "search": [
+    "Trisagion Holy God Holy Mighty Holy Immortal meaning"
+   ],
+   "video": [
+    "Trisagion hymn Orthodox Liturgy"
+   ],
+   "ask": [
+    "What is the Trisagion hymn in the Orthodox Church, where does it come from, and what does it say of God? Please say what the ancient Fathers, such as St. John of Damascus, said about it."
+   ],
+   "links": [
+    {
+     "label": "St. John of Damascus, Exposition of the Orthodox Faith, book 3 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/33043.htm"
+    }
+   ]
+  },
+  {
+   "id": "alleluia",
+   "term": "Alleluia",
+   "also": [
+    "Hallelujah",
+    "Praise ye the LORD"
+   ],
+   "orthodox": true,
+   "group": "The services",
+   "text": [
+    "A Hebrew word which means “Praise ye the LORD”, and which the Church keeps in every language. In the Revelation St. John hears it sung in heaven by “a great multitude”. It is sung at the Liturgy before the Gospel is read, and after psalms. It is not put away in Lent: Hapgood’s Service Book notes that on fast days it is sung at Matins in place of another verse."
+   ],
+   "refs": [
+    "PSA 113:1",
+    "REV 19:1-6"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "The meaning of the Hebrew word is common knowledge. Where it is sung at the Liturgy is the Church’s present use and is not from a book held here.",
+   "search": [
+    "Alleluia meaning Hebrew Orthodox Liturgy"
+   ],
+   "video": [
+    "Orthodox Alleluia before the Gospel chant"
+   ],
+   "ask": [
+    "What does Alleluia mean, where is it sung in the services of the Orthodox Church, and why is it sung in Lent as well? Please say what the ancient Fathers said about the word."
+   ],
+   "links": [
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "troparion",
+   "term": "Troparion and kontakion",
+   "also": [
+    "troparion",
+    "troparia",
+    "kontakion",
+    "kontakia",
+    "tropar",
+    "the eight tones"
+   ],
+   "orthodox": true,
+   "group": "The services",
+   "text": [
+    "Two kinds of short hymn. The troparion is the chief hymn of a feast or a saint, and tells in a few lines what the day is about. The kontakion is another, and has its own place in the services. The Church sings to eight tones, or sets of melodies. Each week after Pentecost has its tone, and the next is taken each Sunday until all eight have been used."
+   ],
+   "refs": [
+    "EPH 5:19"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "The eight tones and their order are from Hapgood’s Service Book, where the two hymns are called Tropar and Kondak. What each hymn is for is common knowledge and is not from a book held here.",
+   "search": [
+    "troparion kontakion meaning Orthodox hymns eight tones"
+   ],
+   "video": [
+    "Orthodox troparion and kontakion explained"
+   ],
+   "ask": [
+    "What are a troparion and a kontakion in the Orthodox Church, how do they differ, and what are the eight tones? Please give one well known example of each by name, and say who is thought to have composed it."
+   ],
+   "links": [
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "akathist",
+   "term": "Akathist",
+   "also": [
+    "Akathist hymn",
+    "Akafist",
+    "akathists"
+   ],
+   "orthodox": true,
+   "group": "The services",
+   "text": [
+    "A long hymn of praise in many short parts. The Greek name means not sitting: people stand while it is sung. The first and best known is to the Mother of God, and it is full of the angel’s greeting to her. Hapgood’s Service Book says that it is sung in Great Lent, in memory of her help when Constantinople was attacked. Others have since been written to the Lord and to the saints."
+   ],
+   "refs": [
+    "LUK 1:26-28"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "The meaning of the name, and that others were written later, are common knowledge and are not from a book held here.",
+   "search": [
+    "Akathist hymn to the Theotokos Orthodox meaning"
+   ],
+   "video": [
+    "Akathist to the Theotokos Orthodox chant"
+   ],
+   "ask": [
+    "What is an akathist in the Orthodox Church, and what is the history of the first one, to the Mother of God? Please say what is known of who composed it and when, and say where the matter is not certain."
+   ],
+   "links": [
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "kathisma",
+   "term": "The Psalter in church",
+   "also": [
+    "kathisma",
+    "kathismata",
+    "Psalter",
+    "reading of the Psalms"
+   ],
+   "orthodox": true,
+   "group": "The services",
+   "text": [
+    "The Psalms are the Church’s own prayer book, and she reads through the whole Psalter in her services. For this it is divided into twenty parts, each called a kathisma. Hapgood’s Service Book says that the word means sitting, and that it may come from the custom of sitting while certain parts were read. The Septuagint Psalms in this app are set out in the same twenty."
+   ],
+   "refs": [
+    "EPH 5:19",
+    "PSA 119:164"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "That the whole Psalter is read through in the services is common knowledge and is not from a book held here. The twenty parts are those of Brenton’s Psalter as this app has it.",
+   "search": [
+    "kathisma Psalter Orthodox Church twenty kathismata"
+   ],
+   "video": [
+    "Orthodox reading of the Psalter kathisma"
+   ],
+   "ask": [
+    "What is a kathisma, and how does the Orthodox Church read through the Psalter in her services? Please say what the ancient Fathers, such as St. Athanasius and St. Basil, said about praying the Psalms."
+   ],
+   "links": [
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "incense",
+   "term": "Incense",
+   "also": [
+    "censer",
+    "censing",
+    "thurible",
+    "frankincense"
+   ],
+   "orthodox": true,
+   "group": "The church and what is in it",
+   "text": [
+    "A fragrant gum burned on coals, so that a sweet smoke rises. In the worship of Israel it was offered every morning and evening, and Scripture joins it to prayer: “Let my prayer be set forth before thee as incense”. Orthodox churches burn it at the services, in a vessel on chains called a censer. St. John Chrysostom held the psalm up to his people and asked what rose from their own lives."
+   ],
+   "refs": [
+    "EXO 30:7-8",
+    "PSA 141:2",
+    "LUK 1:9-10",
+    "REV 8:3-4"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Matthew",
+    "place": "Homily 73",
+    "words": "But first listen to what thou sayest in the Psalm, “Let my prayer be set forth in Thy sight as incense.”",
+    "source": "chrysostom",
+    "at": "Homily 73"
+   },
+   "check": "That Orthodox churches burn incense, and what a censer is, is the Church’s present use and is not from a book held here.",
+   "search": [
+    "why incense is used in Orthodox worship"
+   ],
+   "video": [
+    "Orthodox priest censing church"
+   ],
+   "ask": [
+    "Why is incense burned in the services of the Orthodox Church, and where does the practice come from in Scripture? Please say what the ancient Fathers said about incense and prayer."
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 73 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200173.htm"
+    }
+   ]
+  },
+  {
+   "id": "icon",
+   "term": "Icon",
+   "also": [
+    "icons",
+    "ikon",
+    "holy images",
+    "holy pictures"
+   ],
+   "orthodox": true,
+   "group": "The church and what is in it",
+   "text": [
+    "A picture of Christ, of his Mother, of an angel or a saint, or of something told in Scripture, made for prayer. God in himself cannot be pictured. But he became man and was seen, and so St. John of Damascus says that he may be shown. He wrote this while rulers were destroying icons. The Seventh Ecumenical Council afterwards upheld the use of them."
+   ],
+   "refs": [
+    "COL 1:15",
+    "JHN 1:14",
+    "EXO 25:18-20"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John of Damascus",
+    "work": "On Holy Images",
+    "place": "part 1",
+    "words": "Of old, God the incorporeal and uncircumscribed was never depicted. Now, however, when God is seen clothed in flesh, and conversing with men, I make an image of the God whom I see. I do not worship matter, I worship the God of matter, who became matter for my sake, and deigned to inhabit matter, who worked out my salvation through matter.",
+    "source": "damascene-images",
+    "at": "On Holy Images 1"
+   },
+   "sources": [
+    "councils-icons"
+   ],
+   "check": "That rulers were then destroying icons is the occasion of the book itself. The Council’s decree is held here and is quoted in the entry Veneration.",
+   "search": [
+    "why Orthodox churches have icons"
+   ],
+   "video": [
+    "Orthodox icons explained"
+   ],
+   "ask": [
+    "Why does the Orthodox Church use icons, and how does she answer the commandment against graven images? Please say what the ancient Fathers, such as St. John of Damascus, and the Seventh Ecumenical Council said about it."
+   ],
+   "links": [
+    {
+     "label": "St. John of Damascus, On Holy Images (gutenberg.org)",
+     "url": "https://www.gutenberg.org/ebooks/49917"
+    },
+    {
+     "label": "The Seventh Ecumenical Council (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/3819.htm"
+    }
+   ]
+  },
+  {
+   "id": "veneration",
+   "term": "Veneration",
+   "also": [
+    "venerate",
+    "kissing icons",
+    "honour to icons",
+    "latreia"
+   ],
+   "orthodox": true,
+   "group": "The church and what is in it",
+   "text": [
+    "The honour shown to icons, the cross, the Gospel book and the saints, by a bow, a kiss or a light. The Orthodox Church keeps it apart from the worship that is given to God alone. Scripture shows such honour paid to people: Abraham “bowed himself to the people of the land”. St. John of Damascus keeps a Greek word, latreia, for the worship due to God alone. The Seventh Ecumenical Council says where the honour goes.",
+    {
+     "quote": {
+      "who": "The Seventh Ecumenical Council",
+      "work": "The Decree",
+      "place": "",
+      "words": "For the honour which is paid to the image passes on to that which the image represents, and he who reveres the image reveres in it the subject represented.",
+      "source": "councils-icons",
+      "at": "Seventh Ecumenical Council, Decree"
+     }
+    }
+   ],
+   "refs": [
+    "GEN 23:7"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John of Damascus",
+    "work": "On Holy Images",
+    "place": "part 1",
+    "words": "The worship of latreia is one thing, and the worship which is given to merit another.",
+    "source": "damascene-images",
+    "at": "On Holy Images 1"
+   },
+   "sources": [
+    "councils-icons"
+   ],
+   "check": "How the honour is shown, by a bow, a kiss or a light, is the Church’s present use; the Council speaks of “incense and lights”. The translator of St. John of Damascus uses the one word worship for both kinds of honour, as older English did.",
+   "search": [
+    "veneration and worship difference Orthodox icons"
+   ],
+   "video": [
+    "Orthodox veneration of icons not worship explained"
+   ],
+   "ask": [
+    "How does the Orthodox Church tell the veneration of icons and saints apart from the worship of God? Please say what the ancient Fathers, such as St. John of Damascus and St. Basil, and the Seventh Ecumenical Council said about it."
+   ],
+   "links": [
+    {
+     "label": "The Seventh Ecumenical Council (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/3819.htm"
+    },
+    {
+     "label": "St. John of Damascus, On Holy Images (gutenberg.org)",
+     "url": "https://www.gutenberg.org/ebooks/49917"
+    }
+   ]
+  },
+  {
+   "id": "iconostasis",
+   "term": "Iconostasis",
+   "also": [
+    "icon screen",
+    "Royal Doors",
+    "Holy Doors",
+    "Royal Gate"
+   ],
+   "orthodox": true,
+   "group": "The church and what is in it",
+   "text": [
+    "The screen of icons that stands between the body of the church and the altar. It shows the Lord, his Mother, the angels and the saints. As one faces it, Christ is to the right of the middle doors and his Mother to the left. Hapgood’s Service Book tells why those doors are called royal: through them, in Communion, the King comes out to his people. In the tabernacle of Israel a veil hung before the holy place.",
+    {
+     "quote": {
+      "who": "Isabel Hapgood",
+      "work": "Service Book of the Holy Orthodox-Catholic Apostolic Church",
+      "place": "",
+      "words": "at the Divine Liturgy, the King of Glory comes forth to feed his faithful people with his own Divine Body and Blood",
+      "source": "hapgood",
+      "at": "Symbolism of the Church, the interior"
+     }
+    }
+   ],
+   "refs": [
+    "EXO 26:33"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "The likeness to the veil of the tabernacle is the AI’s note and is not from a book held here.",
+   "search": [
+    "iconostasis Orthodox church meaning royal doors"
+   ],
+   "video": [
+    "Orthodox iconostasis explained"
+   ],
+   "ask": [
+    "What is the iconostasis in an Orthodox church, what do its icons and doors mean, and how did it come to be? Please say where its history is not certain, and name your sources."
+   ],
+   "links": [
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "altar",
+   "term": "The altar and the Holy Table",
+   "also": [
+    "altar",
+    "Holy Table",
+    "sanctuary"
+   ],
+   "orthodox": true,
+   "group": "The church and what is in it",
+   "text": [
+    "In an Orthodox church the word altar is often used for the whole space behind the icon screen. In the middle of it stands the Holy Table, on which the bread and wine are offered. Hapgood’s Service Book says that it stands for the throne of God, and for the tomb of Christ. St. Cyril of Jerusalem tells those who are to be baptized how they will come from the water to the altar."
+   ],
+   "refs": [
+    "HEB 13:10",
+    "CYR 18:32"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "18:32",
+    "words": "with what reverence and order you must go from Baptism to the Holy Altar of God, and enjoy its spiritual and heavenly mysteries",
+    "source": "cyril-catechetical",
+    "at": "CYR 18:32"
+   },
+   "sources": [
+    "hapgood"
+   ],
+   "check": "How the word altar is used is the Church’s present use and is not from a book held here.",
+   "search": [
+    "altar Holy Table Orthodox church meaning"
+   ],
+   "video": [
+    "inside an Orthodox church altar explained"
+   ],
+   "ask": [
+    "What is the altar in an Orthodox church, what stands on the Holy Table, and what does each thing mean? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about the altar."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 18 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310118.htm"
+    },
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "nave",
+   "term": "Nave and narthex",
+   "also": [
+    "nave",
+    "narthex",
+    "vestibule",
+    "facing east"
+   ],
+   "orthodox": true,
+   "group": "The church and what is in it",
+   "text": [
+    "The nave is the body of the church, where the people stand. The narthex is the porch one comes through first. Hapgood’s Service Book says that in early times those still learning the faith prayed there. Beyond the nave is the altar, and it is built at the east end when that can be done, so that all pray facing east. St. John of Damascus gives the reason from the names of Christ."
+   ],
+   "refs": [
+    "MAL 4:2",
+    "LUK 1:78"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John of Damascus",
+    "work": "An Exact Exposition of the Orthodox Faith",
+    "place": "4.12",
+    "words": "Since, therefore, God is spiritual light, and Christ is called in the Scriptures Sun of Righteousness and Dayspring, the East is the direction that must be assigned to His worship.",
+    "source": "damascene-faith",
+    "at": "Orthodox Faith 4.12"
+   },
+   "sources": [
+    "hapgood"
+   ],
+   "check": "Hapgood calls the two parts the Body of the church and the Porch, or Vestibule.",
+   "search": [
+    "parts of an Orthodox church nave narthex altar"
+   ],
+   "video": [
+    "inside an Orthodox church tour"
+   ],
+   "ask": [
+    "What are the parts of an Orthodox church building, from the narthex to the altar, and why do Orthodox Christians pray facing east? Please say what the ancient Fathers, such as St. John of Damascus and St. Basil, said about it."
+   ],
+   "links": [
+    {
+     "label": "St. John of Damascus, Exposition of the Orthodox Faith, book 4 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/33044.htm"
+    },
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "candles",
+   "term": "Candles and lamps",
+   "also": [
+    "candles",
+    "oil lamps",
+    "vigil lamp",
+    "lampada"
+   ],
+   "orthodox": true,
+   "group": "The church and what is in it",
+   "text": [
+    "Lights burn in an Orthodox church by day as well as by night. Hapgood’s Service Book says that they show that the Lord lights the world, and that the hearts of the faithful are warm with love. He said, “I am the light of the world”. People often light a candle when they come in, and pray as they set it before an icon. The Seventh Ecumenical Council already called the custom ancient.",
+    {
+     "quote": {
+      "who": "The Seventh Ecumenical Council",
+      "work": "The Decree",
+      "place": "",
+      "words": "incense and lights may be offered according to ancient pious custom.",
+      "source": "councils-icons",
+      "at": "Seventh Ecumenical Council, Decree"
+     }
+    }
+   ],
+   "refs": [
+    "JHN 8:12",
+    "EXO 27:20-21"
+   ],
+   "anchored": false,
+   "sources": [
+    "councils-icons",
+    "hapgood"
+   ],
+   "check": "That people light a candle when they come in is the Church’s present use and is not from a book held here.",
+   "search": [
+    "why Orthodox Christians light candles in church"
+   ],
+   "video": [
+    "lighting candles in an Orthodox church"
+   ],
+   "ask": [
+    "Why do Orthodox Christians light candles and lamps in church and before icons, and how old is the custom? Please say what the ancient Church said about it, naming your sources."
+   ],
+   "links": [
+    {
+     "label": "The Seventh Ecumenical Council (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/3819.htm"
+    },
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "vestments",
+   "term": "Vestments",
+   "also": [
+    "robes",
+    "priestly robes",
+    "stole",
+    "epitrachelion",
+    "phelonion"
+   ],
+   "orthodox": true,
+   "group": "The church and what is in it",
+   "text": [
+    "The special clothes that the clergy wear to serve. God told Moses to make Aaron the priest holy garments “for glory and for beauty”. Hapgood’s Service Book says that the long robe with wide sleeves stands for a clean conscience and for joy in the Lord. The stole stands for the grace of the priesthood, and a priest may not serve without it. The colours change with the feasts and the fasts."
+   ],
+   "refs": [
+    "EXO 28:2",
+    "PSA 132:9"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "That the colours change is the Church’s present use and is not from a book held here.",
+   "search": [
+    "Orthodox priest vestments meaning"
+   ],
+   "video": [
+    "Orthodox priest vestments explained"
+   ],
+   "ask": [
+    "What vestments do Orthodox priests, deacons and bishops wear, and what does each one mean? Please give the Scripture that goes with each, and name your sources."
+   ],
+   "links": [
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "chalice",
+   "term": "The chalice and the spoon",
+   "also": [
+    "chalice",
+    "communion spoon",
+    "Communion cup"
+   ],
+   "orthodox": true,
+   "group": "The church and what is in it",
+   "text": [
+    "The chalice is the cup of Communion. In the Orthodox Church now the Body and Blood of Christ are given together from it, with a spoon, to infants and grown people alike. The manner was different once. In St. Cyril’s Jerusalem the people received the Body of Christ in the hand, and then came to the cup. St. Paul calls it “The cup of blessing which we bless”."
+   ],
+   "refs": [
+    "CYR 23:21",
+    "1CO 10:16"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "23:22",
+    "words": "draw near also to the Cup of His Blood; not stretching forth thine hands, but bending, and saying with an air of worship and reverence, Amen",
+    "source": "cyril-catechetical",
+    "at": "CYR 23:22"
+   },
+   "sources": [
+    "hapgood"
+   ],
+   "check": "The present manner is from Hapgood’s Service Book. That the older manner is still kept at some Liturgies is common knowledge and is not from a book held here.",
+   "search": [
+    "chalice and spoon Orthodox Communion history"
+   ],
+   "video": [
+    "how Orthodox Christians receive Communion"
+   ],
+   "ask": [
+    "How is Holy Communion given in the Orthodox Church, and how did the spoon come into use? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about how to receive, and say where the history is not certain."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 23 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310123.htm"
+    },
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "prosphora",
+   "term": "Prosphora",
+   "also": [
+    "altar bread",
+    "prosfora",
+    "prosphoron",
+    "bread for the Liturgy"
+   ],
+   "orthodox": true,
+   "group": "The church and what is in it",
+   "text": [
+    "The bread baked for the Liturgy, made with yeast and stamped with a cross. The word means an offering. A part of it becomes the Body of Christ. The Lord took bread, blessed it and broke it, and fed the people with it. Anyone may give a loaf with the names of those to be prayed for, living or dead."
+   ],
+   "refs": [
+    "MAT 14:19"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "That the bread is made with yeast and stamped is the Church’s present use and is not from a book held here. That a loaf may be given with names is from Hapgood’s Service Book.",
+   "search": [
+    "prosphora bread Orthodox Liturgy meaning"
+   ],
+   "video": [
+    "baking prosphora Orthodox"
+   ],
+   "ask": [
+    "What is prosphora in the Orthodox Church, why is it made with yeast, and what do the marks stamped on it mean? Please say how it is used in the service of preparation before the Divine Liturgy."
+   ],
+   "links": [
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "antidoron",
+   "term": "Antidoron",
+   "also": [
+    "blessed bread",
+    "bread after the Liturgy"
+   ],
+   "orthodox": true,
+   "group": "The church and what is in it",
+   "text": [
+    "Blessed bread that is given out at the end of the Liturgy. It is not Communion. It is what remains of the loaf from which the bread for Communion was cut, and the Greek name means in place of the Gifts. Hapgood’s Service Book says that it recalls the meals of love that Christians once shared after the Liturgy. St. Jude speaks of such “feasts of charity”. In many parishes visitors are offered it too.",
+    {
+     "quote": {
+      "who": "Isabel Hapgood",
+      "work": "Service Book of the Holy Orthodox-Catholic Apostolic Church",
+      "place": "",
+      "words": "it was given as a memorial of those Love-feasts which were held, in ancient times, immediately after the Divine Liturgy",
+      "source": "hapgood",
+      "at": "Appendix B, IV (24)"
+     }
+    }
+   ],
+   "refs": [
+    "JUD 1:12",
+    "ACT 2:46"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "That visitors are offered it in many parishes is the Church’s present use and is not from a book held here.",
+   "search": [
+    "antidoron blessed bread Orthodox Church"
+   ],
+   "video": [
+    "antidoron Orthodox blessed bread explained"
+   ],
+   "ask": [
+    "What is antidoron in the Orthodox Church, how is it different from Holy Communion, and who may receive it? Please say where the custom came from, naming your sources."
+   ],
+   "links": [
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "holy-water",
+   "term": "Holy water",
+   "also": [
+    "Great Blessing of Waters",
+    "blessing of water",
+    "blessed water",
+    "house blessing"
+   ],
+   "orthodox": true,
+   "group": "The church and what is in it",
+   "text": [
+    "Water over which the Church has prayed. The chief blessing of it is at Theophany, the feast of the Lord’s baptism in the Jordan. People drink it and take it home, and priests bless houses with it. These words are from the prayer of the feast, in Hapgood’s Service Book.",
+    {
+     "quote": {
+      "who": "Isabel Hapgood",
+      "work": "Service Book of the Holy Orthodox-Catholic Apostolic Church",
+      "place": "",
+      "words": "Grant also unto all who shall be sprinkled therewith, and shall partake thereof, and shall anoint themselves therewith, sanctification, blessing, purification and bodily health.",
+      "source": "hapgood",
+      "at": "The Great Blessing of Waters"
+     }
+    }
+   ],
+   "refs": [
+    "MAT 3:13-17",
+    "2KI 5:14"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "That people take it home, and that houses are blessed with it, is the Church’s present use and is not from a book held here.",
+   "search": [
+    "holy water Theophany Orthodox blessing of waters"
+   ],
+   "video": [
+    "Orthodox Theophany great blessing of waters"
+   ],
+   "ask": [
+    "What is holy water in the Orthodox Church, why is water blessed at Theophany, and how do people use it? Please say what the ancient Fathers, such as St. John Chrysostom, said about the blessing of the waters."
+   ],
+   "links": [
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "prayers-of-the-saints",
+   "term": "The prayers of the saints",
+   "also": [
+    "saint",
+    "saints",
+    "intercession",
+    "intercessions",
+    "patron saint",
+    "pray for us"
+   ],
+   "orthodox": true,
+   "group": "The people of the Church",
+   "text": [
+    "A saint is a holy one: a person in whom the Church sees the life of Christ. Orthodox Christians ask the saints for their prayers, as they would ask a living friend, holding that those who have died in Christ are alive in him. St. Cyril of Jerusalem shows it in the Liturgy of his own church, where patriarchs, prophets, apostles and martyrs were named. It is asking for prayer; worship is given to God alone."
+   ],
+   "refs": [
+    "CYR 23:9",
+    "REV 5:8",
+    "JAS 5:16"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "23:9",
+    "words": "Then we commemorate also those who have fallen asleep before us, first Patriarchs, Prophets, Apostles, Martyrs, that at their prayers and intercessions God would receive our petition",
+    "source": "cyril-catechetical",
+    "at": "CYR 23:9"
+   },
+   "check": "The first two sentences and the last are the AI’s summary of what the Church does now; they are not from a book held here.",
+   "search": [
+    "why Orthodox Christians ask the saints to pray"
+   ],
+   "video": [
+    "Orthodox saints intercession explained"
+   ],
+   "ask": [
+    "Why do Orthodox Christians ask the saints to pray for them, and how does the Orthodox Church tell this apart from the worship given to God alone? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about the prayers of the saints."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 23 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310123.htm"
+    }
+   ]
+  },
+  {
+   "id": "relics",
+   "term": "Relics",
+   "also": [
+    "relic",
+    "holy relics",
+    "the bodies of the saints"
+   ],
+   "orthodox": true,
+   "group": "The people of the Church",
+   "text": [
+    "What is left on earth of a saint: the body, or something that was the saint’s own. The Church keeps relics with honour. St. Cyril of Jerusalem gives the ground for it from Scripture: a dead man came to life on touching the bones of Elisha, and handkerchiefs brought from St. Paul healed the sick. By “a virtue” he means a power."
+   ],
+   "refs": [
+    "2KI 13:21",
+    "ACT 19:11-12",
+    "CYR 18:16"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "18:16",
+    "words": "a virtue resides in the body of the saints, because of the righteous soul which has for so many years dwelt in it, and used it as its minister",
+    "source": "cyril-catechetical",
+    "at": "CYR 18:16"
+   },
+   "check": "That the Church keeps relics with honour is her present use and is not from a book held here.",
+   "search": [
+    "Orthodox Church relics of the saints why"
+   ],
+   "video": [
+    "Orthodox relics of saints explained"
+   ],
+   "ask": [
+    "Why does the Orthodox Church honour the relics of the saints, and what does she say Scripture shows about it? Please say what the ancient Fathers, such as St. Cyril of Jerusalem, said about the bodies of the saints."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 18 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310118.htm"
+    }
+   ]
+  },
+  {
+   "id": "patriarch",
+   "term": "Patriarch, metropolitan, archbishop",
+   "also": [
+    "patriarch",
+    "metropolitan",
+    "archbishop",
+    "primate"
+   ],
+   "orthodox": true,
+   "group": "The people of the Church",
+   "text": [
+    "Titles of bishops who have a wider care than one diocese. Each is a bishop like the others. A metropolitan was first the bishop of the chief city of a province: the Council of Nicaea, in the year 325, already leaves to him the confirming of new bishops there. A patriarch is the head of one of the chief churches, and the title is a very old one.",
+    {
+     "quote": {
+      "who": "The Council of Nicaea, 325",
+      "work": "Canon 4",
+      "place": "",
+      "words": "in every province the ratification of what is done should be left to the Metropolitan.",
+      "source": "councils-icons",
+      "at": "Nicaea, Canon 4"
+     }
+    }
+   ],
+   "refs": [
+    "ACT 20:28"
+   ],
+   "anchored": false,
+   "sources": [
+    "councils-icons"
+   ],
+   "check": "The first two sentences and the last are common knowledge and are not from a book held here.",
+   "search": [
+    "patriarch metropolitan archbishop difference Orthodox"
+   ],
+   "video": [
+    "Orthodox Church bishops patriarch metropolitan explained"
+   ],
+   "ask": [
+    "What is the difference between a patriarch, a metropolitan, an archbishop and a bishop in the Orthodox Church, and how do the bishops decide things together? Please say what the ancient councils laid down about it."
+   ],
+   "links": [
+    {
+     "label": "The Council of Nicaea, 325 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/3801.htm"
+    }
+   ]
+  },
+  {
+   "id": "spiritual-father",
+   "term": "Spiritual father",
+   "also": [
+    "spiritual mother",
+    "spiritual guide",
+    "starets",
+    "geronda"
+   ],
+   "orthodox": true,
+   "group": "The people of the Church",
+   "text": [
+    "One to whom a Christian opens the heart, and whose counsel is followed: most often one’s own parish priest. St. Paul writes to the Corinthians as such a father: “in Christ Jesus I have begotten you through the gospel”. The monks of the desert told their thoughts to an older monk, and did not trust to themselves. Abba Poemen gives the reason, in the words of another of them."
+   ],
+   "refs": [
+    "1CO 4:15",
+    "SAY 16:138"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "The Paradise of the Fathers",
+    "work": "The Sayings of the Desert Fathers",
+    "place": "16:138",
+    "words": "John Kolob used to say, ‘The Enemy doth not rejoice in anything so much as in those who do not reveal and lay bare their thoughts to their fathers.’",
+    "source": "sayings-desert-fathers",
+    "at": "SAY 16:138",
+    "voice": "Abba Poemen"
+   },
+   "check": "That it is most often one’s parish priest is the Church’s present use and is not from a book held here.",
+   "search": [
+    "spiritual father Orthodox Church meaning"
+   ],
+   "video": [
+    "spiritual father in the Orthodox Church"
+   ],
+   "ask": [
+    "What is a spiritual father in the Orthodox Church, how does a person come to have one, and what are the limits of what he may ask? Please say what the Desert Fathers said about telling one’s thoughts to an elder."
+   ]
+  },
+  {
+   "id": "godparent",
+   "term": "Godparent",
+   "also": [
+    "godparents",
+    "godfather",
+    "godmother",
+    "sponsor"
+   ],
+   "orthodox": true,
+   "group": "The people of the Church",
+   "text": [
+    "One who stands beside a person at baptism, answers for an infant who cannot speak, and then helps to bring up that person in the faith. Hapgood’s Service Book uses the older word, sponsor. It says that the sponsor ought to be a member of the Orthodox Church. Sponsors hold candles at the baptism, to show their faith in the light that it gives."
+   ],
+   "refs": [
+    "MRK 10:14"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "What a godparent does after the baptism is the Church’s present use and is not from a book held here.",
+   "search": [
+    "godparent Orthodox baptism role"
+   ],
+   "video": [
+    "Orthodox baptism godparent explained"
+   ],
+   "ask": [
+    "What does a godparent do in the Orthodox Church, at the baptism and afterwards, and who may be one? Please say how old the custom is, and what the ancient Church said about those who stood for the person to be baptized."
+   ],
+   "links": [
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "ever-virgin",
+   "term": "Ever-Virgin",
+   "also": [
+    "perpetual virginity",
+    "Ever-Virgin Mary"
+   ],
+   "orthodox": true,
+   "group": "The people of the Church",
+   "text": [
+    "A name of the Mother of God: the Church holds that she was a virgin before the birth of Christ and always after it. St. Matthew writes that Joseph “knew her not till she had brought forth her firstborn son”. St. John of Damascus says that the word till does not tell what came afterwards, just as the Lord’s promise to be with us “unto the end of the world” does not mean that he will then leave us."
+   ],
+   "refs": [
+    "MAT 1:25",
+    "MAT 28:20"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John of Damascus",
+    "work": "An Exact Exposition of the Orthodox Faith",
+    "place": "4.14",
+    "words": "And the word “till” signifies the limit of the appointed time but does not exclude the time thereafter.",
+    "source": "damascene-faith",
+    "at": "Orthodox Faith 4.14"
+   },
+   "search": [
+    "Ever-Virgin Mary Orthodox Church why"
+   ],
+   "video": [
+    "Ever-Virgin Mary Orthodox explained"
+   ],
+   "ask": [
+    "Why does the Orthodox Church call the Mother of God ever-virgin, and how does she read the passages about the brethren of the Lord? Please say what the ancient Fathers, such as St. John of Damascus and St. Jerome, said, and say fairly how other Christians read them."
+   ],
+   "links": [
+    {
+     "label": "St. John of Damascus, Exposition of the Orthodox Faith, book 4 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/33044.htm"
+    }
+   ]
+  },
+  {
+   "id": "orthodox",
+   "term": "Orthodox",
+   "also": [
+    "Orthodoxy",
+    "Orthodox Church",
+    "Eastern Orthodox",
+    "Sunday of Orthodoxy"
+   ],
+   "orthodox": true,
+   "group": "The people of the Church",
+   "text": [
+    "A word made from two in Greek, and it means right belief; many add right worship, for the second word can also mean glory. The Church that bears the name holds that she has kept the faith of the Apostles whole. St. John of Damascus writes of orthodox belief as a fruit that Scripture bears in the soul. The first Sunday of Great Lent is called Orthodoxy Sunday, and it keeps the return of the icons."
+   ],
+   "refs": [
+    "PSA 1:3",
+    "JUD 1:3"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John of Damascus",
+    "work": "An Exact Exposition of the Orthodox Faith",
+    "place": "4.17",
+    "words": "so also the soul watered by the divine Scripture is enriched and gives fruit in its season, viz. orthodox belief, and is adorned with evergreen leafage, I mean, actions pleasing to God.",
+    "source": "damascene-faith",
+    "at": "Orthodox Faith 4.17"
+   },
+   "sources": [
+    "hapgood"
+   ],
+   "check": "The meaning of the Greek is common knowledge. Orthodoxy Sunday is from Hapgood’s Service Book.",
+   "search": [
+    "Orthodox meaning of the word Orthodox Church"
+   ],
+   "video": [
+    "what is the Orthodox Church introduction"
+   ],
+   "ask": [
+    "What does the word Orthodox mean, and what does the Orthodox Church believe about herself? Please explain it for someone who is not Orthodox, fairly and without argument, and name the Fathers and councils you rely on."
+   ],
+   "links": [
+    {
+     "label": "St. John of Damascus, Exposition of the Orthodox Faith, book 4 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/33044.htm"
+    },
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "abbot",
+   "term": "Abbot and abbess",
+   "also": [
+    "abbot",
+    "abbess",
+    "hegumen",
+    "igumen"
+   ],
+   "orthodox": true,
+   "group": "The people of the Church",
+   "text": [
+    "The head of a monastery of monks, and the head of a monastery of nuns. Abbot comes from abba, father, and the abbot is to be a father to the rest. St. Athanasius writes that St. Antony “directed them all as a father”, when many had come to live as monks around him. He also tells what their life was like. Many monasteries welcome visitors."
+   ],
+   "refs": [
+    "ANT 15",
+    "ANT 44"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Athanasius",
+    "work": "The Life of St. Antony",
+    "place": "44",
+    "words": "So their cells were in the mountains, like tabernacles, filled with holy bands of men who sang psalms, loved reading, fasted, prayed, rejoiced in the hope of things to come, laboured in alms-giving, and preserved love and harmony one with another.",
+    "source": "athanasius-antony",
+    "at": "ANT 44"
+   },
+   "check": "Where the word abbot comes from is common knowledge. That many monasteries welcome visitors is the Church’s present use and is not from a book held here.",
+   "search": [
+    "Orthodox monastery abbot abbess life"
+   ],
+   "video": [
+    "life in an Orthodox monastery"
+   ],
+   "ask": [
+    "What is life like in an Orthodox monastery, and what do an abbot and an abbess do? Please say what the ancient Fathers, such as St. Athanasius and St. Basil, said about monks living together under a father."
+   ],
+   "links": [
+    {
+     "label": "St. Athanasius, The Life of St. Antony (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/2811.htm"
+    }
+   ]
+  },
+  {
+   "id": "prayer-for-the-departed",
+   "term": "Prayer for the departed",
+   "also": [
+    "Memory eternal",
+    "memorial service",
+    "panikhida",
+    "prayers for the dead",
+    "the departed"
+   ],
+   "orthodox": true,
+   "group": "The life",
+   "text": [
+    "The Church prays by name for those who have died, and above all at the Liturgy. St. Cyril of Jerusalem says that his church prayed there for all who had fallen asleep, and he gives the reason. Orthodox Christians still do so, and at a memorial they sing “Memory eternal”: a prayer that God will remember the one who has died."
+   ],
+   "refs": [
+    "CYR 23:9",
+    "CYR 23:10"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "23:9",
+    "words": "believing that it will be a very great benefit to the souls, for whom the supplication is put up, while that holy and most awful sacrifice is set forth",
+    "source": "cyril-catechetical",
+    "at": "CYR 23:9"
+   },
+   "check": "That “Memory eternal” is sung at a memorial is the Church’s present use, and what it asks is the AI’s explanation; neither is from a book held here.",
+   "search": [
+    "Orthodox prayer for the departed Memory eternal meaning"
+   ],
+   "video": [
+    "Orthodox memorial service Memory eternal"
+   ],
+   "ask": [
+    "Why does the Orthodox Church pray for those who have died, and what do the words Memory eternal mean? Please say what the ancient Fathers, such as St. Cyril of Jerusalem and St. John Chrysostom, said about praying for the departed."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 23 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310123.htm"
+    }
+   ]
+  },
+  {
+   "id": "confession",
+   "term": "Confession",
+   "also": [
+    "confess",
+    "Holy Confession",
+    "penance",
+    "absolution"
+   ],
+   "orthodox": true,
+   "group": "The life",
+   "text": [
+    "Telling one’s sins to God in the presence of a priest, who gives counsel and prays for forgiveness. The Lord said to his disciples, “Whose soever sins ye remit, they are remitted unto them”, and St. James writes, “Confess your faults one to another”. St. Cyril of Jerusalem urges confession on those who are coming to baptism. It is made before an icon of Christ, for it is to him that one speaks."
+   ],
+   "refs": [
+    "JHN 20:22-23",
+    "JAS 5:16",
+    "CYR 2:20"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. Cyril of Jerusalem",
+    "work": "Catechetical Lectures",
+    "place": "2:20",
+    "words": "do ye also heartily make confession unto the Lord, that ye may both receive the forgiveness of your former sins",
+    "source": "cyril-catechetical",
+    "at": "CYR 2:20"
+   },
+   "sources": [
+    "hapgood"
+   ],
+   "check": "St. Cyril does not describe the service, or say how the priest has part in it. That it is made before an icon of Christ is from Hapgood’s Service Book; the rest is the Church’s present use and is not from a book held here.",
+   "search": [
+    "confession in the Orthodox Church how it is done"
+   ],
+   "video": [
+    "Orthodox confession explained"
+   ],
+   "ask": [
+    "What happens at confession in the Orthodox Church, and why is a priest there? Please say what the ancient Fathers, such as St. Cyril of Jerusalem and St. John Chrysostom, said about confessing sins."
+   ],
+   "links": [
+    {
+     "label": "St. Cyril, Catechetical Lecture 2 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/310102.htm"
+    },
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "prostrations",
+   "term": "Prostrations and bows",
+   "also": [
+    "prostration",
+    "metania",
+    "kneeling",
+    "bowing"
+   ],
+   "orthodox": true,
+   "group": "The life",
+   "text": [
+    "Praying with the body as well as the voice. A bow is made from the waist; in a prostration the knees and the forehead touch the ground. “O come, let us worship and bow down”, says the psalm. They are made most in Great Lent. On Sundays and in the fifty days after Pascha the Church stands instead, as the Council of Nicaea laid down. St. John Chrysostom tells how St. James of Jerusalem prayed."
+   ],
+   "refs": [
+    "PSA 95:6",
+    "1KI 8:54"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Homilies on Matthew",
+    "place": "Homily 5",
+    "words": "from his continual praying, and his perpetual intercourse with the ground, his forehead became so callous as to be in no better state than a camel’s knees, simply by reason of his striking it so against the earth.",
+    "source": "chrysostom",
+    "at": "Homily 5"
+   },
+   "sources": [
+    "councils-icons"
+   ],
+   "check": "That they are made most in Great Lent is the Church’s present use and is not from a book held here. The rule of the Council is its Canon 20.",
+   "search": [
+    "prostrations Orthodox prayer meaning"
+   ],
+   "video": [
+    "how to make prostrations Orthodox"
+   ],
+   "ask": [
+    "Why do Orthodox Christians bow and make prostrations when they pray, and when are they not made? Please say what the ancient Fathers and the Council of Nicaea said about kneeling and standing in prayer."
+   ],
+   "links": [
+    {
+     "label": "St. John Chrysostom, Homily 5 on Matthew (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/200105.htm"
+    },
+    {
+     "label": "The Council of Nicaea, 325 (newadvent.org)",
+     "url": "https://www.newadvent.org/fathers/3801.htm"
+    }
+   ]
+  },
+  {
+   "id": "christ-is-risen",
+   "term": "Christ is risen!",
+   "also": [
+    "He is risen indeed",
+    "Indeed he is risen",
+    "Truly he is risen",
+    "Christos anesti",
+    "the Paschal greeting"
+   ],
+   "orthodox": true,
+   "group": "The life",
+   "text": [
+    "The greeting of Pascha. One person says, “Christ is risen!” and the other answers, “He is risen indeed”. Orthodox Christians use it in place of hello from the night of Pascha until the Ascension, and say it in many languages. It is what the disciples said on the first day: “The Lord is risen indeed, and hath appeared to Simon.” Anyone may give the answer.",
+    {
+     "quote": {
+      "who": "Isabel Hapgood",
+      "work": "Service Book of the Holy Orthodox-Catholic Apostolic Church",
+      "place": "",
+      "words": "Christ is risen! And he receiveth the reply: He is risen indeed",
+      "source": "hapgood",
+      "at": "Easter, the salutation"
+     }
+    }
+   ],
+   "refs": [
+    "LUK 24:34"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "How long the greeting is used is the Church’s present use and is not from a book held here.",
+   "search": [
+    "Christ is risen Paschal greeting Orthodox"
+   ],
+   "video": [
+    "Christ is risen Orthodox Pascha many languages"
+   ],
+   "ask": [
+    "What is the Paschal greeting in the Orthodox Church, how is it answered, and for how long is it used? Please say what the ancient Fathers, such as St. John Chrysostom, said at Pascha about the Resurrection."
+   ],
+   "links": [
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "many-years",
+   "term": "Many years",
+   "also": [
+    "God grant you many years",
+    "Mnogaya leta",
+    "Eis polla eti"
+   ],
+   "orthodox": true,
+   "group": "The life",
+   "text": [
+    "A wish that God will give someone a long life. It is sung in church for bishops, and for others on a name day, at a wedding or when there is cause for thanks; people also say it to one another. Hapgood’s Service Book has it sung at the Liturgy for the bishops and for all Orthodox Christians. In the Psalms the king asks life of God and is given “length of days for ever and ever”.",
+    {
+     "quote": {
+      "who": "Isabel Hapgood",
+      "work": "Service Book of the Holy Orthodox-Catholic Apostolic Church",
+      "place": "",
+      "words": "To the Right Reverend Patriarchs, Metropolitans, Archbishops and Bishops, many years!",
+      "source": "hapgood",
+      "at": "The Divine Liturgy, the Great Eulogy"
+     }
+    }
+   ],
+   "refs": [
+    "PSA 21:4"
+   ],
+   "anchored": false,
+   "sources": [
+    "hapgood"
+   ],
+   "check": "When it is sung for others is the Church’s present use and is not from a book held here.",
+   "search": [
+    "Many years Orthodox meaning God grant you many years"
+   ],
+   "video": [
+    "God grant you many years Orthodox hymn"
+   ],
+   "ask": [
+    "What does Many years mean in the Orthodox Church, when is it sung, and where does the custom come from? Please name your sources, and say where the history is not certain."
+   ],
+   "links": [
+    {
+     "label": "Hapgood, Service Book (archive.org)",
+     "url": "https://archive.org/details/cu31924029363128"
+    }
+   ]
+  },
+  {
+   "id": "glory-to-god",
+   "term": "Glory to God for all things",
+   "also": [
+    "Glory be to God for all things",
+    "thanks for all things"
+   ],
+   "orthodox": true,
+   "group": "The life",
+   "text": [
+    "Words of thanks that Orthodox Christians say in trouble as well as in joy. St. Paul writes, “In every thing give thanks”, and Job blessed God when he had lost all that he had. The words are often linked with St. John Chrysostom. In a letter to his friend Olympias he tells her to keep giving thanks to God, whatever storms come."
+   ],
+   "refs": [
+    "1TH 5:18",
+    "JOB 1:21"
+   ],
+   "anchored": true,
+   "anchor": {
+    "who": "St. John Chrysostom",
+    "work": "Letters to Olympias",
+    "place": "letter 1, paragraph 3",
+    "words": "continue to give thanks to God for all things, praising, and invoking Him; beseeching and supplicating; even if countless tumults and troubles come upon thee, even if tempests are stirred up before thy eyes let none of these things disturb thee.",
+    "source": "chrysostom-olympias",
+    "at": "OLY 1:3"
+   },
+   "check": "These are often said to have been his last words. The book that says so is not held here, and the entry does not claim it.",
+   "search": [
+    "Glory to God for all things St John Chrysostom"
+   ],
+   "video": [
+    "Glory to God for all things Orthodox"
+   ],
+   "ask": [
+    "Where do the words Glory to God for all things come from, and why do Orthodox Christians say them in times of suffering? Please say what St. John Chrysostom himself wrote about giving thanks, and which ancient source tells of his last words."
+   ]
   }
  ]
 }
