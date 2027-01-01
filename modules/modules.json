@@ -51,6 +51,16 @@
       "size": 2479735
     },
     {
+      "id": "chrysostom-john",
+      "file": "chrysostom-john.json",
+      "module": "work",
+      "name": "Homilies on John",
+      "by": "St. John Chrysostom",
+      "about": "The eighty-eight homilies of St. John Chrysostom on the Gospel of John, preached at Antioch. He speaks hard words of the Jews, of heretics and of pagans of his day. They are disputes of his time about the truth of Christ, and no licence for contempt of any people.",
+      "version": "2026-12-31.1",
+      "size": 1657482
+    },
+    {
       "id": "cyril-catechetical",
       "file": "cyril-catechetical.json",
       "module": "work",
