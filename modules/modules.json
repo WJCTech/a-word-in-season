@@ -179,6 +179,16 @@
       "about": "The other verses to compare with each verse of the Bible, from The Treasury of Scripture Knowledge, gathered by English Protestant editors in the 1830s. It is a list of places to look, not the Church’s interpretation; the Fathers are the guide to what the places mean.",
       "version": "2026-12-31.1",
       "size": 2037305
+    },
+    {
+      "id": "septuagint-brenton",
+      "file": "septuagint-brenton.json",
+      "module": "books",
+      "name": "The Septuagint",
+      "by": "Translated by Sir Lancelot Brenton",
+      "about": "The Old Testament as the Greek-speaking Church has always read it: the Septuagint, in Sir Lancelot Brenton’s English translation. Read it by itself, or beside the King James. The Psalms are on their own shelf.",
+      "version": "2026-12-31.1",
+      "size": 3172414
     }
   ],
   "kind": "a-word-in-season modules"
