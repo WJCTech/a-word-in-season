@@ -13,7 +13,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Helps for reading The Sayings of the Desert Fathers at four levels. Written by AI, not by the Fathers; where a help rests on their words, or on another book, those words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-31. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
- "version": "2026-12-31.5",
+ "version": "2027-01-02.1",
  "levels": [
   {
    "n": 1,
@@ -125,7 +125,10 @@
     "own": true,
     "voice": "Abba Macarius"
    },
-   "check": "That fasting and the like are taken up with the guidance of one’s priest or spiritual father is the common practice of the Church, and is not from a book quoted here."
+   "note": {
+    "kind": "source",
+    "text": "That fasting and the like are taken up with the guidance of one’s priest or spiritual father is the common practice of the Church, and is not from a book quoted here."
+   }
   },
   {
    "id": "SAY.0.L1.question",
@@ -444,7 +447,6 @@
     "ANT 85"
    ],
    "anchored": false,
-   "check": "That the Abba Anthony of the Sayings is St. Antony of the Life is taken from the likeness of what is told of him in both; no book quoted here says it in so many words.",
    "sources": [
     "athanasius-antony"
    ]
@@ -1146,10 +1148,13 @@
     "SAY 1:59"
    ],
    "anchored": false,
-   "check": "The council is quoted exactly. What was condemned, and how the Church regards his writings on prayer, is not said here; it is a question for a priest.",
    "sources": [
     "councils"
-   ]
+   ],
+   "note": {
+    "kind": "word",
+    "text": "The council is quoted exactly. What was condemned, and how the Church regards his writings on prayer, is not said here; it is a question for a priest."
+   }
   },
   {
    "id": "SAY.15.L2.gathers",
@@ -1388,8 +1393,7 @@
     }
    ],
    "refs": [],
-   "anchored": false,
-   "check": "That monks promise to live unmarried is common knowledge of the monastic life and is not from a book quoted here."
+   "anchored": false
   },
   {
    "id": "SAY.11.L3.elder",
@@ -1864,10 +1868,13 @@
    ],
    "refs": [],
    "anchored": false,
-   "check": "That fasting is taken up with the guidance of one’s priest or spiritual father is the common practice of the Church, and is not from a book quoted here.",
    "terms": [
     "fasting"
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "That fasting is taken up with the guidance of one’s priest or spiritual father is the common practice of the Church, and is not from a book quoted here."
+   }
   },
   {
    "id": "SAY.2.L3.traced",
@@ -2049,10 +2056,13 @@
     "SAY 15:20"
    ],
    "anchored": false,
-   "check": "That a sick person may eat and follow the doctor is the common counsel of the Church, and is not from a book quoted here.",
    "sources": [
     "kjv"
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "That a sick person may eat and follow the doctor is the common counsel of the Church, and is not from a book quoted here."
+   }
   },
   {
    "id": "SAY.2.84.L1.reflection",
@@ -2250,11 +2260,14 @@
    ],
    "refs": [],
    "anchored": false,
-   "check": "That a rule of prayer is taken up with the guidance of one’s priest or spiritual father is the common practice of the Church, and is not from a book quoted here.",
    "terms": [
     "vigil",
     "hours-of-prayer"
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "That a rule of prayer is taken up with the guidance of one’s priest or spiritual father is the common practice of the Church, and is not from a book quoted here."
+   }
   },
   {
    "id": "SAY.3.L3.traced",
@@ -2307,7 +2320,6 @@
     "at": "SAY 3:131",
     "own": true
    },
-   "check": "The saying speaks of a monk’s gloom of thought. A person who is ill or in lasting distress should seek help; the saying is no substitute for it.",
    "ask": [
     "In The Sayings of the Desert Fathers in Budge’s Paradise of the Fathers, volume 2, Book 1, saying 131, Abba Anthony is in deep gloom and an angel shows him a man who works and prays by turns. What did the monks of the desert do when they were weary or low in spirit?"
    ]
@@ -2543,7 +2555,6 @@
     "source": "cassian-monks",
     "at": "Institutes 9.11"
    },
-   "check": "Cassian writes of dejection as monks met it. Nothing here is said of illness; a person in lasting distress should seek help.",
    "sources": [
     "cassian-monks"
    ]
@@ -3381,7 +3392,10 @@
    ],
    "refs": [],
    "anchored": false,
-   "check": "That obedience does not extend to doing evil, and what a spiritual father may ask today, is the common teaching of the Church and is not from a book quoted here."
+   "note": {
+    "kind": "source",
+    "text": "That obedience does not extend to doing evil, and what a spiritual father may ask today, is the common teaching of the Church and is not from a book quoted here."
+   }
   },
   {
    "id": "SAY.7.L3.traced",
@@ -3997,8 +4011,7 @@
     "SAY 8:283",
     "SAY 8:252"
    ],
-   "anchored": false,
-   "check": "What the book tells of Abba Joseph’s hands is told as it tells it, and no further."
+   "anchored": false
   },
   {
    "id": "SAY.8.277.L3.questions",
@@ -4567,7 +4580,10 @@
    ],
    "refs": [],
    "anchored": false,
-   "check": "That the Church’s teachers have not all spoken alike on whether one may ever deceive to save a life is common knowledge and is not from a book quoted here."
+   "note": {
+    "kind": "source",
+    "text": "That the Church’s teachers have not all spoken alike on whether one may ever deceive to save a life is common knowledge and is not from a book quoted here."
+   }
   },
   {
    "id": "SAY.9.L2.gathers",
@@ -4788,7 +4804,10 @@
     "SAY 9:406"
    ],
    "anchored": false,
-   "check": "These are stories of one man’s sin and his shame before a crowd. They are not a counsel to hide harm done to another person."
+   "note": {
+    "kind": "word",
+    "text": "These are stories of one man’s sin and his shame before a crowd. They are not a counsel to hide harm done to another person."
+   }
   },
   {
    "id": "SAY.9.393.L3.questions",
@@ -5475,7 +5494,6 @@
     "SAY 1:21"
    ],
    "anchored": false,
-   "check": "Whether every saying under the name of Moses is of one man, the book does not say. Saying 477 repeats insults about his skin; the help tells them as wrongs and does not quote them.",
    "sources": [
     "palladius"
    ]
@@ -7155,7 +7173,10 @@
    ],
    "refs": [],
    "anchored": false,
-   "check": "Saying 55 is an answer to one brother about a brother’s unkindness. It is not said of violence or of harm to someone who cannot defend himself."
+   "note": {
+    "kind": "word",
+    "text": "Saying 55 is an answer to one brother about a brother’s unkindness. It is not said of violence or of harm to someone who cannot defend himself."
+   }
   },
   {
    "id": "SAY.15.76.L1.reflection",
@@ -7533,8 +7554,7 @@
    "refs": [
     "SAY 16:109"
    ],
-   "anchored": false,
-   "check": "What was seen at his death is told as the book tells it, and no further."
+   "anchored": false
   },
   {
    "id": "SAY.16.101.L3.questions",
@@ -7557,8 +7577,7 @@
     "SAY 11:575",
     "SAY 16:127"
    ],
-   "anchored": false,
-   "check": "Saying 120 speaks of dying in a figure, as saying 127 explains: to bear one’s own sins and to do no harm. It has nothing to do with taking one’s life."
+   "anchored": false
   },
   {
    "id": "SAY.16.126.L1.reflection",
@@ -7919,7 +7938,10 @@
    ],
    "refs": [],
    "anchored": false,
-   "check": "Saying 171 is one story of what one father was told and found. It is not given here as the Church’s teaching on those who die unbaptized. A question about it is for a priest."
+   "note": {
+    "kind": "word",
+    "text": "Saying 171 is one story of what one father was told and found. It is not given here as the Church’s teaching on those who die unbaptized. A question about it is for a priest."
+   }
   },
   {
    "id": "SAY.16.176.L1.reflection",
@@ -8337,7 +8359,10 @@
     "SAY 16:166"
    ],
    "anchored": false,
-   "check": "What Abba Sylvanus saw is told as the book tells it, and is not given as the Church’s teaching on who is saved."
+   "note": {
+    "kind": "word",
+    "text": "What Abba Sylvanus saw is told as the book tells it, and is not given as the Church’s teaching on who is saved."
+   }
   },
   {
    "id": "SAY.17.226.L1.reflection",
@@ -8506,10 +8531,13 @@
     "1PE 4:8"
    ],
    "anchored": false,
-   "check": "To cover a brother’s fault, here, is not to shame him or spread it abroad. It is not said of hiding harm done to another person.",
    "sources": [
     "kjv"
-   ]
+   ],
+   "note": {
+    "kind": "word",
+    "text": "To cover a brother’s fault, here, is not to shame him or spread it abroad. It is not said of hiding harm done to another person."
+   }
   },
   {
    "id": "SAY.17.226.L3.questions",
@@ -8676,7 +8704,10 @@
     "EXO 3:1-6"
    ],
    "anchored": false,
-   "check": "That a father struck his son is told as it happened in the story. The book does not say that he was right to."
+   "note": {
+    "kind": "word",
+    "text": "That a father struck his son is told as it happened in the story. The book does not say that he was right to."
+   }
   },
   {
    "id": "SAY.17.276.L1.reflection",
@@ -8788,7 +8819,10 @@
     "SAY 15:4"
    ],
    "anchored": false,
-   "check": "On saying 297: that marriage is honourable is the teaching of the Church and of Hebrews 13:4. The saying does not raise the question, and the help answers it so that nobody is troubled."
+   "note": {
+    "kind": "source",
+    "text": "On saying 297: that marriage is honourable is the teaching of the Church and of Hebrews 13:4. The saying does not raise the question, and the help answers it so that nobody is troubled."
+   }
   },
   {
    "id": "SAY.17.276.L2.questions",
@@ -9600,8 +9634,7 @@
     }
    ],
    "refs": [],
-   "anchored": false,
-   "check": "That the doubles come from gathering out of more than one book is the likely reason, and is not from a source quoted here."
+   "anchored": false
   },
   {
    "id": "SAY.19.401.L1.reflection",
@@ -10145,7 +10178,10 @@
    ],
    "refs": [],
    "anchored": false,
-   "check": "Fasting and vigil are taken up with the guidance of one’s priest or spiritual father."
+   "note": {
+    "kind": "word",
+    "text": "Fasting and vigil are taken up with the guidance of one’s priest or spiritual father."
+   }
   },
   {
    "id": "SAY.19.503.L1.reflection",
@@ -10315,13 +10351,16 @@
     "MAT 5:39"
    ],
    "anchored": false,
-   "check": "These are stories of evil spirits and of monks. They are not counsel to stay where one is being hurt.",
    "terms": [
     "demons"
    ],
    "sources": [
     "kjv"
-   ]
+   ],
+   "note": {
+    "kind": "word",
+    "text": "These are stories of evil spirits and of monks. They are not counsel to stay where one is being hurt."
+   }
   },
   {
    "id": "SAY.19.503.L3.questions",
@@ -10673,7 +10712,10 @@
     "LUK 1:38"
    ],
    "anchored": false,
-   "check": "That worship is given to God alone, and honour to the Mother of God, is the teaching of the Church and is not from a source quoted here. The last sentence is the AI’s own reflection."
+   "note": {
+    "kind": "source",
+    "text": "That worship is given to God alone, and honour to the Mother of God, is the teaching of the Church and is not from a source quoted here. The last sentence is the AI’s own reflection."
+   }
   },
   {
    "id": "SAY.20.554.L3.questions",
@@ -10696,7 +10738,10 @@
     "SAY 20:568"
    ],
    "anchored": false,
-   "check": "Saying 565 is said to monks, who had left all these things. The Church prays for the sick, and for the needs of the body."
+   "note": {
+    "kind": "word",
+    "text": "Saying 565 is said to monks, who had left all these things. The Church prays for the sick, and for the needs of the body."
+   }
   },
   {
    "id": "SAY.21.L2.gathers",
@@ -10724,10 +10769,13 @@
    ],
    "refs": [],
    "anchored": false,
-   "check": "Prayer of this kind is taken up with the guidance of one’s priest or spiritual father. That is the common practice of the Church, and is not from a book quoted here.",
    "terms": [
     "silent-contemplation"
-   ]
+   ],
+   "note": {
+    "kind": "word",
+    "text": "Prayer of this kind is taken up with the guidance of one’s priest or spiritual father. That is the common practice of the Church, and is not from a book quoted here."
+   }
   },
   {
    "id": "SAY.21.L3.traced",
@@ -11017,10 +11065,13 @@
     "1CO 13:12"
    ],
    "anchored": false,
-   "check": "The help tells what the old man answers. How God may be spoken of and shown is taught by the Church, and a question about it is for a priest.",
    "sources": [
     "kjv"
-   ]
+   ],
+   "note": {
+    "kind": "word",
+    "text": "The help tells what the old man answers. How God may be spoken of and shown is taught by the Church, and a question about it is for a priest."
+   }
   },
   {
    "id": "SAY.21.599.L1.reflection",
@@ -11242,8 +11293,7 @@
     "SAY 22:648",
     "SAY 22:649"
    ],
-   "anchored": false,
-   "check": "The matches were made by reading the two side by side. The wording often differs a little."
+   "anchored": false
   },
   {
    "id": "SAY.22.604.L1.reflection",
@@ -11712,12 +11762,15 @@
    ],
    "refs": [],
    "anchored": false,
-   "check": "Fasting and vigil are taken up with the guidance of one’s priest or spiritual father.",
    "terms": [
     "fasting",
     "hours-of-prayer",
     "thoughts"
-   ]
+   ],
+   "note": {
+    "kind": "word",
+    "text": "Fasting and vigil are taken up with the guidance of one’s priest or spiritual father."
+   }
   },
   {
    "id": "SAY.22.634.L2.questions",
@@ -11937,11 +11990,14 @@
     "SAY 17:257"
    ],
    "anchored": false,
-   "check": "Saying 656 is about one custom of these monks. It is not advice for anyone’s health.",
    "terms": [
     "passions",
     "discernment"
-   ]
+   ],
+   "note": {
+    "kind": "word",
+    "text": "Saying 656 is about one custom of these monks. It is not advice for anyone’s health."
+   }
   },
   {
    "id": "SAY.23.651.L2.questions",
@@ -12080,8 +12136,7 @@
     "SAY 20:572",
     "SAY 20:574"
    ],
-   "anchored": false,
-   "check": "That it comes from another copy of the same talk is the likely reason for the doubling, and is not from a source quoted here."
+   "anchored": false
   },
   {
    "id": "SAY.23.673.L2.questions",

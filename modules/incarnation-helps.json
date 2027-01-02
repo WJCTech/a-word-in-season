@@ -12,7 +12,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Helps for reading On the Incarnation at four levels. The whole work, its seven parts and 57 chapters. Written by AI, not by St. Athanasius; where a help rests on his words, or on another book, those words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
- "version": "2026-12-30.5",
+ "version": "2027-01-02.1",
  "levels": [
   {
    "n": 1,
@@ -779,8 +779,7 @@
    },
    "sources": [
     "against-the-heathen"
-   ],
-   "check": "That the name Macarius means blessed is given from knowledge of Greek, not from a book the project holds."
+   ]
   },
   {
    "id": "INC.1.L2.questions",
@@ -1403,7 +1402,6 @@
     "kjv",
     "robertson"
    ],
-   "check": "That the doubled words follow the Greek of Genesis 2:16-17 is implied here and was not shown from a text the project holds.",
    "terms": [
     "septuagint"
    ]
@@ -1482,7 +1480,6 @@
    "sources": [
     "eusebius"
    ],
-   "check": "That the book quoted is the Shepherd ascribed to Hermas is taken from its title. The place in that book was not looked up.",
    "search": [
     "Shepherd of Hermas first commandment believe that God is one",
     "Shepherd of Hermas read in the early churches"
@@ -2707,8 +2704,7 @@
    "sources": [
     "catena-matthew",
     "robertson"
-   ],
-   "check": "That Origen taught in the school of Alexandria is from Robertson’s account, quoted in the help on the world of the book (Prolegomena II.1)."
+   ]
   },
   {
    "id": "INC.9.L3.questions",
@@ -2993,7 +2989,6 @@
     "GEN 3:8"
    ],
    "anchored": false,
-   "check": "That the Paschal hymn speaks of death trampled down by death is given from general knowledge, not from a text the project holds.",
    "search": [
     "Paschal troparion Christ is risen trampling down death by death"
    ],
@@ -4142,7 +4137,6 @@
     "at": "INC 17:1",
     "own": true
    },
-   "check": "That the hymns of the Nativity speak of him who holds creation and is laid in a manger is given from general knowledge, not from a text the project holds.",
    "terms": [
     "incarnation",
     "nativity"
@@ -5836,7 +5830,6 @@
     "LUK 10:18"
    ],
    "anchored": false,
-   "check": "That “O ye princes” in Psalm 24:7 follows the Greek can be seen in the Brenton Psalter in this app, Psalm 23:7; it was not quoted here.",
    "terms": [
     "septuagint"
    ],
@@ -7258,7 +7251,6 @@
     "at": "INC 34:2",
     "own": true
    },
-   "check": "That Isaiah 53 is read in the services of Holy Friday is from general knowledge, not from a book the project holds.",
    "terms": [
     "cross"
    ]
@@ -7841,7 +7833,6 @@
     "MAT 2:13-15"
    ],
    "anchored": false,
-   "check": "That St. Athanasius was an Egyptian is from Robertson’s account of his life; it is not quoted here.",
    "search": [
     "Desert Fathers of Egypt Nitria and Scetis",
     "flight into Egypt Coptic tradition"
@@ -8352,8 +8343,7 @@
     "source": "athanasius-incarnation",
     "at": "INC 40:2",
     "own": true
-   },
-   "check": "That Old Testament readings are appointed for the feasts is from general knowledge, not from a book the project holds."
+   }
   },
   {
    "id": "INC.40.L1.question",
@@ -8667,7 +8657,6 @@
     "INC 55:3"
    ],
    "anchored": false,
-   "check": "That St. John Chrysostom wrote a generation or two later than this book is from general knowledge, not from a book the project holds.",
    "search": [
     "decline of the pagan oracles Delphi Plutarch",
     "Christianity in Egypt in the fourth century",
@@ -10340,7 +10329,6 @@
     "at": "INC 54:3",
     "own": true
    },
-   "check": "The picture of iron in the fire is an old one among Christian teachers. No source held by the project was found for it, and it is not in this book.",
    "terms": [
     "deification",
     "incarnation"
@@ -10350,7 +10338,11 @@
    ],
    "ask": [
     "Explain in plain words the sentence about being made God in On the Incarnation by St. Athanasius, chapter 54. What does it mean, and what does it not mean?"
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "The picture of iron in the fire is an old one among Christian teachers. No source held by the project was found for it, and it is not in this book."
+   }
   },
   {
    "id": "INC.54.L1.question",

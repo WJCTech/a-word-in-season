@@ -7,7 +7,7 @@
  "checked": "Checked by WJCTech.",
  "about": "A short guide for someone who is not Orthodox, or is only asking: what to expect at a first visit, why there are icons, and how to begin. It explains and does not argue. Written by AI; where a section rests on a Father, his words are shown with it.",
  "source": "Written by AI. The words quoted are from the public-domain translations named with them, and the King James Bible.",
- "version": "2027-01-01.5",
+ "version": "2027-01-02.1",
  "opened": "2027-01-01",
  "works": {
   "apostolic-constitutions": {
@@ -67,7 +67,6 @@
       "ACT 11:26"
      ],
      "anchored": false,
-     "check": "How the Orthodox Church understands herself, and that the Church of Antioch continues, is common knowledge, and not from a book held here. It is given as her own understanding and is not argued.",
      "terms": [
       "church",
       "apostle",
@@ -82,7 +81,11 @@
      ],
      "ask": [
       "What does the Orthodox Church say about her own beginning, and how does she connect herself with the Church of the apostles in the book of Acts? Please explain it plainly for someone who is new to it."
-     ]
+     ],
+     "note": {
+      "kind": "source",
+      "text": "How the Orthodox Church understands herself, and that the Church of Antioch continues, is common knowledge, and not from a book held here. It is given as her own understanding and is not argued."
+     }
     },
     {
      "id": "G.1.catholic",
@@ -105,7 +108,6 @@
       "source": "cyril-catechetical",
       "at": "CYR 18:23"
      },
-     "check": "What is said of the bishops is common knowledge, and not from a book held here.",
      "terms": [
       "catholic",
       "church",
@@ -126,7 +128,11 @@
        "label": "St. Cyril, Catechetical Lecture 18 (newadvent.org)",
        "url": "https://www.newadvent.org/fathers/310118.htm"
       }
-     ]
+     ],
+     "note": {
+      "kind": "source",
+      "text": "What is said of the bishops is common knowledge, and not from a book held here."
+     }
     },
     {
      "id": "G.1.councils",
@@ -154,7 +160,6 @@
      "sources": [
       "councils-icons"
      ],
-     "check": "The number and the years of the councils, and that the first two gave the Creed, is common knowledge, and not from a book held here.",
      "terms": [
       "council",
       "creed",
@@ -191,7 +196,6 @@
      ],
      "refs": [],
      "anchored": false,
-     "check": "The year 1054 and the list of churches is common knowledge, and not from a book held here. Nothing is said of the causes, by design.",
      "terms": [
       "patriarch",
       "creed",
@@ -219,7 +223,6 @@
       "MAT 28:19-20"
      ],
      "anchored": false,
-     "check": "The mission of 1794, the later comings, and what is said of parishes today is common knowledge, and not from a book held here.",
      "terms": [
       "liturgy",
       "bishop",
@@ -285,7 +288,6 @@
      "sources": [
       "hapgood"
      ],
-     "check": "That the Creed is said at every Liturgy and at baptism is what is commonly done now. No book held here says it. The creed St. Cyril handed on was that of Jerusalem, an earlier one, and its wording differs from this.",
      "terms": [
       "creed",
       "council",
@@ -416,7 +418,6 @@
       "source": "cyril-catechetical",
       "at": "CYR 4:17"
      },
-     "check": "What is said of the book of the Gospels and of the Old Testament is common knowledge, and not from a book held here.",
      "terms": [
       "tradition",
       "fathers",
@@ -498,7 +499,6 @@
       "PSA 122:1"
      ],
      "anchored": false,
-     "check": "That anyone may come, and the advice to say that you are new, is what is commonly done now. No book held here says it.",
      "terms": [],
      "search": [
       "visiting an Orthodox church for the first time"
@@ -530,7 +530,6 @@
       "source": "damascene-faith",
       "at": "Orthodox Faith 4.12"
      },
-     "check": "What is seen and heard in church is what is commonly done now. No book held here says it.",
      "terms": [
       "incense",
       "candles",
@@ -571,7 +570,6 @@
      "sources": [
       "councils-icons"
      ],
-     "check": "That there are seats, how long the Liturgy lasts, and what is said of children and of dress is what is commonly done now. No book held here says it. That Sunday is kept so because it is the day of the Resurrection is the common explanation; the canon itself gives no reason.",
      "terms": [
       "prostrations",
       "liturgy",
@@ -628,7 +626,6 @@
      "sources": [
       "hapgood"
      ],
-     "check": "Who receives Communion, and that the blessed bread is offered to visitors in many parishes, is what is commonly done now. No book held here says it. “The more sacred Mysteries” are, in these lectures, chrism and Holy Communion.",
      "terms": [
       "eucharist",
       "chalice",
@@ -654,7 +651,11 @@
        "label": "Hapgood, Service Book (archive.org)",
        "url": "https://archive.org/details/cu31924029363128"
       }
-     ]
+     ],
+     "note": {
+      "kind": "source",
+      "text": "Who receives Communion, and that the blessed bread is offered to visitors in many parishes, is what is commonly done now. No book held here says it. “The more sacred Mysteries” are, in these lectures, chrism and Holy Communion."
+     }
     },
     {
      "id": "G.3.after",
@@ -668,7 +669,6 @@
       "JHN 1:38-39"
      ],
      "anchored": false,
-     "check": "All of this is what is commonly done now. No book held here says it.",
      "terms": [],
      "search": [
       "Orthodox inquirers class"
@@ -718,7 +718,6 @@
      "sources": [
       "councils-icons"
      ],
-     "check": "That most Orthodox homes have icons is what is commonly done now. No book held here says it.",
      "terms": [
       "icon",
       "iconostasis"
@@ -821,7 +820,6 @@
      "sources": [
       "councils-icons"
      ],
-     "check": "The photograph is the AI’s comparison. The year of the Council is common knowledge; it is not given in the passage held here.",
      "terms": [
       "veneration",
       "icon",
@@ -872,7 +870,6 @@
      "sources": [
       "hapgood"
      ],
-     "check": "That the icons keep the witnesses of Hebrews in sight is the AI’s way of putting it, and is not from a book held here.",
      "terms": [
       "iconostasis",
       "prayers-of-the-saints",
@@ -903,7 +900,6 @@
      ],
      "refs": [],
      "anchored": false,
-     "check": "The reason given for the app’s rule is the AI’s wording of it.",
      "terms": [
       "icon"
      ],
@@ -950,7 +946,6 @@
      "sources": [
       "hapgood"
      ],
-     "check": "How Pascha is kept, and what is said of its date, is what is commonly done now. No book held here says it.",
      "terms": [
       "pascha",
       "holy-week",
@@ -990,7 +985,6 @@
      "sources": [
       "hapgood"
      ],
-     "check": "The feasts, and the thirteen days, are from Hapgood’s Service Book. That the hymns speak of a feast as today, and that nearly all keep Pascha together, is common knowledge, and not from a book held here.",
      "terms": [
       "great-feasts",
       "church-calendar",
@@ -1045,7 +1039,6 @@
       "apostolic-constitutions",
       "hapgood"
      ],
-     "check": "The four fasts and the fast days are from Hapgood’s Service Book. What fasting consists of is what is commonly done now. No book held here says it.",
      "terms": [
       "fasting",
       "fast-days",
@@ -1110,7 +1103,6 @@
      "sources": [
       "didache"
      ],
-     "check": "What an Orthodox home has, and how a household prays, is what is commonly done now. No book held here says it.",
      "terms": [
       "lords-prayer",
       "icon",
@@ -1166,7 +1158,6 @@
      "sources": [
       "hapgood"
      ],
-     "check": "That many parishes serve Vespers or a Vigil on Saturday night is what is commonly done now. No book held here says it.",
      "terms": [
       "first-day",
       "liturgy",
@@ -1208,7 +1199,6 @@
       "EPH 4:4-6"
      ],
      "anchored": false,
-     "check": "What the names mean, and that many parishes serve in English, is common knowledge, and not from a book held here.",
      "terms": [
       "liturgy",
       "bishop",
@@ -1240,7 +1230,6 @@
      ],
      "refs": [],
      "anchored": false,
-     "check": "The sites were opened to see that they are there; what each offers was not read through. Two of them, of the Greek Archdiocese and of the Romanian Metropolia, turn AI away, and were opened by a person.",
      "terms": [],
      "search": [
       "Orthodox church near me",
@@ -1345,7 +1334,6 @@
      ],
      "refs": [],
      "anchored": false,
-     "check": "All of this is what is commonly done now. No book held here says it.",
      "terms": [
       "liturgy",
       "vespers"
@@ -1381,7 +1369,6 @@
       "source": "cyril-catechetical",
       "at": "CYR 24:11"
      },
-     "check": "What parishes offer, and how a person is received, is what is commonly done now. No book held here says it.",
      "terms": [
       "catechumen",
       "catechesis",
@@ -1425,7 +1412,6 @@
       "source": "cyril-catechetical",
       "at": "CYR 18:33"
      },
-     "check": "What is said of the module and its helps describes this app on the day it was written.",
      "terms": [
       "catechesis",
       "enlightened",
@@ -1472,7 +1458,6 @@
       "source": "athanasius-incarnation",
       "at": "INC 57"
      },
-     "check": "What is said of the modules and their helps describes this app on the day it was written.",
      "terms": [
       "incarnation",
       "monk",
@@ -1509,7 +1494,6 @@
       "MRK 1:1"
      ],
      "anchored": false,
-     "check": "It describes what this app offers on the day it was written.",
      "terms": [
       "gospel",
       "fathers"
@@ -1533,7 +1517,6 @@
      ],
      "refs": [],
      "anchored": false,
-     "check": "These suggestions are the AI’s own advice.",
      "terms": [],
      "search": [
       "introduction to the Orthodox Church for beginners",

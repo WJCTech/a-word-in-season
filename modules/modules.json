@@ -87,8 +87,8 @@
       "name": "Study helps for the Gospel of Matthew",
       "by": "Written by AI",
       "about": "Helps for reading the Gospel of Matthew at four levels: an introduction and all twenty-eight chapters. Written by AI, not by the Fathers; where a help rests on a Father, his own words are shown with it.",
-      "version": "2026-12-30.10",
-      "size": 520159
+      "version": "2027-01-02.1",
+      "size": 518771
     },
     {
       "id": "mark-helps",
@@ -107,8 +107,8 @@
       "name": "Plain words",
       "by": "Written by AI",
       "about": "Short, plain explanations of words met in the study helps, heard in an Orthodox church, or read in the Bible. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
-      "version": "2027-01-01.11",
-      "size": 279285
+      "version": "2027-01-02.1",
+      "size": 263804
     },
     {
       "id": "acts-helps",
@@ -117,8 +117,8 @@
       "name": "Study helps for the Acts of the Apostles",
       "by": "Written by AI",
       "about": "Helps for reading the Acts of the Apostles at four levels: an introduction and all twenty-eight chapters. Written by AI, not by the Fathers; where a help rests on a Father, his own words are shown with it.",
-      "version": "2026-12-31.4",
-      "size": 499389
+      "version": "2027-01-02.1",
+      "size": 496208
     },
     {
       "id": "incarnation-helps",
@@ -127,8 +127,8 @@
       "name": "Study helps for On the Incarnation",
       "by": "Written by AI",
       "about": "Helps for reading On the Incarnation at four levels. The whole work, its seven parts and 57 chapters. Written by AI, not by St. Athanasius; where a help rests on his words, or on another book, those words are shown with it.",
-      "version": "2026-12-30.5",
-      "size": 397522
+      "version": "2027-01-02.1",
+      "size": 396007
     },
     {
       "id": "antony-helps",
@@ -137,8 +137,8 @@
       "name": "Study helps for The Life of St. Antony",
       "by": "Written by AI",
       "about": "Helps for reading The Life of St. Antony at four levels. Written by AI, not by St. Athanasius; where a help rests on his words, or on another book, those words are shown with it.",
-      "version": "2026-12-31.3",
-      "size": 340304
+      "version": "2027-01-02.1",
+      "size": 338047
     },
     {
       "id": "sayings-helps",
@@ -147,8 +147,8 @@
       "name": "Study helps for The Sayings of the Desert Fathers",
       "by": "Written by AI",
       "about": "Helps for reading The Sayings of the Desert Fathers at four levels. Written by AI, not by the Fathers; where a help rests on their words, or on another book, those words are shown with it.",
-      "version": "2026-12-31.5",
-      "size": 425362
+      "version": "2027-01-02.1",
+      "size": 424661
     },
     {
       "id": "olympias-helps",
@@ -157,8 +157,8 @@
       "name": "Study helps for Letters to Olympias",
       "by": "Written by AI",
       "about": "Helps for reading St. John Chrysostom’s Letters to Olympias at four levels. Written by AI, not by the Fathers; where a help rests on his words, or on another book, those words are shown with it.",
-      "version": "2026-12-31.2",
-      "size": 180562
+      "version": "2027-01-02.1",
+      "size": 179674
     },
     {
       "id": "cyril-helps",
@@ -167,8 +167,8 @@
       "name": "Study helps for the Catechetical Lectures",
       "by": "Written by AI",
       "about": "Helps for reading St. Cyril of Jerusalem’s Catechetical Lectures at four levels. Written by AI, not by the Fathers; where a help rests on his words, or on another book, those words are shown with it.",
-      "version": "2026-12-31.3",
-      "size": 595919
+      "version": "2027-01-02.1",
+      "size": 591160
     },
     {
       "id": "cross-references",
@@ -197,8 +197,8 @@
       "name": "New to the Orthodox Church?",
       "by": "A short guide",
       "about": "A short guide for someone who is not Orthodox, or is only asking: what to expect at a first visit, why there are icons, and how to begin. It explains and does not argue. Written by AI; where a section rests on a Father, his words are shown with it.",
-      "version": "2027-01-01.5",
-      "size": 73174
+      "version": "2027-01-02.1",
+      "size": 69713
     }
   ],
   "kind": "a-word-in-season modules"

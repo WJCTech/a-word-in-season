@@ -8,7 +8,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Helps for reading the Acts of the Apostles at four levels: an introduction and all twenty-eight chapters. Written by AI, not by the Fathers; where a help rests on a Father, his own words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
- "version": "2026-12-31.4",
+ "version": "2027-01-02.1",
  "levels": [
   {
    "n": 1,
@@ -1275,7 +1275,6 @@
    "sources": [
     "cyril"
    ],
-   "check": "That the kontakion of Pentecost speaks of Babel is known from the services and is not in the books this project holds.",
    "terms": [
     "pentecost",
     "tongues"
@@ -1807,7 +1806,6 @@
     "chrysostom-acts",
     "irenaeus"
    ],
-   "check": "That the Greek has one verb in verses 6 and 15 rests on the common Greek text, which this project does not hold; some old copies are shorter at verse 6.",
    "terms": [
     "resurrection",
     "name-of-jesus"
@@ -3390,7 +3388,6 @@
     "kjv",
     "chrysostom-acts"
    ],
-   "check": "That the people assent aloud at an Orthodox ordination is known from the services and is not in the books this project holds.",
    "terms": [
     "laying-on-of-hands",
     "deacon"
@@ -4405,8 +4402,7 @@
    },
    "sources": [
     "cyril"
-   ],
-   "check": "That Candace was a title is commonly known; the project holds only what Eusebius says, that Ethiopia was ruled by a woman."
+   ]
   },
   {
    "id": "ACT.8.L2.questions",
@@ -6462,7 +6458,6 @@
    "sources": [
     "josephus"
    ],
-   "check": "That Antioch has been one of the chief sees of the Church since the early centuries is commonly known and is not in the books this project holds.",
    "terms": [
     "proselyte",
     "gentiles"
@@ -8102,7 +8097,6 @@
     "2CO 11:25"
    ],
    "anchored": false,
-   "check": "Ovid’s tale of Philemon and Baucis (Metamorphoses, book 8) is not among the books this project holds; it is told here from general knowledge.",
    "search": [
     "Ovid Metamorphoses Philemon and Baucis",
     "Zeus and Hermes inscriptions near Lystra"
@@ -8144,7 +8138,6 @@
    "sources": [
     "ramsay"
    ],
-   "check": "The lie of the land beyond Derbe, and the modern name of Iconium, are general knowledge.",
    "search": [
     "Iconium Konya history",
     "Lystra and Derbe site",
@@ -8707,7 +8700,6 @@
     "eusebius",
     "cyril"
    ],
-   "check": "The words about his knees are in the same chapter of Eusebius, from Hegesippus; the feast (23 October) and the Liturgy of St. James are known from common use.",
    "terms": [
     "bishop",
     "brethren",
@@ -9608,7 +9600,6 @@
    "sources": [
     "irenaeus"
    ],
-   "check": "That the line is from the Phaenomena of Aratus is general knowledge; the project does not hold that book.",
    "search": [
     "Aratus Phaenomena opening lines we are his offspring",
     "Epimenides in him we live and move"
@@ -9791,7 +9782,6 @@
     "ACT 17:6-8"
    ],
    "anchored": false,
-   "check": "The inscriptions with the title politarch are described from general knowledge; W. M. Ramsay says the same, but his sentence is damaged in the copy the project holds.",
    "search": [
     "politarch inscription Thessalonica Vardar Gate British Museum",
     "ancient Thessalonica Roman forum"
@@ -9844,7 +9834,6 @@
     "ramsay",
     "eusebius"
    ],
-   "check": "That the books under the name of Dionysius the Areopagite are later is the common judgment of scholars; the project holds no book on it.",
    "terms": [
     "bishop"
    ],
@@ -10358,7 +10347,6 @@
    "sources": [
     "ramsay"
    ],
-   "check": "The Delphi inscription was published in 1905, after Ramsay’s book; it is described here from general knowledge.",
    "terms": [
     "deputy"
    ],
@@ -10976,7 +10964,6 @@
    "sources": [
     "ramsay"
    ],
-   "check": "What remains at Ephesus today, and the Third Council there in 431, are given from general knowledge.",
    "terms": [
     "council"
    ],
@@ -12036,7 +12023,6 @@
    "sources": [
     "josephus"
    ],
-   "check": "The finding of the two warning stones is given from general knowledge.",
    "terms": [
     "temple",
     "gentiles"
@@ -12649,7 +12635,6 @@
    "sources": [
     "edersheim-sketches"
    ],
-   "check": "Edersheim tells the bath story of Gamaliel the teacher of Paul. In the Mishnah (Avodah Zarah 3:4) it is often taken to be of his grandson of the same name.",
    "terms": [
     "pharisees",
     "tradition"
@@ -13128,7 +13113,6 @@
    "sources": [
     "josephus"
    ],
-   "check": "The death of Ananias at the start of the war is in Josephus, The Jewish War 2.17.9, which is not among the sections the project holds.",
    "terms": [
     "sanhedrin"
    ],
@@ -13382,8 +13366,7 @@
    },
    "sources": [
     "chrysostom-acts"
-   ],
-   "check": "Drusilla’s age rests on Josephus, Antiquities 19.9.1, where she is six at her father’s death; the project does not hold that section."
+   ]
   },
   {
    "id": "ACT.24.L2.questions",
@@ -14138,8 +14121,7 @@
     "ACT 25:26",
     "ACT 23:11"
    ],
-   "anchored": false,
-   "check": "The remark on the word lord in verse 26 rests on the Greek text, which the project does not hold."
+   "anchored": false
   },
   {
    "id": "ACT.25.L4.appeal",
@@ -14226,7 +14208,6 @@
    "sources": [
     "josephus"
    ],
-   "check": "Her standing barefoot is in the same section of Josephus, The Jewish War 2.15.1; the family tree is from Josephus and the Gospels together.",
    "search": [
     "Berenice daughter of Herod Agrippa I Titus",
     "Herodian dynasty family tree",
@@ -14777,7 +14758,6 @@
    "sources": [
     "irenaeus"
    ],
-   "check": "The common feast and the icon are known from use and are not in the books the project holds.",
    "terms": [
     "apostle",
     "fathers"
@@ -15738,8 +15718,7 @@
    },
    "sources": [
     "chrysostom-acts"
-   ],
-   "check": "That the last word of the book in Greek means unhindered is general knowledge; the project does not hold the Greek text."
+   ]
   },
   {
    "id": "ACT.28.L3.questions",
@@ -15831,7 +15810,6 @@
    "sources": [
     "ramsay"
    ],
-   "check": "The name of St. Paul’s Bay, and what the people of Malta hold about their beginning, are given from general knowledge.",
    "search": [
     "St. Paul shipwreck Malta where",
     "snakes on Malta St. Paul",
@@ -15951,7 +15929,6 @@
    "sources": [
     "ramsay"
    ],
-   "check": "The account of the road itself, and where Puteoli lies, are general knowledge.",
    "search": [
     "Via Appia Appii Forum Tres Tabernae",
     "Puteoli Pozzuoli Roman harbour"

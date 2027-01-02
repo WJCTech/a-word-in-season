@@ -8,7 +8,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Helps for reading the Gospel of Matthew at four levels: an introduction and all twenty-eight chapters. Written by AI, not by the Fathers; where a help rests on a Father, his own words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
- "version": "2026-12-30.10",
+ "version": "2027-01-02.1",
  "levels": [
   {
    "n": 1,
@@ -9150,7 +9150,6 @@
    "terms": [
     "church"
    ],
-   "check": "The last sentence, on what the Orthodox Church holds about St. Peter, was written from general knowledge and is not taken from a book quoted here. Please read it with care, or have your priest read it.",
    "links": [
     {
      "label": "St. John Chrysostom, Homily 54 on Matthew (newadvent.org)",
@@ -9159,7 +9158,11 @@
    ],
    "ask": [
     "What is the rock in Matthew 16:18? Set out what St. John Chrysostom, St. Augustine and other ancient Fathers say, and how Orthodox and Roman Catholics read it differently."
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "The last sentence, on what the Orthodox Church holds about St. Peter, was written from general knowledge and is not taken from a book quoted here."
+   }
   },
   {
    "id": "MAT.16.L3.keys",
@@ -9675,7 +9678,6 @@
    "terms": [
     "transfiguration"
    ],
-   "check": "The sentence on what the Church sings at the Transfiguration gives the sense of the kontakion of the feast, from general knowledge. Please set it beside your service book.",
    "links": [
     {
      "label": "St. John Chrysostom, Homily 56 on Matthew (newadvent.org)",
@@ -9715,8 +9717,7 @@
    "terms": [
     "fasting",
     "unclean-spirit"
-   ],
-   "check": "That some old copies lack Matthew 17:21 is widely known and is noted in the Revised Version of 1881, but it was not looked up in a book for this help."
+   ]
   },
   {
    "id": "MAT.17.L3.themes",
@@ -9832,7 +9833,6 @@
    "sources": [
     "edersheim-life-and-times"
    ],
-   "check": "The tradition that the mountain was Tabor is well known but was not looked up in a book for this help.",
    "terms": [
     "transfiguration"
    ],
@@ -10679,7 +10679,6 @@
    "terms": [
     "marriage"
    ],
-   "check": "The sentences on the practice of the Orthodox Church about marriage and divorce are from general knowledge and rest on no book quoted here. This is the help in this chapter that most needs a priest’s eye.",
    "links": [
     {
      "label": "St. John Chrysostom, Homily 62 on Matthew (newadvent.org)",
@@ -10688,7 +10687,11 @@
    ],
    "ask": [
     "How do the ancient Fathers of the Church explain Matthew 19:3-9 on marriage, and how does the Orthodox Church understand marriage, divorce and a second marriage today?"
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "The sentences on the practice of the Orthodox Church about marriage and divorce are from general knowledge and rest on no book quoted here."
+   }
   },
   {
    "id": "MAT.19.L3.chastity",
@@ -11220,8 +11223,7 @@
    },
    "terms": [
     "parable"
-   ],
-   "check": "What is said of the Paschal homily is well known and gives its sense, not its words. It was not looked up in a book for this help."
+   ]
   },
   {
    "id": "MAT.20.L3.themes",
@@ -12329,7 +12331,6 @@
    "terms": [
     "bridegroom"
    ],
-   "check": "The hymn meant is the exapostilarion of Bridegroom Matins. Its sense is given from general knowledge, not quoted. Please set it beside your service book.",
    "links": [
     {
      "label": "St. John Chrysostom, Homily 69 on Matthew (newadvent.org)",
@@ -12926,7 +12927,10 @@
    "terms": [
     "pharisees"
    ],
-   "check": "That these words have been misused against the Jewish people is from general knowledge and rests on no book quoted here."
+   "note": {
+    "kind": "source",
+    "text": "That these words have been misused against the Jewish people is from general knowledge and rests on no book quoted here."
+   }
   },
   {
    "id": "MAT.23.L3.themes",
@@ -13093,7 +13097,6 @@
    "sources": [
     "josephus"
    ],
-   "check": "That Chronicles stands last in the Hebrew order of the books is widely known, but was not looked up for this help.",
    "search": [
     "Zechariah son of Jehoiada 2 Chronicles 24",
     "Zechariah son of Berechiah Matthew 23:35"
@@ -14042,8 +14045,7 @@
    "terms": [
     "second-coming",
     "alms"
-   ],
-   "check": "That this Gospel is read on the Sunday of the Last Judgment (Meatfare Sunday) is from general knowledge. Please set it beside your lectionary."
+   ]
   },
   {
    "id": "MAT.25.L3.themes",
@@ -14626,7 +14628,10 @@
    "terms": [
     "gethsemane"
    ],
-   "check": "What is said of the Sixth Ecumenical Council and the two wills is from general knowledge and rests on no book quoted here."
+   "note": {
+    "kind": "source",
+    "text": "What is said of the Sixth Ecumenical Council and the two wills is from general knowledge and rests on no book quoted here."
+   }
   },
   {
    "id": "MAT.26.L3.themes",
@@ -15248,10 +15253,13 @@
    "terms": [
     "cross"
    ],
-   "check": "The sentence on what the services of the Church teach us to answer is from general knowledge. This help touches a painful matter and rests mostly on Scripture. Please read it with care.",
    "ask": [
     "How has Matthew 27:24-25 been misused against the Jewish people, and how do Orthodox and other Christian teachers today say that the passage should be read?"
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "The sentence on what the services of the Church teach us to answer is from general knowledge. The rest of this help rests on Scripture."
+   }
   },
   {
    "id": "MAT.27.L3.potter",
@@ -15430,7 +15438,6 @@
     "josephus",
     "eusebius"
    ],
-   "check": "That others tell the end of Pilate differently is from general knowledge.",
    "terms": [
     "pilate"
    ],
@@ -15843,7 +15850,6 @@
     "resurrection",
     "myrrh-bearers"
    ],
-   "check": "The meaning of the Greek greeting in verse 9 (chairete, rejoice) is from general knowledge.",
    "links": [
     {
      "label": "St. John Chrysostom, Homily 89 on Matthew (newadvent.org)",
@@ -16068,7 +16074,6 @@
    "sources": [
     "josephus"
    ],
-   "check": "That many scholars think Christians added to this passage of Josephus is from general knowledge and rests on no book quoted here.",
    "terms": [
     "pilate"
    ],

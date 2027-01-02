@@ -12,7 +12,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Helps for reading The Life of St. Antony at four levels. Written by AI, not by St. Athanasius; where a help rests on his words, or on another book, those words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-31. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
- "version": "2026-12-31.3",
+ "version": "2027-01-02.1",
  "levels": [
   {
    "n": 1,
@@ -145,7 +145,6 @@
     "ANT 1"
    ],
    "anchored": false,
-   "check": "That the Church calls him Antony the Great is common knowledge and is not from a book quoted here.",
    "terms": [
     "monk",
     "bishop"
@@ -587,7 +586,6 @@
     "SAY 23:663"
    ],
    "anchored": false,
-   "check": "That the Abba Anthony of the Sayings is St. Antony of this Life is taken from the likeness of what is told of him in both; no book quoted here says it in so many words.",
    "sources": [
     "sayings-desert-fathers"
    ]
@@ -878,7 +876,6 @@
     "2KI 3:11"
    ],
    "anchored": false,
-   "check": "Robertson’s introduction says that the manuscripts differ in the sentence about pouring water on his hands. These helps follow the translation as it stands.",
    "sources": [
     "kjv"
    ]
@@ -1643,8 +1640,7 @@
     "ANT 6",
     "1JN 1:5"
    ],
-   "anchored": false,
-   "check": "Written to keep rule 4 of the design (study-levels.md, Helps for a life). His to read with care."
+   "anchored": false
   },
   {
    "id": "ANT.6.L1.reflection",
@@ -1985,7 +1981,6 @@
     "ANT 14"
    ],
    "anchored": false,
-   "check": "That the Paul named by St. John Cassian is Paul of Thebes is common knowledge and not from a book quoted here.",
    "terms": [
     "hermit",
     "monk"
@@ -2131,8 +2126,7 @@
     "ANT 9",
     "ANT 10"
    ],
-   "anchored": false,
-   "check": "That an Egyptian tomb could be a room with a door is drawn from this chapter, where he is shut in and carried out."
+   "anchored": false
   },
   {
    "id": "ANT.8.L3.scripture",
@@ -2279,8 +2273,7 @@
     "at": "ANT 10",
     "own": true,
     "voice": ""
-   },
-   "check": "The words are the Lord’s in the story. The app shows them as given by St. Athanasius."
+   }
   },
   {
    "id": "ANT.10.L1.question",
@@ -2530,7 +2523,6 @@
     "PSA 118:10"
    ],
    "anchored": false,
-   "check": "That Psalm 67 (68) is sung at Pascha is known from the services and is not from a book quoted here.",
    "terms": [
     "septuagint"
    ],
@@ -3266,7 +3258,6 @@
     "source": "athanasius-incarnation",
     "at": "INC 13:7"
    },
-   "check": "A statement of doctrine, joining two passages the book does not join itself. His to read with care.",
    "terms": [
     "image-of-god"
    ],
@@ -3275,7 +3266,11 @@
    ],
    "ask": [
     "In The Life of St. Antony by St. Athanasius, chapter 20, virtue is said to be natural to the soul as God made it. How do Orthodox writers hold this together with the need for the grace of God?"
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "The joining of these two passages is the AI’s own; the book does not join them. It is a statement of doctrine, and no book is quoted for it."
+   }
   },
   {
    "id": "ANT.19.L3.questions",
@@ -3501,7 +3496,6 @@
     "source": "cyril",
     "at": "Catechetical Lecture 13"
    },
-   "check": "The last paragraph states the practice of the Church from common knowledge, not from a book quoted here.",
    "terms": [
     "discernment",
     "sign-of-cross"
@@ -3511,7 +3505,11 @@
    ],
    "ask": [
     "What do the Orthodox Church Fathers mean by discernment, and why do they say that it is learned under a spiritual father? I am reading The Life of St. Antony by St. Athanasius, chapters 22 to 34."
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "The last paragraph states the practice of the Church from common knowledge, not from a book quoted here."
+   }
   },
   {
    "id": "ANT.22.L1.reflection",
@@ -4746,13 +4744,16 @@
     "source": "cassian",
     "at": "Conferences 2.4"
    },
-   "check": "The practice named in the last sentence is stated from common knowledge, not from a book quoted here.",
    "terms": [
     "discernment"
    ],
    "sources": [
     "cassian"
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "The practice named in the last sentence is stated from common knowledge, not from a book quoted here."
+   }
   },
   {
    "id": "ANT.35.L1.reflection",
@@ -5559,7 +5560,6 @@
     "at": "ANT 47",
     "own": true
    },
-   "check": "That martyr means a witness, and that monks have thought of their life in this way, are common knowledge and not from a book quoted here.",
    "terms": [
     "martyr"
    ]
@@ -5609,7 +5609,6 @@
     "ANT 47"
    ],
    "anchored": false,
-   "check": "That Eusebius lived through these years is common knowledge and not from a book quoted here.",
    "terms": [
     "martyr",
     "confessor"
@@ -6413,7 +6412,6 @@
     "ANT 50"
    ],
    "anchored": false,
-   "check": "That the Bucolia lay down the river is the book’s own word; its exact place is not given here.",
    "search": [
     "Mount Colzim St. Anthony monastery map"
    ]
@@ -6855,10 +6853,13 @@
     "ANT 65"
    ],
    "anchored": false,
-   "check": "That Robertson was sharp about some of the stories is from his introduction, where he calls two of them silly. What is said of the Church is common knowledge and not from a book quoted here.",
    "sources": [
     "robertson-antony"
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "That Robertson was sharp about some of the stories is from his introduction, where he calls two of them silly. What is said of the Church is common knowledge and not from a book quoted here."
+   }
   },
   {
    "id": "ANT.54.L1.reflection",
@@ -8197,8 +8198,7 @@
    "refs": [
     "ANT 65"
    ],
-   "anchored": false,
-   "check": "Touches the state of the soul after death. The help adds nothing to the book’s words and gives no doctrine; his to read with care."
+   "anchored": false
   },
   {
    "id": "ANT.66.L1.reflection",
@@ -8350,8 +8350,7 @@
     "ANT 66",
     "ANT 65"
    ],
-   "anchored": false,
-   "check": "Touches doctrine about the departed. It states none, and sends the reader to a priest; his to read with care."
+   "anchored": false
   },
   {
    "id": "ANT.67.L2.part",
@@ -8478,7 +8477,6 @@
     "ANT 69"
    ],
    "anchored": false,
-   "check": "That Arius taught this, that the council met in answer to him, and that St. Athanasius was exiled more than once are common knowledge; the words of the Creed and of St. Jerome are quoted.",
    "terms": [
     "arians",
     "creed"
@@ -8830,7 +8828,6 @@
     "ANT 22"
    ],
    "anchored": false,
-   "check": "What the Meletians, Mani and Arius held is stated from common knowledge, not from a book quoted here.",
    "terms": [
     "schism",
     "heresy",
@@ -9538,7 +9535,6 @@
     "ANT 79"
    ],
    "anchored": false,
-   "check": "That Osiris and Isis belong to the Egyptian stories and Cronos to the Greek is common knowledge; the rest is in the chapters.",
    "terms": [
     "greeks"
    ]
@@ -10178,7 +10174,6 @@
     "ANT 86"
    ],
    "anchored": false,
-   "check": "That these were the first Christian emperors, and that Constantius favoured the Arians, are common knowledge and not from a book quoted here.",
    "terms": [
     "arians"
    ],
@@ -10935,7 +10930,6 @@
     "ANT 86"
    ],
    "anchored": false,
-   "check": "That Gregory was the bishop set up by the Arians is known from the chapters round History of the Arians 14, which are not among the project’s sources.",
    "terms": [
     "arians"
    ],
@@ -11441,14 +11435,17 @@
     "ANT 90"
    ],
    "anchored": false,
-   "check": "That the Egyptians had long preserved their dead is common knowledge; the rest is from chapter 90. The last two sentences are a reading of the chapter: the Church does honour the relics of the saints, and he should see that nothing here speaks against it.",
    "terms": [
     "burial",
     "martyr"
    ],
    "video": [
     "Christian burial in ancient Egypt"
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "That the Egyptians had long preserved their dead is common knowledge; the rest is from chapter 90. The last two sentences are the AI’s reading of the chapter. The Church honours the relics of the saints, and nothing here is meant against that."
+   }
   },
   {
    "id": "ANT.90.L1.reflection",

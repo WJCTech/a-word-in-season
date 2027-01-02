@@ -7,7 +7,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Short, plain explanations of words met in the study helps, heard in an Orthodox church, or read in the Bible. Each explains and does not argue. Written by AI; where an entry rests on a Father, his words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-30. Every quoted passage is copied from a public-domain book named beside it and was checked against that book.",
- "version": "2027-01-01.11",
+ "version": "2027-01-02.1",
  "works": {
   "chrysostom": {
    "cite": "St. John Chrysostom, Homilies on the Gospel of Saint Matthew (Nicene and Post-Nicene Fathers, first series, vol. 10, 1888)",
@@ -1341,8 +1341,7 @@
     "source": "catena-matthew",
     "at": "MAT 2:1-2",
     "words": "Some say they were Chaldaeans, who are known to have worshipped a star as God; thus their fictitious Deity shewed them the way to the true God."
-   },
-   "check": "The line about the troparion of the Nativity gives its sense from memory. Please compare it with your service book."
+   }
   },
   {
    "id": "emmanuel",
@@ -1386,8 +1385,7 @@
     "MAT 1:18",
     "LUK 2:1-20"
    ],
-   "anchored": false,
-   "check": "The fast of forty days is stated from common knowledge of the Orthodox calendar; no book is quoted for it."
+   "anchored": false
   },
   {
    "id": "holy-innocents",
@@ -1412,8 +1410,7 @@
     "source": "catena-matthew",
     "at": "MAT 2:16",
     "words": "Behold how this unrighteous enemy never could have so much profited these infants by his love, as he did by his hate; for as much as iniquity abounded against them, so much did the grace of blessing abound on them."
-   },
-   "check": "That the Church keeps their memory a few days after the Nativity is from common knowledge of the Orthodox calendar; no book is quoted for it."
+   }
   },
   {
    "id": "nazarene",
@@ -1511,8 +1508,7 @@
     "source": "catena-matthew",
     "at": "MAT 5:9",
     "words": "For God is our common parent, and no other way can we pass into His family than by living in brotherly love together."
-   },
-   "check": "That the Beatitudes are sung at the third antiphon is stated from common knowledge of the Liturgy; no book is quoted for it."
+   }
   },
   {
    "id": "law-prophets",
@@ -1562,8 +1558,7 @@
     "source": "catena-matthew",
     "at": "MAT 6:17-18",
     "words": "For God approves that fasting, which before His eyes opens the hands of alms."
-   },
-   "check": "That the Church keeps prayer, fasting and almsgiving together in Great Lent is from common knowledge; no book is quoted for it."
+   }
   },
   {
    "id": "lords-prayer",
@@ -1587,8 +1582,7 @@
     "source": "chrysostom",
     "at": "Homily 19",
     "words": "For He saith not, “my Father, which art in Heaven,” but, “our Father,” offering up his supplications for the body in common, and nowhere looking to his own, but everywhere to his neighbor’s good."
-   },
-   "check": "That the prayer is said at the Divine Liturgy and in daily prayers is from common knowledge; no book is quoted for it."
+   }
   },
   {
    "id": "mammon",
@@ -1648,8 +1642,7 @@
     "source": "catena-matthew",
     "at": "MAT 9:14-17",
     "words": "Then we must mourn because the Bridegroom is taken away from us."
-   },
-   "check": "The Bridegroom services of Holy Week are stated from common knowledge; no book is quoted for them."
+   }
   },
   {
    "id": "tares",
@@ -1755,7 +1748,10 @@
     "at": "MAT 16:13-19",
     "words": "is indeed given also to the other Apostles"
    },
-   "check": "That the power of the keys is seen above all in confession is said from general knowledge of Orthodox practice."
+   "note": {
+    "kind": "source",
+    "text": "That the power of the keys is seen above all in confession is said from general knowledge of Orthodox practice."
+   }
   },
   {
    "id": "guardian-angel",
@@ -1780,8 +1776,7 @@
     "source": "catena-matthew",
     "at": "MAT 18:10-14",
     "words": "High dignity of souls, that each from its birth has an Angel set in charge over it!"
-   },
-   "check": "What is said of the litanies gives the sense of a petition in the service books, from general knowledge."
+   }
   },
   {
    "id": "talent",
@@ -1796,8 +1791,7 @@
     "MAT 18:24",
     "MAT 25:14-30"
    ],
-   "anchored": false,
-   "check": "That the English word talent, for an ability, comes from the parable is said from general knowledge."
+   "anchored": false
   },
   {
    "id": "phylacteries",
@@ -1903,8 +1897,7 @@
     "source": "catena-matthew",
     "at": "MAT 26:39-44",
     "words": "teaching us that we should pray, not that our own will, but that God’s will, should be done."
-   },
-   "check": "That the tomb of the Mother of God is kept at Gethsemane is a well-known tradition, and was not looked up in a book for this entry."
+   }
   },
   {
    "id": "incarnation",
@@ -2194,7 +2187,10 @@
     "source": "cyril",
     "at": "Catechetical Lecture 16"
    },
-   "check": "That chrismation answers to the laying on of hands in Acts 8 is the common Orthodox teaching; the anchor carries only the first half of it."
+   "note": {
+    "kind": "source",
+    "text": "That chrismation answers to the laying on of hands in Acts 8 is the common Orthodox teaching; the anchor carries only the first half of it."
+   }
   },
   {
    "id": "martyr",
@@ -2438,8 +2434,7 @@
     "ACT 3:1",
     "ACT 10:9"
    ],
-   "anchored": false,
-   "check": "The services of the Hours are known from common use and are not in the books this project holds."
+   "anchored": false
   },
   {
    "id": "name-of-jesus",
@@ -2568,8 +2563,7 @@
     "words": "the Stoics held it to be body and fire",
     "source": "chrysostom-acts",
     "at": "Homily 38"
-   },
-   "check": "What the Stoics and the Epicureans taught is given shortly from common knowledge; the anchors carry one point of each."
+   }
   },
   {
    "id": "nazarite",
@@ -2652,8 +2646,7 @@
     "words": "It was also, it says, the Lord’s day.",
     "source": "chrysostom-acts",
     "at": "Homily 43"
-   },
-   "check": "That every Sunday is kept as a small Pascha is known from the services and is not in the books this project holds."
+   }
   },
   {
    "id": "monk",
@@ -2681,8 +2674,7 @@
     "words": "cells arose even in the mountains, and the desert was colonised by monks, who came forth from their own people, and enrolled themselves for the citizenship in the heavens.",
     "source": "athanasius-antony",
     "at": "ANT 14"
-   },
-   "check": "That the word monk means one who lives alone, and that St. Antony is called the father of monks, are common knowledge and not from a book quoted here."
+   }
   },
   {
    "id": "discipline",
@@ -2709,8 +2701,7 @@
     "words": "he henceforth devoted himself outside his house to discipline, taking heed to himself and training himself with patience.",
     "source": "athanasius-antony",
     "at": "ANT 3"
-   },
-   "check": "That ascetic comes from the Greek word for training is common knowledge and not from a book quoted here."
+   }
   },
   {
    "id": "hermit",
@@ -2786,8 +2777,7 @@
     "words": "He kept vigil to such an extent that he often continued the whole night without sleep",
     "source": "athanasius-antony",
     "at": "ANT 7"
-   },
-   "check": "That the Church keeps vigil before great feasts is known from the services and is not in the books this project holds."
+   }
   },
   {
    "id": "demons",
@@ -2898,8 +2888,7 @@
     "words": "he taught the people that the Son of God was not a created being, neither had He come into being from non-existence, but that He was the Eternal Word and Wisdom of the Essence of the Father.",
     "source": "athanasius-antony",
     "at": "ANT 69"
-   },
-   "check": "That Arius was a presbyter of Alexandria, and what was done at Nicaea, are common knowledge and not from a book quoted here."
+   }
   },
   {
    "id": "cell",
@@ -2969,8 +2958,7 @@
     "words": "nor had he friendly dealings with the Manichæans or any other heretics; or, if he had, only as far as advice that they should change to piety.",
     "source": "athanasius-antony",
     "at": "ANT 68"
-   },
-   "check": "That the Church prays for the return of those in heresy is known from the services and is not in the books this project holds."
+   }
   },
   {
    "id": "schism",
@@ -2996,7 +2984,10 @@
     "source": "athanasius-antony",
     "at": "ANT 68"
    },
-   "check": "The difference between schism and heresy is stated from common knowledge and not from a book quoted here."
+   "note": {
+    "kind": "source",
+    "text": "The difference between schism and heresy is stated from common knowledge and not from a book quoted here."
+   }
   },
   {
    "id": "greeks",
@@ -3099,8 +3090,7 @@
     "source": "athanasius-antony",
     "at": "ANT 91",
     "voice": "St. Antony"
-   },
-   "check": "How the Orthodox Church buries the dead is known from the services and is not in the books this project holds."
+   }
   },
   {
    "id": "abba",
@@ -3116,8 +3106,7 @@
     "SAY 1:1",
     "SAY 8:268"
    ],
-   "anchored": false,
-   "check": "That abba means father is common knowledge and is not from a book quoted here."
+   "anchored": false
   },
   {
    "id": "a-word",
@@ -3142,8 +3131,7 @@
     "source": "sayings-desert-fathers",
     "at": "SAY 11:560",
     "voice": ""
-   },
-   "check": "The words shown are a brother’s, asking an old man."
+   }
   },
   {
    "id": "old-man",
@@ -3193,8 +3181,7 @@
     "source": "sayings-desert-fathers",
     "at": "SAY 1:11",
     "voice": "Abba Sisoes"
-   },
-   "check": "Where Scete lay, and what is there now, is not told in the books quoted here."
+   }
   },
   {
    "id": "thoughts",
@@ -3245,8 +3232,7 @@
     "source": "sayings-desert-fathers",
     "at": "SAY 15:6",
     "voice": "An old man"
-   },
-   "check": "The list of passions given is the common one and is not from a book quoted here."
+   }
   },
   {
    "id": "silent-contemplation",
@@ -3295,8 +3281,7 @@
     "words": "The most reverend and divinely favored deaconess Olympias, I John, Bishop, send greeting in the Lord.",
     "source": "chrysostom-olympias",
     "at": "OLY 1:1"
-   },
-   "check": "That deaconesses belonged to the early centuries of the Church is common knowledge and is not from a book quoted here."
+   }
   },
   {
    "id": "despondency",
@@ -3321,8 +3306,7 @@
     "words": "Come now let me relieve the wound of thy despondency",
     "source": "chrysostom-olympias",
     "at": "OLY 1:1"
-   },
-   "check": "This is how the word is used in these letters. It is not a medical word, and the entry does not say what illness Olympias had."
+   }
   },
   {
    "id": "philosophy",
@@ -3343,8 +3327,7 @@
     "words": "the law was not given, the prophets had not appeared, grace had not been shed forth as it was afterwards, nor had he the advantage of any other kind of philosophy.",
     "source": "chrysostom-olympias",
     "at": "OLY 2:3"
-   },
-   "check": "That the Fathers used the word of the Christian life is the translator’s explanation, in his note on letter 3."
+   }
   },
   {
    "id": "offended",
@@ -3370,8 +3353,7 @@
     "words": "they who once stumbled were afterwards set upright",
     "source": "chrysostom-olympias",
     "at": "OLY 1:5"
-   },
-   "check": "That the word had this meaning in older English is common knowledge and is not from a book quoted here."
+   }
   },
   {
    "id": "three-children",
@@ -3421,8 +3403,7 @@
     "words": "who declare that they were in communion with me and had no communication or intercourse or partnership with my adversaries.",
     "source": "chrysostom-olympias",
     "at": "OLY 4:1"
-   },
-   "check": "The first two sentences are common knowledge and are not from a book quoted here. The last rests on letter 4, paragraph 1."
+   }
   },
   {
    "id": "catechumen",
@@ -3445,8 +3426,7 @@
     "words": "Thou wert called a Catechumen, while the word echoed round thee from without",
     "source": "cyril-catechetical",
     "at": "CYR 24:6"
-   },
-   "check": "That the word belongs to the early Church is common knowledge and is not from a book quoted here."
+   }
   },
   {
    "id": "catechesis",
@@ -3549,8 +3529,7 @@
     "words": "and these exorcisms are divine, having been collected out of the divine Scriptures",
     "source": "cyril-catechetical",
     "at": "CYR 24:9"
-   },
-   "check": "The first sentence is the AI’s summary of how the word is used in the prologue; it is not a definition from a book quoted here."
+   }
   },
   {
    "id": "manichees",
@@ -3578,8 +3557,7 @@
     "words": "Heretics have dared to say that there are two Gods, and of good and evil two sources, and these unbegotten",
     "source": "cyril-catechetical",
     "at": "CYR 6:13"
-   },
-   "check": "That his account comes from their opponents rests on Gifford’s note on lecture 6, section 22, which names the book he drew on."
+   }
   },
   {
    "id": "laver",
@@ -3678,8 +3656,7 @@
     "words": "It is called Catholic then because it extends over all the world",
     "source": "cyril-catechetical",
     "at": "CYR 18:23"
-   },
-   "check": "The date is Gifford’s reckoning."
+   }
   },
   {
    "id": "invocation",
@@ -3730,8 +3707,7 @@
     "words": "But beware of supposing this to be plain ointment.",
     "source": "cyril-catechetical",
     "at": "CYR 21:3"
-   },
-   "check": "That Christ means the Anointed is said by St. Cyril in 21:1 and 21:6."
+   }
   },
   {
    "id": "liturgy",
@@ -3756,8 +3732,7 @@
     "words": "the spiritual sacrifice, the bloodless service",
     "source": "cyril-catechetical",
     "at": "CYR 23:8"
-   },
-   "check": "The word stands in the editor’s title of lecture 23, and not in the lecture itself."
+   }
   },
   {
    "id": "pascha",
@@ -3787,7 +3762,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 18:32"
    },
-   "check": "That Pascha is the Greek form of the Hebrew word, and the chief feast of the year, is common knowledge and is not from a book held here. In 18:33 the same translator writes “Easter”.",
    "search": [
     "Pascha Orthodox feast of the Resurrection meaning"
    ],
@@ -3830,7 +3804,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 18:33"
    },
-   "check": "The name Bright Week is the Church’s present use and is not in the books held here. That lectures 19 to 23 are the ones promised in 18:33 is how the book itself presents them.",
    "search": [
     "Bright Week Orthodox Church"
    ],
@@ -3879,7 +3852,6 @@
     "MAT 26:1-2"
    ],
    "anchored": false,
-   "check": "That it is the most solemn week, with services every day, is the Church’s present use and is not from a book held here.",
    "search": [
     "Orthodox Holy Week services meaning of each day"
    ],
@@ -3919,7 +3891,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "Hapgood calls Theophany the Manifestation of God, the Entry the Presentation in the Temple, and the Dormition the Falling-asleep. Some count the Meeting in the Temple among the feasts of the Mother of God; that is common knowledge and is not from a book held here.",
    "search": [
     "Twelve Great Feasts of the Orthodox Church list"
    ],
@@ -3965,7 +3936,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "The dates, the fast, and the Western name are from Hapgood’s Service Book.",
    "search": [
     "Dormition of the Theotokos Orthodox feast meaning"
    ],
@@ -4007,7 +3977,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "That it is forty days is counted from the two dates. The last sentence is the Church’s present use and is not from a book held here.",
    "search": [
     "Nativity fast Orthodox Church forty days"
    ],
@@ -4058,7 +4027,6 @@
     "apostolic-constitutions",
     "hapgood"
    ],
-   "check": "“The fourth day” is Wednesday, and “the day of the Preparation” is Friday. Neither book was written by the Apostles themselves. The weeks without a fast are from Hapgood’s Service Book.",
    "search": [
     "why Orthodox Christians fast on Wednesday and Friday"
    ],
@@ -4101,7 +4069,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "The thirteen days are from Hapgood’s Service Book, which speaks of the years after 1901. That some churches now keep the new calendar, and that nearly all keep Pascha together, is the Church’s present use and is not from a book held here.",
    "search": [
     "Orthodox old calendar new calendar thirteen days"
    ],
@@ -4143,7 +4110,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 23:18"
    },
-   "check": "That the word is Hebrew is common knowledge and is not from a book held here.",
    "search": [
     "Amen meaning Hebrew word in Christian prayer"
    ],
@@ -4186,7 +4152,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 23:19"
    },
-   "check": "These are the words as St. Cyril’s English translator gives them. How they run in the service books used now is not in the books held here.",
    "search": [
     "Holy things for the holy Orthodox Liturgy meaning"
    ],
@@ -4230,7 +4195,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 23:6"
    },
-   "check": "That “Sabaoth” means hosts is common knowledge and is not from a book held here. This is not the hymn “Holy God, Holy Mighty, Holy Immortal”, which has an entry of its own to come.",
    "search": [
     "Holy Holy Holy Lord of Sabaoth hymn of the Seraphim Liturgy"
    ],
@@ -4274,7 +4238,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 23:3"
    },
-   "check": "That the custom differs from parish to parish is the Church’s present use and is not from a book held here.",
    "search": [
     "kiss of peace Orthodox Liturgy meaning"
    ],
@@ -4317,7 +4280,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 23:4"
    },
-   "check": "These are the words as St. Cyril’s English translator gives them. How they run in the service books used now differs a little.",
    "search": [
     "Lift up your hearts Orthodox Liturgy meaning"
    ],
@@ -4366,7 +4328,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "That the Church counts her day from sunset is from Hapgood’s Service Book. That many parishes serve Vespers on Saturday evening is the Church’s present use and is not from a book held here.",
    "search": [
     "Vespers Orthodox Church evening service meaning"
    ],
@@ -4418,7 +4379,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "The first three sentences are the Church’s present use, and that the Anastasis stood over the Lord’s tomb is common knowledge; neither is from a book held here.",
    "search": [
     "Orthros Matins Orthodox Church meaning"
    ],
@@ -4468,7 +4428,6 @@
     "PSA 51:1"
    ],
    "anchored": false,
-   "check": "That it is the prayer said most often, and how it is said now, is the Church’s present use and is not from a book held here.",
    "search": [
     "Kyrie eleison Lord have mercy Orthodox meaning"
    ],
@@ -4512,7 +4471,6 @@
     "source": "damascene-faith",
     "at": "Orthodox Faith 3.10"
    },
-   "check": "“Holy God, Holy Mighty, Holy Immortal, have mercy on us” is the hymn as it is sung in English now; the translator of St. John of Damascus words it a little differently. Where it is sung is the Church’s present use and is not from a book held here.",
    "search": [
     "Trisagion Holy God Holy Mighty Holy Immortal meaning"
    ],
@@ -4549,7 +4507,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "The meaning of the Hebrew word is common knowledge. Where it is sung at the Liturgy is the Church’s present use and is not from a book held here.",
    "search": [
     "Alleluia meaning Hebrew Orthodox Liturgy"
    ],
@@ -4589,7 +4546,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "The eight tones and their order are from Hapgood’s Service Book, where the two hymns are called Tropar and Kondak. What each hymn is for is common knowledge and is not from a book held here.",
    "search": [
     "troparion kontakion meaning Orthodox hymns eight tones"
    ],
@@ -4626,7 +4582,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "The meaning of the name, and that others were written later, are common knowledge and are not from a book held here.",
    "search": [
     "Akathist hymn to the Theotokos Orthodox meaning"
    ],
@@ -4665,7 +4620,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "That the whole Psalter is read through in the services is common knowledge and is not from a book held here. The twenty parts are those of Brenton’s Psalter as this app has it.",
    "search": [
     "kathisma Psalter Orthodox Church twenty kathismata"
    ],
@@ -4711,7 +4665,6 @@
     "source": "chrysostom",
     "at": "Homily 73"
    },
-   "check": "That Orthodox churches burn incense, and what a censer is, is the Church’s present use and is not from a book held here.",
    "search": [
     "why incense is used in Orthodox worship"
    ],
@@ -4759,7 +4712,6 @@
    "sources": [
     "councils-icons"
    ],
-   "check": "That rulers were then destroying icons is the occasion of the book itself. The Council’s decree is held here and is quoted in the entry Veneration.",
    "search": [
     "why Orthodox churches have icons"
    ],
@@ -4819,7 +4771,6 @@
    "sources": [
     "councils-icons"
    ],
-   "check": "How the honour is shown, by a bow, a kiss or a light, is the Church’s present use; the Council speaks of “incense and lights”. The translator of St. John of Damascus uses the one word worship for both kinds of honour, as older English did.",
    "search": [
     "veneration and worship difference Orthodox icons"
    ],
@@ -4871,7 +4822,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "The likeness to the veil of the tabernacle is the AI’s note and is not from a book held here.",
    "search": [
     "iconostasis Orthodox church meaning royal doors"
    ],
@@ -4917,7 +4867,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "How the word altar is used is the Church’s present use and is not from a book held here.",
    "search": [
     "altar Holy Table Orthodox church meaning"
    ],
@@ -4968,7 +4917,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "Hapgood calls the two parts the Body of the church and the Porch, or Vestibule.",
    "search": [
     "parts of an Orthodox church nave narthex altar"
    ],
@@ -5022,7 +4970,6 @@
     "councils-icons",
     "hapgood"
    ],
-   "check": "That people light a candle when they come in is the Church’s present use and is not from a book held here.",
    "search": [
     "why Orthodox Christians light candles in church"
    ],
@@ -5066,7 +5013,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "That the colours change is the Church’s present use and is not from a book held here.",
    "search": [
     "Orthodox priest vestments meaning"
    ],
@@ -5112,7 +5058,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "The present manner is from Hapgood’s Service Book. That the older manner is still kept at some Liturgies is common knowledge and is not from a book held here.",
    "search": [
     "chalice and spoon Orthodox Communion history"
    ],
@@ -5154,7 +5099,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "That the bread is made with yeast and stamped is the Church’s present use and is not from a book held here. That a loaf may be given with names is from Hapgood’s Service Book.",
    "search": [
     "prosphora bread Orthodox Liturgy meaning"
    ],
@@ -5201,7 +5145,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "That visitors are offered it in many parishes is the Church’s present use and is not from a book held here.",
    "search": [
     "antidoron blessed bread Orthodox Church"
    ],
@@ -5250,7 +5193,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "That people take it home, and that houses are blessed with it, is the Church’s present use and is not from a book held here.",
    "search": [
     "holy water Theophany Orthodox blessing of waters"
    ],
@@ -5297,7 +5239,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 23:9"
    },
-   "check": "The first two sentences and the last are the AI’s summary of what the Church does now; they are not from a book held here.",
    "search": [
     "why Orthodox Christians ask the saints to pray"
    ],
@@ -5312,7 +5253,11 @@
      "label": "St. Cyril, Catechetical Lecture 23 (newadvent.org)",
      "url": "https://www.newadvent.org/fathers/310123.htm"
     }
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "The first two sentences and the last are the AI’s summary of what the Church does now; they are not from a book held here."
+   }
   },
   {
    "id": "relics",
@@ -5341,7 +5286,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 18:16"
    },
-   "check": "That the Church keeps relics with honour is her present use and is not from a book held here.",
    "search": [
     "Orthodox Church relics of the saints why"
    ],
@@ -5389,7 +5333,6 @@
    "sources": [
     "councils-icons"
    ],
-   "check": "The first two sentences and the last are common knowledge and are not from a book held here.",
    "search": [
     "patriarch metropolitan archbishop difference Orthodox"
    ],
@@ -5434,7 +5377,6 @@
     "at": "SAY 16:138",
     "voice": "Abba Poemen"
    },
-   "check": "That it is most often one’s parish priest is the Church’s present use and is not from a book held here.",
    "search": [
     "spiritual father Orthodox Church meaning"
    ],
@@ -5466,7 +5408,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "What a godparent does after the baptism is the Church’s present use and is not from a book held here.",
    "search": [
     "godparent Orthodox baptism role"
    ],
@@ -5554,7 +5495,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "The meaning of the Greek is common knowledge. Orthodoxy Sunday is from Hapgood’s Service Book.",
    "search": [
     "Orthodox meaning of the word Orthodox Church"
    ],
@@ -5602,7 +5542,6 @@
     "source": "athanasius-antony",
     "at": "ANT 44"
    },
-   "check": "Where the word abbot comes from is common knowledge. That many monasteries welcome visitors is the Church’s present use and is not from a book held here.",
    "search": [
     "Orthodox monastery abbot abbess life"
    ],
@@ -5647,7 +5586,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 23:9"
    },
-   "check": "That “Memory eternal” is sung at a memorial is the Church’s present use, and what it asks is the AI’s explanation; neither is from a book held here.",
    "search": [
     "Orthodox prayer for the departed Memory eternal meaning"
    ],
@@ -5662,7 +5600,11 @@
      "label": "St. Cyril, Catechetical Lecture 23 (newadvent.org)",
      "url": "https://www.newadvent.org/fathers/310123.htm"
     }
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "That “Memory eternal” is sung at a memorial is the Church’s present use, and what it asks is the AI’s explanation; neither is from a book held here."
+   }
   },
   {
    "id": "confession",
@@ -5695,7 +5637,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "St. Cyril does not describe the service, or say how the priest has part in it. That it is made before an icon of Christ is from Hapgood’s Service Book; the rest is the Church’s present use and is not from a book held here.",
    "search": [
     "confession in the Orthodox Church how it is done"
    ],
@@ -5714,7 +5655,11 @@
      "label": "Hapgood, Service Book (archive.org)",
      "url": "https://archive.org/details/cu31924029363128"
     }
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "St. Cyril does not describe the service, or say how the priest has part in it. That it is made before an icon of Christ is from Hapgood’s Service Book; the rest is the Church’s present use and is not from a book held here."
+   }
   },
   {
    "id": "prostrations",
@@ -5746,7 +5691,6 @@
    "sources": [
     "councils-icons"
    ],
-   "check": "That they are made most in Great Lent is the Church’s present use and is not from a book held here. The rule of the Council is its Canon 20.",
    "search": [
     "prostrations Orthodox prayer meaning"
    ],
@@ -5799,7 +5743,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "How long the greeting is used is the Church’s present use and is not from a book held here.",
    "search": [
     "Christ is risen Paschal greeting Orthodox"
    ],
@@ -5846,7 +5789,6 @@
    "sources": [
     "hapgood"
    ],
-   "check": "When it is sung for others is the Church’s present use and is not from a book held here.",
    "search": [
     "Many years Orthodox meaning God grant you many years"
    ],
@@ -5888,7 +5830,6 @@
     "source": "chrysostom-olympias",
     "at": "OLY 1:3"
    },
-   "check": "These are often said to have been his last words. The book that says so is not held here, and the entry does not claim it.",
    "search": [
     "Glory to God for all things St John Chrysostom"
    ],
@@ -5928,7 +5869,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 9:3"
    },
-   "check": "That cherubim is a Hebrew plural, and what is said of later painting, is common knowledge and is not from a book held here.",
    "search": [
     "cherubim in the Bible meaning"
    ],
@@ -5971,7 +5911,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 23:6"
    },
-   "check": "That seraphim is a Hebrew plural is common knowledge and is not from a book held here. The hymn has an entry of its own, Holy, Holy, Holy.",
    "search": [
     "seraphim in the Bible Isaiah 6 meaning"
    ],
@@ -6019,7 +5958,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 10:10"
    },
-   "check": "That the word means a messenger, and that an archangel is a chief angel, is common knowledge and is not from a book held here. The guardian angel has an entry of its own.",
    "search": [
     "angels in the Bible what are they"
    ],
@@ -6202,7 +6140,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 23:6"
    },
-   "check": "That a host is an army is common knowledge and is not from a book held here. In some places “the host of heaven” means the stars.",
    "search": [
     "heavenly host and Lord of hosts meaning in the Bible"
    ],
@@ -6248,7 +6185,6 @@
     "source": "damascene-faith",
     "at": "Orthodox Faith 2.3"
    },
-   "check": "St. John gives the nine names as the teaching of Dionysius the Areopagite. The book he names is now commonly held to be by a later writer.",
    "search": [
     "principalities and powers meaning Ephesians 6:12"
    ],
@@ -6293,7 +6229,6 @@
     "source": "catena-matthew",
     "at": "MAT 10:24-25"
    },
-   "check": "Accaron is St. Jerome’s spelling of Ekron. That Ekron was a city of the Philistines is common knowledge and is not from a book held here.",
    "search": [
     "Beelzebub meaning in the Bible"
    ],
@@ -6380,7 +6315,6 @@
     "source": "damascene-faith",
     "at": "Orthodox Faith 4.16"
    },
-   "check": "That the testimony is the tables of the Law is from Hebrews 9:4, which calls them “the tables of the covenant”.",
    "search": [
     "ark of the covenant and mercy seat explained"
    ],
@@ -6516,7 +6450,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 10:11"
    },
-   "check": "That the high priest presided over the council is common knowledge and is not from a book held here. The council has an entry of its own.",
    "search": [
     "high priest in the Old Testament and Hebrews"
    ],
@@ -6606,7 +6539,6 @@
     "PSA 51:16-17"
    ],
    "anchored": false,
-   "check": "That Josephus was a priest is common knowledge and is not from a book held here.",
    "search": [
     "burnt offering in the Old Testament meaning"
    ],
@@ -6694,7 +6626,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 17:24"
    },
-   "check": "That it was a thanksgiving for the whole is the AI’s explanation.",
    "search": [
     "firstfruits meaning in the Bible"
    ],
@@ -6744,7 +6675,6 @@
    "sources": [
     "wright"
    ],
-   "check": "That to tithe is to give a tenth is from Wright’s Bible Word-Book, which is named as the source. How much anyone should give to the Church now is not said here.",
    "search": [
     "tithe meaning in the Bible"
    ],
@@ -6782,7 +6712,6 @@
     "source": "chrysostom-on-john",
     "at": "Homily 45"
    },
-   "check": "By “a type” St. John means a likeness given beforehand of what was to come.",
    "search": [
     "manna in the wilderness and the bread of life John 6"
    ],
@@ -6884,7 +6813,6 @@
     "source": "chrysostom",
     "at": "Homily 46"
    },
-   "check": "That leaven is old dough or yeast, which makes dough rise, is common knowledge and is not from a book held here.",
    "search": [
     "leaven meaning in the Bible"
    ],
@@ -6941,7 +6869,6 @@
     "source": "chrysostom-on-john",
     "at": "Homily 46"
    },
-   "check": "That “afflict your souls” in Leviticus means fasting is from Josephus, in the same chapter.",
    "search": [
     "Day of Atonement Leviticus 16 scapegoat meaning"
    ],
@@ -7043,7 +6970,6 @@
     "LUK 4:18-21"
    ],
    "anchored": false,
-   "check": "That Isaiah’s words look back to the jubilee is often said; the entry sets them side by side and does not claim it.",
    "search": [
     "year of jubilee in Leviticus 25 meaning"
    ],
@@ -7095,7 +7021,6 @@
     "wright",
     "hapgood"
    ],
-   "check": "That quick meant living in the English of 1611 is from Wright’s Bible Word-Book, which is named as the source. The Creed with this word is in Hapgood’s Service Book, and stands in the guide.",
    "search": [
     "quick and the dead meaning King James Bible"
    ],
@@ -7147,7 +7072,6 @@
    "sources": [
     "wright"
    ],
-   "check": "That charity means love, which is the meaning of the Greek, is from Wright’s Bible Word-Book, which is named as the source. That love elsewhere stands for the same Greek word is common knowledge and is not from a book held here.",
    "search": [
     "charity meaning love King James Bible 1 Corinthians 13"
    ],
@@ -7197,7 +7121,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 11:20"
    },
-   "check": "That suffer meant allow in the English of 1611 is common knowledge and is not from a book held here.",
    "search": [
     "suffer the little children meaning of suffer King James Bible"
    ],
@@ -7244,7 +7167,6 @@
    "sources": [
     "wright"
    ],
-   "check": "What the word meant, and the Greek of Philippians 3:20, are from Wright’s Bible Word-Book, which is named as the source.",
    "search": [
     "conversation meaning King James Bible conduct"
    ],
@@ -7296,7 +7218,6 @@
    "sources": [
     "wright"
    ],
-   "check": "That prevent meant to go before is from Wright’s Bible Word-Book, which is named as the source.",
    "search": [
     "prevent meaning go before King James Bible"
    ],
@@ -7347,7 +7268,6 @@
    "sources": [
     "wright"
    ],
-   "check": "What ghost meant, and that it is now kept almost wholly for one Spirit, are from Wright’s Bible Word-Book, which is named as the source. The Holy Ghost has an entry of its own.",
    "search": [
     "ghost meaning spirit King James Bible Holy Ghost"
    ],
@@ -7399,7 +7319,6 @@
    "sources": [
     "wright"
    ],
-   "check": "That meat meant food, and that no place in this Bible uses it for flesh alone, are from Wright’s Bible Word-Book, which is named as the source.",
    "search": [
     "meat meaning food King James Bible meat offering"
    ],
@@ -7441,7 +7360,6 @@
    "sources": [
     "wright"
    ],
-   "check": "That let could mean to hinder is from Wright’s Bible Word-Book, which is named as the source.",
    "search": [
     "let meaning hinder King James Bible"
    ],
@@ -7487,7 +7405,6 @@
    "sources": [
     "wright"
    ],
-   "check": "That peculiar meant one’s own is from Wright’s Bible Word-Book, which is named as the source.",
    "search": [
     "peculiar people meaning 1 Peter 2:9 King James Bible"
    ],
@@ -7538,7 +7455,6 @@
     "source": "cyril-catechetical",
     "at": "CYR 6:6"
    },
-   "check": "That begat is an old past tense is common knowledge and is not from a book held here. That the Son was before all ages is St. Cyril’s teaching in 4:7.",
    "search": [
     "only begotten Son meaning begotten not made"
    ],
@@ -7588,7 +7504,6 @@
    "sources": [
     "wright"
    ],
-   "check": "That verily stands for Amen in the New Testament is from Wright’s Bible Word-Book, which is named as the source. Amen has an entry of its own.",
    "search": [
     "verily verily I say unto you meaning Amen"
    ],
@@ -7630,7 +7545,6 @@
    "sources": [
     "kjv"
    ],
-   "check": "How these words are used is shown by the verses named. That they are not a special form for speaking to God is common knowledge and is not from a book held here.",
    "search": [
     "thee thou ye you meaning King James Bible singular plural"
    ],
@@ -7661,7 +7575,6 @@
    "sources": [
     "wright"
    ],
-   "check": "That careful meant anxious is from Wright’s Bible Word-Book, which is named as the source.",
    "search": [
     "be careful for nothing meaning Philippians 4:6"
    ],
@@ -7699,7 +7612,6 @@
    "sources": [
     "wright"
    ],
-   "check": "That by and by meant immediately is from Wright’s Bible Word-Book, which is named as the source.",
    "search": [
     "by and by meaning immediately King James Bible"
    ],
@@ -7746,7 +7658,6 @@
    "sources": [
     "wright"
    ],
-   "check": "That the word meant compassion is from Wright’s Bible Word-Book, which is named as the source.",
    "search": [
     "bowels of mercies meaning King James Bible"
    ],
@@ -7796,7 +7707,6 @@
    "sources": [
     "wright"
    ],
-   "check": "That divers meant different or various is from Wright’s Bible Word-Book, which is named as the source.",
    "search": [
     "divers meaning various King James Bible"
    ],
@@ -7840,7 +7750,6 @@
    "sources": [
     "wright"
    ],
-   "check": "What wist and wot mean is from Wright’s Bible Word-Book, which is named as the source.",
    "search": [
     "wist and wot meaning know King James Bible"
    ],
@@ -7887,7 +7796,6 @@
    "sources": [
     "wright"
    ],
-   "check": "That virtue meant might or power is from Wright’s Bible Word-Book, which is named as the source.",
    "search": [
     "virtue had gone out of him meaning power"
    ],
@@ -7938,7 +7846,6 @@
    "sources": [
     "wright"
    ],
-   "check": "That a corn is a grain is from Wright’s Bible Word-Book, which is named as the source. What is said of maize is common knowledge and is not from a book held here.",
    "search": [
     "corn meaning grain King James Bible"
    ],

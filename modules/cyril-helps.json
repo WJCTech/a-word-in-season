@@ -13,7 +13,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Helps for reading St. Cyril of Jerusalem’s Catechetical Lectures at four levels. Written by AI, not by the Fathers; where a help rests on his words, or on another book, those words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-31. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
- "version": "2026-12-31.3",
+ "version": "2027-01-02.1",
  "levels": [
   {
    "n": 1,
@@ -644,7 +644,6 @@
     "CYR 24:17"
    ],
    "anchored": false,
-   "check": "Gifford’s note on the note To the Reader says that it is doubtful whether it is St. Cyril’s own or a later editor’s. That sentence of his could not be checked against the page, so it is not quoted, and the help does not call the note his.",
    "terms": [
     "catechumen"
    ],
@@ -962,7 +961,6 @@
     "1CO 3:12-13"
    ],
    "anchored": false,
-   "check": "That his Bible was the Greek one is not a statement of his in the prologue; it is plain from the wording, and Gifford’s notes say so of particular verses. No note of Gifford’s is quoted for it here.",
    "sources": [
     "kjv"
    ]
@@ -1462,7 +1460,6 @@
     "CYR 20:4"
    ],
    "anchored": false,
-   "check": "That the baptism was on that night rests on section 15 and on lecture 18, section 32.",
    "terms": [
     "passover"
    ],
@@ -1548,7 +1545,6 @@
     "CYR 24:1"
    ],
    "anchored": false,
-   "check": "The title says “delivered extempore”. It is the book’s title and is not quoted here as his.",
    "terms": [
     "mystery",
     "enlightened"
@@ -2442,7 +2438,6 @@
     "HEB 11:31"
    ],
    "anchored": false,
-   "check": "That the Rahab of Psalm 87 is a name of Egypt is said in Gifford’s note on 2:9, in a sentence not fully checked against the page, so it is not quoted.",
    "sources": [
     "kjv"
    ]
@@ -3290,14 +3285,17 @@
     "MRK 10:38"
    ],
    "anchored": false,
-   "check": "The help adds no statement of the Church’s teaching on this. If one is wanted here, it is for WJCTech or a priest to give.",
    "terms": [
     "martyr",
     "baptism"
    ],
    "sources": [
     "kjv"
-   ]
+   ],
+   "note": {
+    "kind": "word",
+    "text": "The help adds no statement of the Church’s teaching on those who have not been baptized. A question about it is for a priest."
+   }
   },
   {
    "id": "CYR.3.10.L3.dragon",
@@ -4584,7 +4582,6 @@
     "CYR 9:2"
    ],
    "anchored": false,
-   "check": "The help gives his list and Gifford’s note, and says nothing of what any church reads today. The King James Apocrypha and the Book of Enoch are on the app’s shelves; WJCTech may wish to see how this help reads beside them.",
    "sources": [
     "gifford"
    ]
@@ -5534,7 +5531,6 @@
     "ISA 45:17"
    ],
    "anchored": false,
-   "check": "The reading is in the words of the Greek Old Testament, which the app does not hold for Isaiah, so only the King James text is set beside it. That Isaiah 45 is about the one God is the AI’s own summary of that chapter.",
    "sources": [
     "kjv"
    ]
@@ -5811,7 +5807,6 @@
     "source": "irenaeus-more",
     "at": "Against Heresies 2.28"
    },
-   "check": "That St. Irenaeus wrote about a century and a half before these lectures is the AI’s reckoning from dates the helps do not quote; Gifford’s notes on this lecture cite him at sections 2, 7 and 14.",
    "sources": [
     "irenaeus-more"
    ]
@@ -6072,7 +6067,6 @@
     "CYR 6:7"
    ],
    "anchored": false,
-   "check": "The words of St. Irenaeus are given here as Gifford quotes them in his note, in his own English, and are shown under Gifford’s name. The app’s copy of that chapter of St. Irenaeus was not used.",
    "sources": [
     "gifford"
    ]
@@ -6207,7 +6201,6 @@
     "source": "irenaeus",
     "at": "Against Heresies 1.23"
    },
-   "check": "That most of these teachers lived about two hundred years before the lectures is the AI’s reckoning; no source is quoted for it. Gifford’s longer notes on the statue and on Simon’s death could not all be checked against the page and are not quoted.",
    "sources": [
     "irenaeus",
     "kjv",
@@ -7575,7 +7568,6 @@
     "GEN 50:20"
    ],
    "anchored": false,
-   "check": "That the words “to whomsoever I will I give it” are not in Haggai is seen by laying the two side by side; Gifford’s note says where they come from, and is not quoted, since its text was not checked against the page.",
    "sources": [
     "kjv"
    ]
@@ -8981,7 +8973,6 @@
     "MAT 22:43-44"
    ],
    "anchored": false,
-   "check": "That capitals mark a different Hebrew word is the practice of the King James Bible and is common knowledge; Gifford’s note on 10:9 says the same, and is not quoted because its text was not checked against the page.",
    "terms": [
     "septuagint",
     "pharisees"
@@ -10974,7 +10965,6 @@
     "MAT 1:23"
    ],
    "anchored": false,
-   "check": "That the objection is from the Hebrew word is in Gifford’s note on 12:21, which is not quoted because its text was not checked against the page.",
    "terms": [
     "septuagint",
     "emmanuel"
@@ -11481,7 +11471,6 @@
     "PSA 69:21"
    ],
    "anchored": false,
-   "check": "That his Old Testament was the Greek one is plain from the wording; it is not a statement of his in this lecture.",
    "sources": [
     "kjv"
    ]
@@ -11518,7 +11507,6 @@
     "source": "athanasius-incarnation",
     "at": "INC 25:3"
    },
-   "check": "That On the Incarnation was written some years before these lectures is the AI’s statement; the helps for that work give what is held about its date.",
    "sources": [
     "athanasius-incarnation"
    ]
@@ -11945,7 +11933,6 @@
     "MAT 27:7"
    ],
    "anchored": false,
-   "check": "That the King James Bible follows the Hebrew here and that his text was the Greek is the AI’s statement, from the wording of the two; no note of Gifford’s is quoted for it.",
    "sources": [
     "kjv"
    ]
@@ -13622,7 +13609,6 @@
     "ACT 1:7"
    ],
    "anchored": false,
-   "check": "The date is Gifford’s reckoning in his Introduction; see the helps for the whole work.",
    "terms": [
     "antichrist"
    ]
@@ -14176,7 +14162,6 @@
     "DAN 7:23-25"
    ],
    "anchored": false,
-   "check": "That he joins the three places into one account is the AI’s observation from reading sections 9 to 17.",
    "terms": [
     "antichrist"
    ],
@@ -14211,7 +14196,6 @@
     "2TH 2:3-4"
    ],
    "anchored": false,
-   "check": "“Across the valley” is from 10:11, where he calls the Temple “opposite to us”.",
    "terms": [
     "temple",
     "antichrist"
@@ -14459,7 +14443,6 @@
     "CYR 15:2"
    ],
    "anchored": false,
-   "check": "That Ancyra was in Galatia is common knowledge and not from the note. The identification is Gifford’s; St. Cyril does not name him.",
    "terms": [
     "creed",
     "heresy"
@@ -14816,7 +14799,6 @@
     "source": "irenaeus",
     "at": "Against Heresies 3.17"
    },
-   "check": "The number of years is the AI’s reckoning from dates the helps do not quote, as at lecture 6. The AI does not say that St. Cyril had this passage before him.",
    "terms": [
     "holy-spirit"
    ],
@@ -15029,7 +15011,6 @@
     "ACT 2:2-4"
    ],
    "anchored": false,
-   "check": "That the charge is reported from others is the AI’s reading: St. Cyril names no witness for it in section 8.",
    "terms": [
     "pentecost"
    ],
@@ -16620,7 +16601,6 @@
     "source": "athanasius-incarnation",
     "at": "INC 21:2"
    },
-   "check": "That St. Athanasius wrote On the Incarnation earlier in the century rests on the introduction to that work as the app holds it.",
    "terms": [
     "resurrection",
     "corruption"
@@ -16845,7 +16825,6 @@
     "at": "CYR 18:18",
     "own": true
    },
-   "check": "That he means the glow-worm is Gifford’s note on 18:18.",
    "terms": [
     "resurrection"
    ]
@@ -16969,7 +16948,6 @@
     "JOB 14:14"
    ],
    "anchored": false,
-   "check": "That his Job was the Greek one rests on Gifford’s note on 18:15, that he “as usual, follows the Septuagint”; the note is on another verse of Job.",
    "terms": [
     "septuagint"
    ],
@@ -17108,7 +17086,6 @@
     "CYR 18:26"
    ],
    "anchored": false,
-   "check": "That the care is like that of someone sending the young from home is the AI’s comparison, not his.",
    "terms": [
     "catholic",
     "church"
@@ -17640,7 +17617,6 @@
     "source": "athanasius-incarnation",
     "at": "INC 47:2"
    },
-   "check": "“A little earlier” rests on the introduction to On the Incarnation as the app holds it.",
    "terms": [
     "demons"
    ],
@@ -18031,7 +18007,6 @@
     "source": "chrysostom",
     "at": "Homily 10"
    },
-   "check": "That the two Fathers differ on John’s baptism is the AI’s reading of these two sentences.",
    "terms": [
     "baptism",
     "old-man",
@@ -18039,7 +18014,11 @@
    ],
    "sources": [
     "chrysostom"
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "That the two Fathers differ on John’s baptism is the AI’s reading of these two sentences."
+   }
   },
   {
    "id": "CYR.20.L3.questions",
@@ -18401,7 +18380,6 @@
     "ISA 25:6-7"
    ],
    "anchored": false,
-   "check": "That the ointment stands in the Greek Isaiah is plain from his quoting it so, and the King James Bible not; the app’s own Septuagint on this chapter was not compared for this help.",
    "terms": [
     "septuagint",
     "unction"
@@ -18851,7 +18829,6 @@
     "ECC 9:7-8"
    ],
    "anchored": false,
-   "check": "That his Old Testament was the Greek one is plain from the wording set beside the King James Bible; it is not a statement of his.",
    "sources": [
     "kjv"
    ]
@@ -19334,11 +19311,14 @@
     "CYR 22:9"
    ],
    "anchored": false,
-   "check": "What is said of “anti-type” is the AI’s reading of 21:1 beside 23:20.",
    "terms": [
     "eucharist",
     "invocation"
-   ]
+   ],
+   "note": {
+    "kind": "source",
+    "text": "What is said of “anti-type” is the AI’s reading of 21:1 beside 23:20."
+   }
   },
   {
    "id": "CYR.23.L3.scripture",

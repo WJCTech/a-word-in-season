@@ -13,7 +13,7 @@
  "checked": "Checked by WJCTech.",
  "about": "Helps for reading St. John Chrysostom’s Letters to Olympias at four levels. Written by AI, not by the Fathers; where a help rests on his words, or on another book, those words are shown with it.",
  "source": "Written by AI (Claude) for this app, 2026-12-31. Every quoted passage is copied from a public-domain book named beside it and was checked against that book. The helps are not part of any text.",
- "version": "2026-12-31.2",
+ "version": "2027-01-02.1",
  "levels": [
   {
    "n": 1,
@@ -538,7 +538,6 @@
    ],
    "refs": [],
    "anchored": false,
-   "check": "Stephens and Palladius differ about her marriage, and the helps do not decide between them. The year 384 and her age are Stephens’s alone.",
    "terms": [
     "deaconess"
    ],
@@ -618,7 +617,6 @@
    ],
    "refs": [],
    "anchored": false,
-   "check": "That the Church honours St. John Chrysostom as a saint and teacher is common knowledge and is not from a book quoted here.",
    "video": [
     "Saint John Chrysostom life and exile"
    ],
@@ -764,7 +762,6 @@
     "at": "OLY 1:4",
     "own": true
    },
-   "check": "That the Lord, his mother and his apostles were of the Jewish people is from the Gospels and is common knowledge; no one book is quoted for it here.",
    "sources": [
     "kjv"
    ]
@@ -1261,7 +1258,6 @@
     "S3Y 1:26-28"
    ],
    "anchored": false,
-   "check": "That the Song of the Three Children is sung in the services of the Church is common knowledge and is not from a book quoted here.",
    "terms": [
     "three-children"
    ],
@@ -1568,7 +1564,6 @@
     "OLY 1:3"
    ],
    "anchored": false,
-   "check": "That “such a person” in 1:3 is St. John himself, and “such another” Arsacius, is a likely reading and is marked as one. No book quoted here says it.",
    "terms": [
     "in-communion"
    ],
@@ -2438,7 +2433,6 @@
     "OLY 2:1"
    ],
    "anchored": false,
-   "check": "That Cassian had been St. John Chrysostom’s deacon is not from a book quoted here.",
    "ask": [
     "In the Letters to Olympias by St. John Chrysostom, letter 2, he says that dejection causes sickness. What did the Fathers, such as St. John Cassian, teach about dejection and its healing?"
    ],
@@ -2872,13 +2866,16 @@
     "OLY 2:3"
    ],
    "anchored": false,
-   "check": "This help touches doctrine: how sickness, sin and healing stand to one another. It gives St. John’s words and the Scriptures he cites, and draws no rule from them for anyone’s illness. A priest should be asked.",
    "ask": [
     "In the Letters to Olympias by St. John Chrysostom, letter 2, he says that sickness bravely borne is a crown for the just and a purification for sinners. How does the Orthodox Church understand sickness and suffering?"
    ],
    "sources": [
     "kjv"
-   ]
+   ],
+   "note": {
+    "kind": "word",
+    "text": "This help touches doctrine: how sickness, sin and healing stand to one another. It gives St. John’s words and the Scriptures he cites, and draws no rule from them for anyone’s illness. A priest should be asked."
+   }
   },
   {
    "id": "OLY.2.3.L3.thorn",
@@ -3951,7 +3948,6 @@
     "OLY 4:2"
    ],
    "anchored": false,
-   "check": "What “barbarians” meant in common use is not from a book quoted here.",
    "sources": [
     "stephens",
     "sozomen"
@@ -4386,14 +4382,17 @@
     "MAT 5:11-12"
    ],
    "anchored": false,
-   "check": "This help touches doctrine: how suffering patiently borne stands to the forgiveness of sins. It gives St. John’s words about himself and draws no rule from them. A priest should be asked.",
    "ask": [
     "In the Letters to Olympias by St. John Chrysostom, letter 4, he says that his sufferings on the road might blot out many of his sins. How does the Orthodox Church understand suffering patiently borne, and the forgiveness of sins?"
    ],
    "sources": [
     "kjv",
     "chrysostom"
-   ]
+   ],
+   "note": {
+    "kind": "word",
+    "text": "This help touches doctrine: how suffering patiently borne stands to the forgiveness of sins. It gives St. John’s words about himself and draws no rule from them. A priest should be asked."
+   }
   },
   {
    "id": "OLY.4.3.L3.questions",
